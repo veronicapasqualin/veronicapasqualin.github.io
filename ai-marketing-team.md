@@ -25,6 +25,8 @@ citationInfo:
 - 0 fine-tuning
 - 100% of platform changes need my approval
 
+![The AI marketing team app: nine channel managers, Sofia building a team strategy](https://veronicapasqualin.github.io/images/ai-marketing-team/team-chat.png)
+
 ## Why build an AI marketing team?
 
 Because answering one cross-channel question by hand took days. Our marketing data sits in Google Ads, LinkedIn, GA4, Search Console, HubSpot, Microsoft Clarity and Semrush. A question such as "which leads did our ads bring this month?" meant exporting from several tools and joining the numbers by hand. I wanted a team that reads all of it live, answers in plain English, and never changes anything without me.
@@ -80,6 +82,8 @@ By making every agent read only by default and putting a human approval in front
 ## How do the agents learn without fine-tuning?
 
 Through memory, feedback and written skills. Each agent keeps a long-term memory of facts and decisions. Thumbs-up and thumbs-down become standing rules and style examples. Skills are working methods written once and followed every time.
+
+![Elena, the AI visibility agent, re-reads live GA4 data and corrects her own earlier answer](https://veronicapasqualin.github.io/images/ai-marketing-team/agent-correction.png)
 
 ## How does the daily monitoring work?
 

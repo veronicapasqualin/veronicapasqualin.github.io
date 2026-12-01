@@ -11,6 +11,118 @@
   <meta property="og:title" content="I built a multi-agent digital marketing team on Claude" />
   <meta property="og:url" content="https://veronicapasqualin.github.io/ai-marketing-team.html" />
   <meta property="og:image" content="https://veronicapasqualin.github.io/profile.jpg" />
+  <link rel="alternate" type="text/markdown" href="ai-marketing-team.md" title="Markdown version" />
+  <meta property="og:description" content="Nine Claude agents read live marketing data, act only with approval, learn from feedback and monitor the accounts every weekday." />
+  <meta property="article:published_time" content="2026-12-01" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://veronicapasqualin.github.io/ai-marketing-team.html#article",
+      "headline": "I built a multi-agent digital marketing team on Claude",
+      "description": "Nine Claude agents, eight channel managers and an orchestrator, read live marketing data, act only with approval, learn from feedback and monitor the accounts every weekday.",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://veronicapasqualin.github.io/#person"
+      },
+      "publisher": {
+        "@id": "https://veronicapasqualin.github.io/#person"
+      },
+      "mainEntityOfPage": "https://veronicapasqualin.github.io/ai-marketing-team.html",
+      "about": [
+        "Multi-agent systems",
+        "Marketing operations",
+        "Claude",
+        "Model Context Protocol",
+        "Generative engine optimisation"
+      ],
+      "keywords": "AI marketing team, multi-agent, Claude, MCP, Google Ads, GA4, HubSpot, marketing automation"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://veronicapasqualin.github.io/#person",
+      "name": "Veronica Pasqualin",
+      "url": "https://veronicapasqualin.github.io/",
+      "sameAs": [
+        "https://www.linkedin.com/in/veronica-pasqualin/",
+        "https://github.com/veronicapasqualin"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://veronicapasqualin.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Case studies",
+          "item": "https://veronicapasqualin.github.io/#projects"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI marketing team",
+          "item": "https://veronicapasqualin.github.io/ai-marketing-team.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a multi-agent marketing team?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A set of AI agents that each own one marketing channel, such as Google Ads, LinkedIn or SEO, plus an orchestrator agent that asks them questions in parallel and combines their answers into one plan. In this project all nine agents are personas of the same Claude model with different prompts, tools and context."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the AI agents change my ad campaigns on their own?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Seven of the nine agents are read only. The Google Ads and LinkedIn agents can only propose a change, such as negative keywords, a pause or a budget, and nothing happens until I click Approve. Changes that raise spend need a second confirmation, and every action is logged."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you need to fine-tune a model to build this?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. There is no fine-tuning. The agents improve through a long-term memory of facts and decisions, thumbs-up and thumbs-down feedback that becomes standing rules, and skills: working methods written once and followed every time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which data sources does the team read?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google Ads, LinkedIn Ads and the LinkedIn company page, GA4, Search Console, HubSpot and Microsoft Clarity through Windsor.ai; keyword data from Semrush; HubSpot directly; and Outlook email and SharePoint through Microsoft 365, read only."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Did it need developers or new software?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It was built by talking to Claude, as one HTML page published as a Claude artifact, using connectors and Claude's own storage and scheduled tasks. Most of it was built in two days."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
   <link rel="stylesheet" href="style.css">
 <style>
 .amt-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:36px 0}
@@ -33,6 +145,11 @@ ul.tick{list-style:none;padding:0!important}ul.tick li{padding:4px 0 4px 26px;po
 .amt-sec th,.amt-sec td{text-align:left;padding:12px;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6}.amt-sec th{color:var(--text)}
 .amt-sec h3{margin-top:0!important}
 @media(max-width:768px){.amt-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.amt-grid,.team{grid-template-columns:1fr}.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--border)}.stack td{border:0;padding:2px 0}}
+nav.crumbs,nav.toc{position:static;display:block;backdrop-filter:none;z-index:auto}nav.crumbs{font-size:.9rem;color:var(--muted);margin:-24px 0 32px;padding:0;background:none;border:0}.crumbs a{color:var(--muted)}
+.byline{font-size:.95rem!important;margin:0 0 20px}
+.tldr{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:16px;padding:16px 20px;color:var(--muted);line-height:1.8}.tldr b{color:var(--text);margin-right:6px}
+nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 20px;margin-top:40px;color:var(--text)}.toc ol{margin:8px 0 0;columns:2;gap:24px}.toc li{line-height:1.9}
+@media(max-width:768px){.toc ol{columns:1}}
 </style>
 </head>
 
@@ -41,10 +158,13 @@ ul.tick{list-style:none;padding:0!important}ul.tick li{padding:4px 0 4px 26px;po
 <main class="playbook-page">
 
   <a href="index.html#projects" class="back-link">← Back to portfolio</a>
+  <nav aria-label="Breadcrumb" class="crumbs"><a href="index.html">Home</a> › <a href="index.html#projects">Case studies</a> › <span>AI marketing team</span></nav>
 <header>
   <p class="playbook-label">Case study · AI agents · Marketing operations</p>
   <h1>I built a multi-agent digital marketing team on Claude</h1>
   <p class="playbook-intro">Eight tool-using Claude agents that read all my marketing data and can act on the ad platforms only with my approval, plus an orchestrator agent, shared long-term memory that learns from my feedback, and a daily monitoring job.</p>
+  <p class="byline">By <a href="index.html">Veronica Pasqualin</a> · Published <time datetime="2026-12-01">1 December 2026</time> · 8 min read</p>
+  <div class="tldr"><b>TL;DR</b> I built a marketing team of nine Claude agents inside one web page: eight channel managers and an orchestrator. They read live data from Google Ads, LinkedIn, GA4, Search Console, HubSpot, Clarity and Semrush, change nothing without my approval, learn from my feedback through memory instead of fine-tuning, and a scheduled job checks the accounts every weekday.</div>
   <div class="amt-stats">
    <div><b>9</b><span>agents: 8 channel managers and 1 orchestrator</span></div>
    <div><b>10+</b><span>data sources through MCP connectors</span></div>
@@ -53,15 +173,17 @@ ul.tick{list-style:none;padding:0!important}ul.tick li{padding:4px 0 4px 26px;po
   </div>
   <figure class="shot"><div class="ph">Screenshot: the team app, with a chat per manager</div><img src="images/ai-marketing-team/team-chat.png" alt="The AI marketing team app: a sidebar of channel managers and a chat with Sofia, the Head of Digital Marketing"><figcaption>One chat per manager. Sofia, the Head of Digital Marketing, coordinates the others.</figcaption></figure>
 </header>
+<nav class="toc" aria-label="On this page"><b>On this page</b><ol>
+<li><a href="#why">Why build an AI marketing team?</a></li><li><a href="#how">How does it work?</a></li><li><a href="#team">Which agents are in the team?</a></li><li><a href="#capabilities">What can it do?</a></li><li><a href="#safety">How is it kept safe?</a></li><li><a href="#learning">How do the agents learn?</a></li><li><a href="#monitoring">Daily monitoring</a></li><li><a href="#lessons">Lessons</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
 <div class="amt-sec">
- <h2>The problem: marketing data lives in too many tools</h2>
- <p>Our marketing data sits in Google Ads, LinkedIn, GA4, Search Console, HubSpot, Microsoft Clarity and Semrush. Answering a simple question such as "which leads did our ads bring this month?" meant exporting from several tools and joining the numbers by hand. That took days, and nobody had time to watch every channel every morning.</p>
+ <h2 id="why">Why build an AI marketing team?</h2>
+ <p>Because answering one cross-channel question by hand took days. Our marketing data sits in Google Ads, LinkedIn, GA4, Search Console, HubSpot, Microsoft Clarity and Semrush. Answering a simple question such as "which leads did our ads bring this month?" meant exporting from several tools and joining the numbers by hand. Nobody had time to watch every channel every morning.</p>
  <p>I wanted a team that reads all of it live, answers in plain English, and never changes anything without me.</p>
 </div>
 
 <div class="amt-sec">
- <h2>How it works</h2>
- <p>The whole app is a single-page web app published as a Claude artifact. Each manager is a persona of the same Claude model, with its own system prompt, its own tools and its own context: channel knowledge, my documents and my GEO/AEO guidelines. The tools are MCP calls, and the model decides which tools to call and with what parameters.</p>
+ <h2 id="how">How does the multi-agent marketing team work?</h2>
+ <p>One orchestrator agent coordinates eight channel agents, and each agent reads live data through MCP connectors. The whole app is a single-page web app published as a Claude artifact. Each manager is a persona of the same Claude model, with its own system prompt, its own tools and its own context: channel knowledge, my documents and my GEO/AEO guidelines. The tools are MCP calls, and the model decides which tools to call and with what parameters.</p>
  <div class="fig" role="img" aria-label="Architecture: I talk to the app; Sofia orchestrates eight channel agents; agents read data through MCP connectors; changes go through an approval gate; memory and a daily job sit alongside.">
  <svg viewBox="0 0 760 430" xmlns="http://www.w3.org/2000/svg" font-family="Inter,system-ui,sans-serif">
   <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
@@ -104,8 +226,8 @@ ul.tick{list-style:none;padding:0!important}ul.tick li{padding:4px 0 4px 26px;po
 </div>
 
 <div class="amt-sec">
- <h2>Meet the team</h2>
- <p>The agents are invented characters. Sofia sees every channel; the others see only their own. They always answer in English unless I ask otherwise.</p>
+ <h2 id="team">Which agents are in the team, and what does each one do?</h2>
+ <p>Nine agents: one Head of Digital Marketing and eight channel managers, each with its own data. The agents are invented characters. Sofia sees every channel; the others see only their own. They always answer in English unless I ask otherwise.</p>
  <div class="team">
   <div class="agent lead"><b>Sofia Rossi</b><small>Head of Digital Marketing · orchestrator</small><p>Sees every channel, calls the other managers in parallel, combines their reports into one plan and leaves notes that brief the team. Knows my GEO/AEO skill and can run keyword research in Semrush.</p></div>
   <div class="agent"><b>Giulia Ferri</b><small>Google Ads</small><p>Wasted search terms, pacing, conversions. Can propose negative keywords, pauses and budgets.</p></div>
@@ -121,7 +243,8 @@ ul.tick{list-style:none;padding:0!important}ul.tick li{padding:4px 0 4px 26px;po
 </div>
 
 <div class="amt-sec">
- <h2>What it can do</h2>
+ <h2 id="capabilities">What can the AI marketing team do?</h2>
+ <p>It answers marketing questions from live data, works on several channels in parallel, reads files, email and shared folders, and proposes changes for approval.</p>
  <div class="amt-grid">
   <div class="card"><h3>Answer from live data</h3><p>Every agent calls its tools before giving a number, and says when a source failed instead of guessing.</p></div>
   <div class="card"><h3>Work in parallel</h3><p>I can chat with several managers at once while others are still working.</p></div>
@@ -134,8 +257,8 @@ ul.tick{list-style:none;padding:0!important}ul.tick li{padding:4px 0 4px 26px;po
 </div>
 
 <div class="amt-sec">
- <h2>Safety and control</h2>
- <p>The rule from day one: the agents read and advise; a human decides and acts.</p>
+ <h2 id="safety">How do you keep AI agents safe on live ad accounts?</h2>
+ <p>By making every agent read only by default and putting a human approval in front of every change. The rule from day one: the agents read and advise; a human decides and acts.</p>
  <ul class="tick">
   <li><b>Read only by default.</b> Seven of the nine agents cannot change anything on any platform.</li>
   <li><b>Changes need a click.</b> Giulia and Marco can propose a change; I see exactly what will change and why. Every action is logged with who, what, when and the result.</li>
@@ -146,19 +269,20 @@ ul.tick{list-style:none;padding:0!important}ul.tick li{padding:4px 0 4px 26px;po
 </div>
 
 <div class="amt-sec">
- <h2>How the agents learn, without fine-tuning</h2>
- <p>Each agent has a long-term memory of facts and decisions, saved by the agent, by Sofia, by me or by Claude. My thumbs-up and thumbs-down become standing rules and style examples. Skills are working methods I write once, such as my GEO/AEO guide, and the agent follows them every time. Chats, memory and feedback are stored in the app on claude.ai, so they follow me on any computer.</p>
+ <h2 id="learning">How do the agents learn without fine-tuning?</h2>
+ <p>Through memory, feedback and written skills, not by retraining the model. Each agent has a long-term memory of facts and decisions, saved by the agent, by Sofia, by me or by Claude. My thumbs-up and thumbs-down become standing rules and style examples. Skills are working methods I write once, such as my GEO/AEO guide, and the agent follows them every time. Chats, memory and feedback are stored in the app on claude.ai, so they follow me on any computer.</p>
  <figure class="shot"><div class="ph">Screenshot: the Memory panel</div><img src="images/ai-marketing-team/memory.png" alt="The memory panel with facts and decisions saved per agent and for the whole team"><figcaption>Memory: facts per agent or for the whole team, with who saved them.</figcaption></figure>
 </div>
 
 <div class="amt-sec">
- <h2>Daily monitoring</h2>
- <p>A scheduled task runs every weekday. It checks for wasted ad spend and anomalies, writes a report into the app and sends me a push notification when something is off. The first full analysis found that tracking was broken: ad clicks and recorded sessions didn't match, so ad spend couldn't be tied to leads. Fixing measurement became the team's first priority.</p>
+ <h2 id="monitoring">How does the daily monitoring work?</h2>
+ <p>A scheduled task checks the accounts every weekday and alerts me when something is off. It looks for wasted ad spend and anomalies, writes a report into the app and sends me a push notification when something is off. The first full analysis found that tracking was broken: ad clicks and recorded sessions didn't match, so ad spend couldn't be tied to leads. Fixing measurement became the team's first priority.</p>
  <figure class="shot"><div class="ph">Screenshot: a morning report</div><img src="images/ai-marketing-team/morning-report.png" alt="A morning report at the top of a manager's chat"><figcaption>Morning reports appear at the top of each chat; Sofia turns them into the day's brief.</figcaption></figure>
 </div>
 
 <div class="amt-sec">
- <h2>What I learned</h2>
+ <h2 id="lessons">What did I learn building it?</h2>
+ <p>That most failures come from connections and size limits, not from the model's reasoning. These are the rules I now follow.</p>
  <table class="stack">
   <thead><tr><th>Lesson</th><th>What I do now</th></tr></thead>
   <tbody>
@@ -172,10 +296,23 @@ ul.tick{list-style:none;padding:0!important}ul.tick li{padding:4px 0 4px 26px;po
 </div>
 
 <div class="amt-sec">
- <h2>Next: from internal tool to product</h2>
- <p>I am turning the same design into a product: one orchestrator, one agent per channel, read only by default, approval for changes, shared memory. A prototype already runs on live data for Global Horeca Lab, my HoReCa marketing test lab, with morning checks that report to the head agent every day.</p>
+ <h2 id="next">What comes next?</h2>
+ <p>A sellable product built on the same design. I am turning it into a product: one orchestrator, one agent per channel, read only by default, approval for changes, shared memory. A prototype already runs on live data for Global Horeca Lab, my HoReCa marketing test lab, with morning checks that report to the head agent every day.</p>
 </div>
 
+<div class="amt-sec">
+ <h2 id="faq">Frequently asked questions</h2>
+ <h3>What is a multi-agent marketing team?</h3>
+ <p>A set of AI agents that each own one marketing channel, such as Google Ads, LinkedIn or SEO, plus an orchestrator agent that asks them questions in parallel and combines their answers into one plan. In this project all nine agents are personas of the same Claude model with different prompts, tools and context.</p>
+ <h3>Can the AI agents change my ad campaigns on their own?</h3>
+ <p>No. Seven of the nine agents are read only. The Google Ads and LinkedIn agents can only propose a change, such as negative keywords, a pause or a budget, and nothing happens until I click Approve. Changes that raise spend need a second confirmation, and every action is logged.</p>
+ <h3>Do you need to fine-tune a model to build this?</h3>
+ <p>No. There is no fine-tuning. The agents improve through a long-term memory of facts and decisions, thumbs-up and thumbs-down feedback that becomes standing rules, and skills: working methods written once and followed every time.</p>
+ <h3>Which data sources does the team read?</h3>
+ <p>Google Ads, LinkedIn Ads and the LinkedIn company page, GA4, Search Console, HubSpot and Microsoft Clarity through Windsor.ai; keyword data from Semrush; HubSpot directly; and Outlook email and SharePoint through Microsoft 365, read only.</p>
+ <h3>Did it need developers or new software?</h3>
+ <p>No. It was built by talking to Claude, as one HTML page published as a Claude artifact, using connectors and Claude's own storage and scheduled tasks. Most of it was built in two days.</p>
+</div>
 </main>
 
 <footer>

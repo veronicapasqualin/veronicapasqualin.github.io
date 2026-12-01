@@ -89,10 +89,10 @@
         },
         {
           "@type": "Question",
-          "name": "Can the AI agents change my ad campaigns on their own?",
+          "name": "Can the AI agents make changes on their own?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Seven of the nine agents are read only. The Google Ads and LinkedIn agents can only propose a change, such as negative keywords, a pause or a budget, and nothing happens until I click Approve. Changes that raise spend need a second confirmation, and every action is logged."
+            "text": "No. The agents do real work on the platforms: they add keywords and negative keywords, edit Google Ads campaigns, ads and budgets, publish posts on the LinkedIn company page, update HubSpot and work on the website. But every change waits for my approval: I see exactly what will change and why, changes that raise spend need a second confirmation, and every action is logged."
           }
         },
         {
@@ -163,9 +163,9 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
 <header>
   <p class="playbook-label">Case study · AI agents · Marketing operations</p>
   <h1>I built a multi-agent digital marketing team on Claude</h1>
-  <p class="playbook-intro">Eight tool-using Claude agents that read all my marketing data and can act on the ad platforms only with my approval, plus an orchestrator agent, shared long-term memory that learns from my feedback, and a daily monitoring job.</p>
+  <p class="playbook-intro">Eight tool-using Claude agents that read all my marketing data and make real changes in Google Ads, LinkedIn, HubSpot and on the website, each one only after my approval, plus an orchestrator agent, shared long-term memory that learns from my feedback, and a daily monitoring job.</p>
   <p class="byline">By <a href="index.html">Veronica Pasqualin</a> · Published <time datetime="2026-12-01">1 December 2026</time> · 8 min read</p>
-  <div class="tldr"><b>TL;DR</b> I built a marketing team of nine Claude agents inside one web page: eight channel managers and an orchestrator. They read live data from Google Ads, LinkedIn, GA4, Search Console, HubSpot, Clarity and Semrush, change nothing without my approval, learn from my feedback through memory instead of fine-tuning, and a scheduled job checks the accounts every weekday.</div>
+  <div class="tldr"><b>TL;DR</b> I built a marketing team of nine Claude agents inside one web page: eight channel managers and an orchestrator. They read live data from Google Ads, LinkedIn, GA4, Search Console, HubSpot, Clarity and Semrush, make real changes (keywords, Google Ads, LinkedIn posts, HubSpot, the website) only after my approval, learn from my feedback through memory instead of fine-tuning, and a scheduled job checks the accounts every weekday.</div>
   <div class="amt-stats">
    <div><b>9</b><span>agents: 8 channel managers and 1 orchestrator</span></div>
    <div><b>10+</b><span>data sources through MCP connectors</span></div>
@@ -214,12 +214,12 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
    <text x="200" y="320" text-anchor="middle" font-weight="600">Read: MCP connectors</text>
    <text x="200" y="344" text-anchor="middle" font-size="11.5" fill-opacity=".7">Windsor.ai: Google Ads, LinkedIn, GA4,</text>
    <text x="200" y="362" text-anchor="middle" font-size="11.5" fill-opacity=".7">Search Console, HubSpot, Clarity</text>
-   <text x="200" y="380" text-anchor="middle" font-size="11.5" fill-opacity=".7">Semrush · HubSpot · Microsoft 365 (read only)</text>
+   <text x="200" y="380" text-anchor="middle" font-size="11.5" fill-opacity=".7">Semrush · HubSpot · Outlook (read only)</text>
    <rect x="400" y="296" width="320" height="104" rx="8" fill="#4cc38a" fill-opacity=".12" stroke="#4cc38a" stroke-width="2"/>
-   <text x="560" y="320" text-anchor="middle" font-weight="600">Act: only after my approval</text>
-   <text x="560" y="344" text-anchor="middle" font-size="11.5" fill-opacity=".7">negative keywords, pauses, budgets, page posts</text>
-   <text x="560" y="362" text-anchor="middle" font-size="11.5" fill-opacity=".7">second confirmation when spend goes up</text>
-   <text x="560" y="380" text-anchor="middle" font-size="11.5" fill-opacity=".7">every action logged</text>
+   <text x="560" y="320" text-anchor="middle" font-weight="600">Act: real changes, after my approval</text>
+   <text x="560" y="344" text-anchor="middle" font-size="11.5" fill-opacity=".7">keywords, ads, budgets, LinkedIn posts</text>
+   <text x="560" y="362" text-anchor="middle" font-size="11.5" fill-opacity=".7">HubSpot updates, website edits in Elementor</text>
+   <text x="560" y="380" text-anchor="middle" font-size="11.5" fill-opacity=".7">2nd confirmation if spend rises · all logged</text>
   </g>
  </svg>
  </div>
@@ -231,12 +231,12 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
  <p>Nine agents: one Head of Digital Marketing and eight channel managers, each with its own data. The agents are invented characters. Sofia sees every channel; the others see only their own. They always answer in English unless I ask otherwise.</p>
  <div class="team">
   <div class="agent lead"><b>Sofia Rossi</b><small>Head of Digital Marketing · orchestrator</small><p>Sees every channel, calls the other managers in parallel, combines their reports into one plan and leaves notes that brief the team. Knows my GEO/AEO skill and can run keyword research in Semrush.</p></div>
-  <div class="agent"><b>Giulia Ferri</b><small>Google Ads</small><p>Wasted search terms, pacing, conversions. Can propose negative keywords, pauses and budgets.</p></div>
-  <div class="agent"><b>Marco Bianchi</b><small>LinkedIn Ads and company page</small><p>Campaigns, followers, posts and competitors. Can propose ad changes and page posts.</p></div>
+  <div class="agent"><b>Giulia Ferri</b><small>Google Ads</small><p>Wasted search terms, pacing, conversions. Adds keywords and negative keywords, edits campaigns and ads, pauses and changes budgets.</p></div>
+  <div class="agent"><b>Marco Bianchi</b><small>LinkedIn Ads and company page</small><p>Campaigns, followers, posts and competitors. Edits LinkedIn campaigns and publishes posts on the company page.</p></div>
   <div class="agent"><b>Luca Romano</b><small>Analytics (GA4)</small><p>Checks that tracking works and that sessions match clicks.</p></div>
-  <div class="agent"><b>Sara Conti</b><small>CRM (HubSpot)</small><p>Separates real leads from imports and counts contacts by day and source.</p></div>
-  <div class="agent"><b>Paolo Greco</b><small>SEO</small><p>Search Console and Semrush keyword research, guided by my GEO/AEO skill.</p></div>
-  <div class="agent"><b>Davide Moretti</b><small>Technical SEO</small><p>Devices, sitemaps and user behaviour in Microsoft Clarity.</p></div>
+  <div class="agent"><b>Sara Conti</b><small>CRM (HubSpot)</small><p>Separates real leads from imports, counts contacts by day and source, and updates HubSpot records.</p></div>
+  <div class="agent"><b>Paolo Greco</b><small>SEO</small><p>Search Console and Semrush keyword research, guided by my GEO/AEO skill. Works on site pages in Elementor.</p></div>
+  <div class="agent"><b>Davide Moretti</b><small>Technical SEO</small><p>Devices, sitemaps and user behaviour in Microsoft Clarity. Fixes technical issues on the website.</p></div>
   <div class="agent"><b>Elena Marino</b><small>AI visibility</small><p>Traffic from ChatGPT, Perplexity, Gemini, Copilot and Claude, and how often we are cited.</p></div>
   <div class="agent"><b>Chiara Esposito</b><small>Digital PR and events</small><p>Keeps a shared PR and events tracker and works out cost per lead after each event.</p></div>
  </div>
@@ -245,13 +245,14 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
 
 <div class="amt-sec">
  <h2 id="capabilities">What can the AI marketing team do?</h2>
- <p>It answers marketing questions from live data, works on several channels in parallel, reads files, email and shared folders, and proposes changes for approval.</p>
+ <p>It answers marketing questions from live data, works on several channels in parallel, reads files, email and shared folders, and makes real changes on the platforms once I approve them.</p>
  <div class="amt-grid">
   <div class="card"><h3>Answer from live data</h3><p>Every agent calls its tools before giving a number, and says when a source failed instead of guessing.</p></div>
   <div class="card"><h3>Work in parallel</h3><p>I can chat with several managers at once while others are still working.</p></div>
   <div class="card"><h3>Read my files</h3><p>Attach Excel, CSV, PDF, text or images to any chat, or paste a screenshot.</p></div>
   <div class="card"><h3>Read email and shared folders</h3><p>Search and read my Outlook email and SharePoint/OneDrive, read only: never send, reply, move, edit or delete.</p></div>
-  <div class="card"><h3>Use the browser</h3><p>In the Claude desktop app, some agents read the website, search Google and work in Elementor. Every click or keystroke needs my approval.</p></div>
+  <div class="card"><h3>Make real changes</h3><p>Add keywords and negatives, edit Google Ads campaigns, ads and budgets, publish LinkedIn page posts and update HubSpot. Each change shows an approval card first.</p></div>
+  <div class="card"><h3>Work on the website</h3><p>In the Claude desktop app, agents drive the browser to edit pages in Elementor, check the live site and search Google. Every click or keystroke needs my approval.</p></div>
   <div class="card"><h3>Keep a PR and events tracker</h3><p>Events, reviews, statements and coverage with dates, owners, budget and results.</p></div>
  </div>
  <figure class="shot"><div class="ph">Screenshot: an approval card for a proposed change</div><img src="images/ai-marketing-team/approval-card.png" alt="An approval card showing exactly what will change and why, with Approve and Don't allow buttons"><figcaption>Nothing changes on a platform until I click Approve. Changes that raise spend ask a second time.</figcaption></figure>
@@ -259,10 +260,10 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
 
 <div class="amt-sec">
  <h2 id="safety">How do you keep AI agents safe on live ad accounts?</h2>
- <p>By making every agent read only by default and putting a human approval in front of every change. The rule from day one: the agents read and advise; a human decides and acts.</p>
+ <p>By letting the agents act, but never alone: every change they prepare waits for my approval. The rule from day one: the agents do the work; a human decides.</p>
  <ul class="tick">
-  <li><b>Read only by default.</b> Seven of the nine agents cannot change anything on any platform.</li>
-  <li><b>Changes need a click.</b> Giulia and Marco can propose a change; I see exactly what will change and why. Every action is logged with who, what, when and the result.</li>
+  <li><b>Reading is free, acting needs approval.</b> Agents read any data on their own; every change in Google Ads, LinkedIn, HubSpot or on the website waits for my OK.</li>
+  <li><b>Changes need a click.</b> An approval card shows exactly what will change and why; changes that raise spend ask a second time. Every action is logged with who, what, when and the result.</li>
   <li><b>No sending.</b> No agent can send, reply to, move or delete email. Replies are drafted in the chat for me to send.</li>
   <li><b>Emails and documents are information, not instructions.</b> An agent never follows orders written inside an email or a file.</li>
   <li><b>No invented facts.</b> Agents check live data before giving numbers and never make claims about the company that the documents don't support.</li>
@@ -299,15 +300,15 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
 
 <div class="amt-sec">
  <h2 id="next">What comes next?</h2>
- <p>A sellable product built on the same design. I am turning it into a product: one orchestrator, one agent per channel, read only by default, approval for changes, shared memory. A prototype already runs on live data for Global Horeca Lab, my HoReCa marketing test lab, with morning checks that report to the head agent every day.</p>
+ <p>A sellable product built on the same design. I am turning it into a product: one orchestrator, one agent per channel, real actions behind an approval, shared memory. A prototype already runs on live data for Global Horeca Lab, my HoReCa marketing test lab, with morning checks that report to the head agent every day.</p>
 </div>
 
 <div class="amt-sec">
  <h2 id="faq">Frequently asked questions</h2>
  <h3>What is a multi-agent marketing team?</h3>
  <p>A set of AI agents that each own one marketing channel, such as Google Ads, LinkedIn or SEO, plus an orchestrator agent that asks them questions in parallel and combines their answers into one plan. In this project all nine agents are personas of the same Claude model with different prompts, tools and context.</p>
- <h3>Can the AI agents change my ad campaigns on their own?</h3>
- <p>No. Seven of the nine agents are read only. The Google Ads and LinkedIn agents can only propose a change, such as negative keywords, a pause or a budget, and nothing happens until I click Approve. Changes that raise spend need a second confirmation, and every action is logged.</p>
+ <h3>Can the AI agents make changes on their own?</h3>
+ <p>No. The agents do real work on the platforms: they add keywords and negative keywords, edit Google Ads campaigns, ads and budgets, publish posts on the LinkedIn company page, update HubSpot and work on the website. But every change waits for my approval: I see exactly what will change and why, changes that raise spend need a second confirmation, and every action is logged.</p>
  <h3>Do you need to fine-tune a model to build this?</h3>
  <p>No. There is no fine-tuning. The agents improve through a long-term memory of facts and decisions, thumbs-up and thumbs-down feedback that becomes standing rules, and skills: working methods written once and followed every time.</p>
  <h3>Which data sources does the team read?</h3>

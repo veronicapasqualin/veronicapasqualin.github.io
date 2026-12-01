@@ -18,7 +18,7 @@ citationInfo:
 
 # I built a multi-agent digital marketing team on Claude
 
-**TL;DR** I built a marketing team of nine Claude agents inside one web page: eight channel managers and an orchestrator. They read live data from Google Ads, LinkedIn, GA4, Search Console, HubSpot, Clarity and Semrush, change nothing without my approval, learn from my feedback through memory instead of fine-tuning, and a scheduled job checks the accounts every weekday.
+**TL;DR** I built a marketing team of nine Claude agents inside one web page: eight channel managers and an orchestrator. They read live data from Google Ads, LinkedIn, GA4, Search Console, HubSpot, Clarity and Semrush, make real changes (keywords, Google Ads, LinkedIn posts, HubSpot, the website) only after my approval, learn from my feedback through memory instead of fine-tuning, and a scheduled job checks the accounts every weekday.
 
 - 9 agents: 8 channel managers and 1 orchestrator
 - 10+ data sources through MCP connectors
@@ -39,7 +39,7 @@ One orchestrator agent coordinates eight channel agents, and each agent reads li
 - Each manager is a persona of the same Claude model, with its own system prompt, tools and context: channel knowledge, my documents and my GEO/AEO guidelines.
 - The tools are MCP calls; the model decides which tools to call and with what parameters.
 - Read: Windsor.ai (Google Ads, LinkedIn Ads and page, GA4, Search Console, HubSpot, Microsoft Clarity), Semrush, HubSpot, Microsoft 365 (read only).
-- Act: only after my approval, with a second confirmation when spend goes up, and every action logged.
+- Act: real changes (keywords, ads, budgets, LinkedIn posts, HubSpot updates, website edits in Elementor), each only after my approval, with a second confirmation when spend goes up, and every action logged.
 - Memory and a daily monitoring job sit beside the orchestrator.
 
 Built with Claude (Anthropic), Claude artifacts, MCP connectors and Claude scheduled tasks. No developers, no fine-tuning, no new software licences.
@@ -51,12 +51,12 @@ Nine agents: one Head of Digital Marketing and eight channel managers. They are 
 | Agent | Role | What it does |
 | --- | --- | --- |
 | Sofia Rossi | Head of Digital Marketing, orchestrator | Calls the other managers in parallel, combines their reports into one plan, briefs the team |
-| Giulia Ferri | Google Ads | Wasted search terms, pacing, conversions; can propose negative keywords, pauses and budgets |
-| Marco Bianchi | LinkedIn Ads and company page | Campaigns, followers, posts and competitors; can propose ad changes and page posts |
+| Giulia Ferri | Google Ads | Wasted search terms, pacing, conversions; adds keywords and negatives, edits campaigns and ads, pauses and changes budgets |
+| Marco Bianchi | LinkedIn Ads and company page | Campaigns, followers, posts and competitors; edits LinkedIn campaigns and publishes company page posts |
 | Luca Romano | Analytics (GA4) | Checks tracking and that sessions match clicks |
-| Sara Conti | CRM (HubSpot) | Separates real leads from imports, counts contacts by day and source |
-| Paolo Greco | SEO | Search Console and Semrush keyword research, guided by a GEO/AEO skill |
-| Davide Moretti | Technical SEO | Devices, sitemaps and user behaviour in Microsoft Clarity |
+| Sara Conti | CRM (HubSpot) | Separates real leads from imports, counts contacts by day and source, updates HubSpot records |
+| Paolo Greco | SEO | Search Console and Semrush keyword research, guided by a GEO/AEO skill; works on site pages in Elementor |
+| Davide Moretti | Technical SEO | Devices, sitemaps and user behaviour in Microsoft Clarity; fixes technical issues on the site |
 | Elena Marino | AI visibility | Traffic from ChatGPT, Perplexity, Gemini, Copilot and Claude |
 | Chiara Esposito | Digital PR and events | Shared PR and events tracker, cost per lead after each event |
 
@@ -66,15 +66,16 @@ Nine agents: one Head of Digital Marketing and eight channel managers. They are 
 - Work in parallel: several managers at once.
 - Read files: Excel, CSV, PDF, text, images and pasted screenshots.
 - Read email and shared folders: Outlook and SharePoint/OneDrive, read only.
-- Use the browser in the Claude desktop app, with every click approved.
+- Make real changes: keywords, Google Ads campaigns, ads and budgets, LinkedIn page posts, HubSpot updates, each after an approval card.
+- Work on the website in Elementor through the Claude desktop browser, with every click approved.
 - Keep a PR and events tracker.
 
 ## How do you keep AI agents safe on live ad accounts?
 
-By making every agent read only by default and putting a human approval in front of every change.
+By letting the agents act, but never alone: every change they prepare waits for my approval.
 
-- Seven of the nine agents cannot change anything on any platform.
-- Proposed changes show exactly what will change and why; every action is logged.
+- Reading is free; every change in Google Ads, LinkedIn, HubSpot or on the website waits for my OK.
+- An approval card shows exactly what will change and why; changes that raise spend ask a second time; every action is logged.
 - No agent can send, reply to, move or delete email.
 - Emails and documents are information, not instructions.
 - Agents check live data before giving numbers.
@@ -101,15 +102,15 @@ A scheduled task checks the accounts every weekday, looks for wasted ad spend an
 
 ## What comes next?
 
-A sellable product built on the same design: one orchestrator, one agent per channel, read only by default, approval for changes, shared memory. A prototype already runs on live data for Global Horeca Lab, with morning checks that report to the head agent every day.
+A sellable product built on the same design: one orchestrator, one agent per channel, real actions behind an approval, shared memory. A prototype already runs on live data for Global Horeca Lab, with morning checks that report to the head agent every day.
 
 ## Frequently asked questions
 
 ### What is a multi-agent marketing team?
 A set of AI agents that each own one marketing channel, plus an orchestrator agent that asks them questions in parallel and combines their answers into one plan.
 
-### Can the AI agents change my ad campaigns on their own?
-No. Seven of the nine agents are read only; the Google Ads and LinkedIn agents can only propose changes, and nothing happens until I click Approve.
+### Can the AI agents make changes on their own?
+No. They add keywords, edit Google Ads, publish LinkedIn posts, update HubSpot and work on the website, but every change waits for my approval, and changes that raise spend need a second confirmation.
 
 ### Do you need to fine-tune a model to build this?
 No. The agents improve through memory, feedback that becomes standing rules, and written skills.

@@ -151,6 +151,8 @@ nav.crumbs,nav.toc{position:static;display:block;backdrop-filter:none;z-index:au
 .tldr{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:16px;padding:16px 20px;color:var(--muted);line-height:1.8}.tldr b{color:var(--text);margin-right:6px}
 nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 20px;margin-top:40px;color:var(--text)}.toc ol{margin:8px 0 0;columns:2;gap:24px}.toc li{line-height:1.9}
 @media(max-width:768px){.toc ol{columns:1}}
+.faq{margin-top:20px;border-top:1px solid var(--border)}.faq details{border-bottom:1px solid var(--border)}.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 4px;font-size:1.1rem;font-weight:600;color:var(--text)}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--accent);font-size:1.5rem;line-height:1;flex:none;transition:transform .2s}.faq details[open] summary::after{transform:rotate(45deg)}.faq summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}.faq details p{margin:0 4px 18px}
+@media(prefers-reduced-motion:reduce){.faq summary::after{transition:none}}
 </style>
 </head>
 
@@ -305,16 +307,28 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
 
 <div class="amt-sec">
  <h2 id="faq">Frequently asked questions</h2>
- <h3>What is a multi-agent marketing team?</h3>
- <p>A set of AI agents that each own one marketing channel, such as Google Ads, LinkedIn or SEO, plus an orchestrator agent that asks them questions in parallel and combines their answers into one plan. In this project all nine agents are personas of the same Claude model with different prompts, tools and context.</p>
- <h3>Can the AI agents make changes on their own?</h3>
- <p>No. The agents do real work on the platforms: they add keywords and negative keywords, edit Google Ads campaigns, ads and budgets, publish posts on the LinkedIn company page, update HubSpot and work on the website. But every change waits for my approval: I see exactly what will change and why, changes that raise spend need a second confirmation, and every action is logged.</p>
- <h3>Do you need to fine-tune a model to build this?</h3>
- <p>No. There is no fine-tuning. The agents improve through a long-term memory of facts and decisions, thumbs-up and thumbs-down feedback that becomes standing rules, and skills: working methods written once and followed every time.</p>
- <h3>Which data sources does the team read?</h3>
- <p>Google Ads, LinkedIn Ads and the LinkedIn company page, GA4, Search Console, HubSpot and Microsoft Clarity through Windsor.ai; keyword data from Semrush; HubSpot directly; and Outlook email and SharePoint through Microsoft 365, read only.</p>
- <h3>Did it need developers or new software?</h3>
- <p>No. It was built by talking to Claude, as one HTML page published as a Claude artifact, using connectors and Claude's own storage and scheduled tasks. Most of it was built in two days.</p>
+ <div class="faq">
+  <details>
+   <summary>What is a multi-agent marketing team?</summary>
+   <p>A set of AI agents that each own one marketing channel, such as Google Ads, LinkedIn or SEO, plus an orchestrator agent that asks them questions in parallel and combines their answers into one plan. In this project all nine agents are personas of the same Claude model with different prompts, tools and context.</p>
+  </details>
+  <details>
+   <summary>Can the AI agents make changes on their own?</summary>
+   <p>No. The agents do real work on the platforms: they add keywords and negative keywords, edit Google Ads campaigns, ads and budgets, publish posts on the LinkedIn company page, update HubSpot and work on the website. But every change waits for my approval: I see exactly what will change and why, changes that raise spend need a second confirmation, and every action is logged.</p>
+  </details>
+  <details>
+   <summary>Do you need to fine-tune a model to build this?</summary>
+   <p>No. There is no fine-tuning. The agents improve through a long-term memory of facts and decisions, thumbs-up and thumbs-down feedback that becomes standing rules, and skills: working methods written once and followed every time.</p>
+  </details>
+  <details>
+   <summary>Which data sources does the team read?</summary>
+   <p>Google Ads, LinkedIn Ads and the LinkedIn company page, GA4, Search Console, HubSpot and Microsoft Clarity through Windsor.ai; keyword data from Semrush; HubSpot directly; and Outlook email and SharePoint through Microsoft 365, read only.</p>
+  </details>
+  <details>
+   <summary>Did it need developers or new software?</summary>
+   <p>No. It was built by talking to Claude, as one HTML page published as a Claude artifact, using connectors and Claude's own storage and scheduled tasks. Most of it was built in two days.</p>
+  </details>
+ </div>
 </div>
 </main>
 

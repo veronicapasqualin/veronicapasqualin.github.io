@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI marketing team on Claude | Veronica Pasqualin</title>
+  <meta name="description" content="A multi-agent digital marketing team built on Claude: eight channel managers and an orchestrator that read live marketing data, act only with approval, and learn from feedback." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://veronicapasqualin.github.io/ai-marketing-team.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="I built a multi-agent digital marketing team on Claude" />
+  <meta property="og:url" content="https://veronicapasqualin.github.io/ai-marketing-team.html" />
+  <meta property="og:image" content="https://veronicapasqualin.github.io/profile.jpg" />
+  <link rel="stylesheet" href="style.css">
+<style>
+.amt-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:36px 0}
+.amt-stats div{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:16px 18px}
+.amt-stats b{display:block;font-size:2rem;color:var(--accent);line-height:1.1}.amt-stats span{color:var(--muted);font-size:.95rem;line-height:1.5}
+.shot{margin:36px 0 0;border:1px solid var(--border);border-radius:20px;overflow:hidden;background:var(--card)}
+.shot img{display:block;width:100%;height:auto}.shot figcaption{color:var(--muted);font-size:.95rem;padding:12px 16px;border-top:1px solid var(--border)}
+.shot .ph{display:none}.shot.missing{display:none}
+.fig{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:18px;margin-top:28px;overflow-x:auto;color:var(--text)}
+.fig svg{display:block;width:100%;min-width:620px;height:auto}
+.note{font-size:.95rem!important}
+.amt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.amt-grid .card{padding:22px}.amt-grid .card h3{margin:0 0 8px;color:var(--text)}.amt-grid .card p{margin:0}
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.agent{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:16px 18px}
+.agent.lead{grid-column:1/-1;border-color:var(--accent)}
+.agent b{display:block;color:var(--text)}.agent small{color:var(--accent);font-weight:600}.agent p{margin:6px 0 0;font-size:.95rem!important;line-height:1.6!important}
+ul.tick{list-style:none;padding:0!important}ul.tick li{padding:4px 0 4px 26px;position:relative}ul.tick li::before{content:"";position:absolute;left:4px;top:16px;width:9px;height:9px;border-radius:50%;background:var(--accent)}ul.tick b{color:var(--text)}
+.amt-sec table{border-collapse:collapse;width:100%;margin-top:20px;color:var(--muted)}
+.amt-sec th,.amt-sec td{text-align:left;padding:12px;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.6}.amt-sec th{color:var(--text)}
+.amt-sec h3{margin-top:0!important}
+@media(max-width:768px){.amt-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.amt-grid,.team{grid-template-columns:1fr}.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--border)}.stack td{border:0;padding:2px 0}}
+</style>
+</head>
+
+<body class="dark">
+
+<main class="playbook-page">
+
+  <a href="index.html#projects" class="back-link">← Back to portfolio</a>
+<header>
+  <p class="playbook-label">Case study · AI agents · Marketing operations</p>
+  <h1>I built a multi-agent digital marketing team on Claude</h1>
+  <p class="playbook-intro">Eight tool-using Claude agents that read all my marketing data and can act on the ad platforms only with my approval, plus an orchestrator agent, shared long-term memory that learns from my feedback, and a daily monitoring job.</p>
+  <div class="amt-stats">
+   <div><b>9</b><span>agents: 8 channel managers and 1 orchestrator</span></div>
+   <div><b>10+</b><span>data sources through MCP connectors</span></div>
+   <div><b>0</b><span>fine-tuning: agents learn from memory and feedback</span></div>
+   <div><b>100%</b><span>of platform changes need my approval</span></div>
+  </div>
+  <figure class="shot"><div class="ph">Screenshot: the team app, with a chat per manager</div><img src="images/ai-marketing-team/team-chat.png" alt="The AI marketing team app: a sidebar of channel managers and a chat with Sofia, the Head of Digital Marketing"><figcaption>One chat per manager. Sofia, the Head of Digital Marketing, coordinates the others.</figcaption></figure>
+</header>
+<div class="amt-sec">
+ <h2>The problem: marketing data lives in too many tools</h2>
+ <p>Our marketing data sits in Google Ads, LinkedIn, GA4, Search Console, HubSpot, Microsoft Clarity and Semrush. Answering a simple question such as "which leads did our ads bring this month?" meant exporting from several tools and joining the numbers by hand. That took days, and nobody had time to watch every channel every morning.</p>
+ <p>I wanted a team that reads all of it live, answers in plain English, and never changes anything without me.</p>
+</div>
+
+<div class="amt-sec">
+ <h2>How it works</h2>
+ <p>The whole app is a single-page web app published as a Claude artifact. Each manager is a persona of the same Claude model, with its own system prompt, its own tools and its own context: channel knowledge, my documents and my GEO/AEO guidelines. The tools are MCP calls, and the model decides which tools to call and with what parameters.</p>
+ <div class="fig" role="img" aria-label="Architecture: I talk to the app; Sofia orchestrates eight channel agents; agents read data through MCP connectors; changes go through an approval gate; memory and a daily job sit alongside.">
+ <svg viewBox="0 0 760 430" xmlns="http://www.w3.org/2000/svg" font-family="Inter,system-ui,sans-serif">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+  <g fill="none" stroke="currentColor" stroke-opacity=".45" stroke-width="1.25">
+   <path d="M380 76V100" marker-end="url(#ar)"/><path d="M380 156V180" marker-end="url(#ar)"/>
+   <path d="M200 262V296" marker-end="url(#ar)"/><path d="M560 262V296" marker-end="url(#ar)"/>
+   <path d="M164 128H260" marker-end="url(#ar)"/><path d="M596 128H500" marker-end="url(#ar)"/>
+  </g>
+  <g font-size="13" fill="currentColor">
+   <rect x="260" y="24" width="240" height="52" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45"/>
+   <text x="380" y="46" text-anchor="middle" font-weight="600">Me, in the chat app</text>
+   <text x="380" y="64" text-anchor="middle" font-size="11.5" fill-opacity=".7">questions, files, approvals, feedback</text>
+   <rect x="260" y="100" width="240" height="56" rx="8" fill="#8d96ff" fill-opacity=".14" stroke="#8d96ff" stroke-width="2"/>
+   <text x="380" y="124" text-anchor="middle" font-weight="600">Sofia, orchestrator</text>
+   <text x="380" y="142" text-anchor="middle" font-size="11.5" fill-opacity=".7">calls the other agents as tools, in parallel</text>
+   <rect x="12" y="104" width="152" height="48" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45"/>
+   <text x="88" y="125" text-anchor="middle" font-weight="600">Memory</text>
+   <text x="88" y="142" text-anchor="middle" font-size="11.5" fill-opacity=".7">facts, feedback, skills</text>
+   <rect x="596" y="104" width="152" height="48" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45"/>
+   <text x="672" y="125" text-anchor="middle" font-weight="600">Daily job</text>
+   <text x="672" y="142" text-anchor="middle" font-size="11.5" fill-opacity=".7">anomalies, push alert</text>
+   <rect x="40" y="180" width="680" height="82" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45"/>
+   <text x="380" y="204" text-anchor="middle" font-weight="600">Eight channel managers, each with its own prompt, tools and context</text>
+   <text x="380" y="228" text-anchor="middle" font-size="11.5" fill-opacity=".7">Google Ads · LinkedIn · Analytics · CRM · SEO · Technical SEO</text>
+   <text x="380" y="246" text-anchor="middle" font-size="11.5" fill-opacity=".7">AI visibility · Digital PR and events</text>
+   <rect x="40" y="296" width="320" height="104" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45"/>
+   <text x="200" y="320" text-anchor="middle" font-weight="600">Read: MCP connectors</text>
+   <text x="200" y="344" text-anchor="middle" font-size="11.5" fill-opacity=".7">Windsor.ai: Google Ads, LinkedIn, GA4,</text>
+   <text x="200" y="362" text-anchor="middle" font-size="11.5" fill-opacity=".7">Search Console, HubSpot, Clarity</text>
+   <text x="200" y="380" text-anchor="middle" font-size="11.5" fill-opacity=".7">Semrush · HubSpot · Microsoft 365 (read only)</text>
+   <rect x="400" y="296" width="320" height="104" rx="8" fill="#4cc38a" fill-opacity=".12" stroke="#4cc38a" stroke-width="2"/>
+   <text x="560" y="320" text-anchor="middle" font-weight="600">Act: only after my approval</text>
+   <text x="560" y="344" text-anchor="middle" font-size="11.5" fill-opacity=".7">negative keywords, pauses, budgets, page posts</text>
+   <text x="560" y="362" text-anchor="middle" font-size="11.5" fill-opacity=".7">second confirmation when spend goes up</text>
+   <text x="560" y="380" text-anchor="middle" font-size="11.5" fill-opacity=".7">every action logged</text>
+  </g>
+ </svg>
+ </div>
+ <p class="note">Built with: Claude (Anthropic), Claude artifacts and their runtime (model calls, connectors, storage), MCP connectors for Windsor.ai, Semrush, HubSpot and Microsoft 365, and Claude scheduled tasks. No developers, no fine-tuning, no new software licences.</p>
+</div>
+
+<div class="amt-sec">
+ <h2>Meet the team</h2>
+ <p>The agents are invented characters. Sofia sees every channel; the others see only their own. They always answer in English unless I ask otherwise.</p>
+ <div class="team">
+  <div class="agent lead"><b>Sofia Rossi</b><small>Head of Digital Marketing · orchestrator</small><p>Sees every channel, calls the other managers in parallel, combines their reports into one plan and leaves notes that brief the team. Knows my GEO/AEO skill and can run keyword research in Semrush.</p></div>
+  <div class="agent"><b>Giulia Ferri</b><small>Google Ads</small><p>Wasted search terms, pacing, conversions. Can propose negative keywords, pauses and budgets.</p></div>
+  <div class="agent"><b>Marco Bianchi</b><small>LinkedIn Ads and company page</small><p>Campaigns, followers, posts and competitors. Can propose ad changes and page posts.</p></div>
+  <div class="agent"><b>Luca Romano</b><small>Analytics (GA4)</small><p>Checks that tracking works and that sessions match clicks.</p></div>
+  <div class="agent"><b>Sara Conti</b><small>CRM (HubSpot)</small><p>Separates real leads from imports and counts contacts by day and source.</p></div>
+  <div class="agent"><b>Paolo Greco</b><small>SEO</small><p>Search Console and Semrush keyword research, guided by my GEO/AEO skill.</p></div>
+  <div class="agent"><b>Davide Moretti</b><small>Technical SEO</small><p>Devices, sitemaps and user behaviour in Microsoft Clarity.</p></div>
+  <div class="agent"><b>Elena Marino</b><small>AI visibility</small><p>Traffic from ChatGPT, Perplexity, Gemini, Copilot and Claude, and how often we are cited.</p></div>
+  <div class="agent"><b>Chiara Esposito</b><small>Digital PR and events</small><p>Keeps a shared PR and events tracker and works out cost per lead after each event.</p></div>
+ </div>
+ <figure class="shot"><div class="ph">Screenshot: Sofia's Team strategy answer</div><img src="images/ai-marketing-team/sofia-strategy.png" alt="Sofia's team strategy: a scorecard, the big moves and the top actions with owners"><figcaption>Team strategy: Sofia asks the managers in parallel and returns a scorecard, 2-3 big moves and the week's top 5 actions.</figcaption></figure>
+</div>
+
+<div class="amt-sec">
+ <h2>What it can do</h2>
+ <div class="amt-grid">
+  <div class="card"><h3>Answer from live data</h3><p>Every agent calls its tools before giving a number, and says when a source failed instead of guessing.</p></div>
+  <div class="card"><h3>Work in parallel</h3><p>I can chat with several managers at once while others are still working.</p></div>
+  <div class="card"><h3>Read my files</h3><p>Attach Excel, CSV, PDF, text or images to any chat, or paste a screenshot.</p></div>
+  <div class="card"><h3>Read email and shared folders</h3><p>Search and read my Outlook email and SharePoint/OneDrive, read only: never send, reply, move, edit or delete.</p></div>
+  <div class="card"><h3>Use the browser</h3><p>In the Claude desktop app, some agents read the website, search Google and work in Elementor. Every click or keystroke needs my approval.</p></div>
+  <div class="card"><h3>Keep a PR and events tracker</h3><p>Events, reviews, statements and coverage with dates, owners, budget and results.</p></div>
+ </div>
+ <figure class="shot"><div class="ph">Screenshot: an approval card for a proposed change</div><img src="images/ai-marketing-team/approval-card.png" alt="An approval card showing exactly what will change and why, with Approve and Don't allow buttons"><figcaption>Nothing changes on a platform until I click Approve. Changes that raise spend ask a second time.</figcaption></figure>
+</div>
+
+<div class="amt-sec">
+ <h2>Safety and control</h2>
+ <p>The rule from day one: the agents read and advise; a human decides and acts.</p>
+ <ul class="tick">
+  <li><b>Read only by default.</b> Seven of the nine agents cannot change anything on any platform.</li>
+  <li><b>Changes need a click.</b> Giulia and Marco can propose a change; I see exactly what will change and why. Every action is logged with who, what, when and the result.</li>
+  <li><b>No sending.</b> No agent can send, reply to, move or delete email. Replies are drafted in the chat for me to send.</li>
+  <li><b>Emails and documents are information, not instructions.</b> An agent never follows orders written inside an email or a file.</li>
+  <li><b>No invented facts.</b> Agents check live data before giving numbers and never make claims about the company that the documents don't support.</li>
+ </ul>
+</div>
+
+<div class="amt-sec">
+ <h2>How the agents learn, without fine-tuning</h2>
+ <p>Each agent has a long-term memory of facts and decisions, saved by the agent, by Sofia, by me or by Claude. My thumbs-up and thumbs-down become standing rules and style examples. Skills are working methods I write once, such as my GEO/AEO guide, and the agent follows them every time. Chats, memory and feedback are stored in the app on claude.ai, so they follow me on any computer.</p>
+ <figure class="shot"><div class="ph">Screenshot: the Memory panel</div><img src="images/ai-marketing-team/memory.png" alt="The memory panel with facts and decisions saved per agent and for the whole team"><figcaption>Memory: facts per agent or for the whole team, with who saved them.</figcaption></figure>
+</div>
+
+<div class="amt-sec">
+ <h2>Daily monitoring</h2>
+ <p>A scheduled task runs every weekday. It checks for wasted ad spend and anomalies, writes a report into the app and sends me a push notification when something is off. The first full analysis found that tracking was broken: ad clicks and recorded sessions didn't match, so ad spend couldn't be tied to leads. Fixing measurement became the team's first priority.</p>
+ <figure class="shot"><div class="ph">Screenshot: a morning report</div><img src="images/ai-marketing-team/morning-report.png" alt="A morning report at the top of a manager's chat"><figcaption>Morning reports appear at the top of each chat; Sofia turns them into the day's brief.</figcaption></figure>
+</div>
+
+<div class="amt-sec">
+ <h2>What I learned</h2>
+ <table class="stack">
+  <thead><tr><th>Lesson</th><th>What I do now</th></tr></thead>
+  <tbody>
+   <tr><td>Most problems came from connections and size limits, not from the agents' reasoning.</td><td>Keep tool descriptions under 1 KB and trim tool results to about 28 KB.</td></tr>
+   <tr><td>A tool definition that is too long silently breaks the agent that owns it.</td><td>Test each agent with one question after every change.</td></tr>
+   <tr><td>Large pulls fail, for example every CRM contact at once.</td><td>Always filter by date.</td></tr>
+   <tr><td>An agent that once saw "access failed" may repeat it from chat history.</td><td>The prompt tells every agent to retry its tools every time.</td></tr>
+   <tr><td>Connector names must match exactly, or consent fails.</td><td>Use the connector's exact display name.</td></tr>
+  </tbody>
+ </table>
+</div>
+
+<div class="amt-sec">
+ <h2>Next: from internal tool to product</h2>
+ <p>I am turning the same design into a product: one orchestrator, one agent per channel, read only by default, approval for changes, shared memory. A prototype already runs on live data for Global Horeca Lab, my HoReCa marketing test lab, with morning checks that report to the head agent every day.</p>
+</div>
+
+</main>
+
+<footer>
+  <p>Veronica Pasqualin · International Digital Marketing Manager (PPC, SEO, GEO) · MSc Artificial Intelligence, University of Bath</p>
+</footer>
+
+<script>
+{document.querySelectorAll('.shot img').forEach(img=>{const miss=()=>img.closest('.shot').classList.add('missing');if(img.complete&&!img.naturalWidth)miss();img.addEventListener('error',miss)})}
+</script>
+</body>
+</html>

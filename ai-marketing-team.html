@@ -178,7 +178,7 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
   <figure class="shot"><div class="ph">Screenshot: the team app, with a chat per manager</div><img src="images/ai-marketing-team/team-chat.png" width="1091" height="879" alt="The AI marketing team app: a sidebar with nine channel managers and Sofia, the Head of Digital Marketing, building a team strategy, with Tracker, Team strategy, Library, Outputs, Skills, Reports and Memory buttons"><figcaption>One chat per manager. Here Sofia, the Head of Digital Marketing, checks HubSpot while building the team strategy.</figcaption></figure>
 </header>
 <nav class="toc" aria-label="On this page"><b>On this page</b><ol>
-<li><a href="#why">Why build an AI marketing team?</a></li><li><a href="#how">How does it work?</a></li><li><a href="#team">Which agents are in the team?</a></li><li><a href="#capabilities">What can it do?</a></li><li><a href="#safety">How is it kept safe?</a></li><li><a href="#learning">How do the agents learn?</a></li><li><a href="#monitoring">Daily monitoring</a></li><li><a href="#lessons">Lessons</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
+<li><a href="#why">Why build an AI marketing team?</a></li><li><a href="#how">How does it work?</a></li><li><a href="#team">Which agents are in the team?</a></li><li><a href="#capabilities">What can it do?</a></li><li><a href="#safety">How is it kept safe?</a></li><li><a href="#learning">How do the agents learn?</a></li><li><a href="#monitoring">Daily monitoring</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
 <div class="amt-sec">
  <h2 id="why">Why build an AI marketing team?</h2>
  <p>Because answering one cross-channel question by hand took days. Our marketing data sits in Google Ads, LinkedIn, GA4, Search Console, HubSpot, Microsoft Clarity and Semrush. Answering a simple question such as "which leads did our ads bring this month?" meant exporting from several tools and joining the numbers by hand. Nobody had time to watch every channel every morning.</p>
@@ -285,21 +285,6 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
  <h2 id="monitoring">How does the daily monitoring work?</h2>
  <p>A scheduled task checks the accounts every weekday and alerts me when something is off. It looks for wasted ad spend and anomalies, writes a report into the app and sends me a push notification when something is off. The first full analysis found that tracking was broken: ad clicks and recorded sessions didn't match, so ad spend couldn't be tied to leads. Fixing measurement became the team's first priority.</p>
  <figure class="shot"><div class="ph">Screenshot: a morning report</div><img src="images/ai-marketing-team/morning-report.png" alt="A morning report at the top of a manager's chat"><figcaption>Morning reports appear at the top of each chat; Sofia turns them into the day's brief.</figcaption></figure>
-</div>
-
-<div class="amt-sec">
- <h2 id="lessons">What did I learn building it?</h2>
- <p>That most failures come from connections and size limits, not from the model's reasoning. These are the rules I now follow.</p>
- <table class="stack">
-  <thead><tr><th>Lesson</th><th>What I do now</th></tr></thead>
-  <tbody>
-   <tr><td>Most problems came from connections and size limits, not from the agents' reasoning.</td><td>Keep tool descriptions under 1 KB and trim tool results to about 28 KB.</td></tr>
-   <tr><td>A tool definition that is too long silently breaks the agent that owns it.</td><td>Test each agent with one question after every change.</td></tr>
-   <tr><td>Large pulls fail, for example every CRM contact at once.</td><td>Always filter by date.</td></tr>
-   <tr><td>An agent that once saw "access failed" may repeat it from chat history.</td><td>The prompt tells every agent to retry its tools every time.</td></tr>
-   <tr><td>Connector names must match exactly, or consent fails.</td><td>Use the connector's exact display name.</td></tr>
-  </tbody>
- </table>
 </div>
 
 <div class="amt-sec">

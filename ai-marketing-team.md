@@ -90,16 +90,6 @@ Through memory, feedback and written skills. Each agent keeps a long-term memory
 
 A scheduled task checks the accounts every weekday, looks for wasted ad spend and anomalies, writes a report into the app and sends a push notification when something is off. The first full analysis found broken tracking, so fixing measurement became the team's first priority.
 
-## What did I learn building it?
-
-| Lesson | What I do now |
-| --- | --- |
-| Most problems came from connections and size limits, not reasoning | Keep tool descriptions under 1 KB, trim results to about 28 KB |
-| A tool definition that is too long silently breaks its agent | Test each agent with one question after every change |
-| Large pulls fail | Always filter by date |
-| An agent that saw "access failed" may repeat it | Tell every agent to retry its tools every time |
-| Connector names must match exactly | Use the connector's exact display name |
-
 ## Frequently asked questions
 
 ### What is a multi-agent marketing team?

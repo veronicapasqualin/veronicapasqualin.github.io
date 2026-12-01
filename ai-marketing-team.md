@@ -35,6 +35,8 @@ Because answering one cross-channel question by hand took days. Our marketing da
 
 One orchestrator agent coordinates eight channel agents. Each agent owns one channel: it reads that channel's live data, knows my documents and my GEO/AEO guidelines, and decides for itself what to check before it answers. I talk to any of them in plain English, and the orchestrator brings their findings together.
 
+I designed and built the integration between Claude and each marketing platform myself: the tools the agents use to read and change data, the agent roles and their instructions, the approval workflow, the shared memory and the daily monitoring.
+
 - Read: live data from Google Ads, LinkedIn, GA4, Search Console, HubSpot and Clarity; email and files read only.
 - Act: real changes (keywords, ads, budgets, LinkedIn posts, HubSpot updates, website edits), each only after my approval, with a second confirmation when spend goes up, and every action logged.
 - Memory and a daily check sit beside the orchestrator.

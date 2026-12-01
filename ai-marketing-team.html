@@ -40,7 +40,7 @@
         "AI agents",
         "Generative engine optimisation"
       ],
-      "keywords": "AI marketing team, multi-agent, AI agents, Google Ads, GA4, HubSpot, marketing operations"
+      "keywords": "AI marketing team, multi-agent, AI agents, AI engineering, Claude integration, Google Ads, GA4, HubSpot, marketing operations"
     },
     {
       "@type": "Person",
@@ -163,7 +163,7 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
   <a href="index.html#projects" class="back-link">← Back to portfolio</a>
   <nav aria-label="Breadcrumb" class="crumbs"><a href="index.html">Home</a> › <a href="index.html#projects">Case studies</a> › <span>AI marketing team</span></nav>
 <header>
-  <p class="playbook-label">Case study · AI agents · Marketing operations</p>
+  <p class="playbook-label">Case study · AI engineering · Marketing operations</p>
   <h1>I built a multi-agent digital marketing team on Claude</h1>
   <p class="playbook-intro">Eight AI agents that read all my marketing data and make real changes in Google Ads, LinkedIn, HubSpot and on the website, each one only after my approval, plus an orchestrator agent, shared long-term memory that learns from my feedback, and a daily monitoring job.</p>
   <p class="byline">By <a href="index.html">Veronica Pasqualin</a> · Published <time datetime="2026-12-01">1 December 2026</time> · 8 min read</p>
@@ -187,6 +187,7 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
 <div class="amt-sec">
  <h2 id="how">How does the multi-agent marketing team work?</h2>
  <p>One orchestrator agent coordinates eight channel agents. Each agent owns one channel: it reads that channel's live data, knows my documents and my GEO/AEO guidelines, and decides for itself what to check before it answers. I talk to any of them in plain English, and the orchestrator brings their findings together.</p>
+ <p>I designed and built the integration between Claude and each marketing platform myself: the tools the agents use to read and change data, the agent roles and their instructions, the approval workflow, the shared memory and the daily monitoring.</p>
  <div class="fig" role="img" aria-label="Architecture: I talk to the app; Sofia orchestrates eight channel agents; agents read live marketing data; changes go through an approval gate; memory and a daily job sit alongside.">
  <svg class="desk" viewBox="0 0 760 430" xmlns="http://www.w3.org/2000/svg" font-family="Inter,system-ui,sans-serif">
   <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>

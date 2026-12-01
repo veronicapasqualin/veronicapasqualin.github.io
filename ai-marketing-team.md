@@ -100,10 +100,6 @@ A scheduled task checks the accounts every weekday, looks for wasted ad spend an
 | An agent that saw "access failed" may repeat it | Tell every agent to retry its tools every time |
 | Connector names must match exactly | Use the connector's exact display name |
 
-## What comes next?
-
-A sellable product built on the same design: one orchestrator, one agent per channel, real actions behind an approval, shared memory. A prototype already runs on live data for Global Horeca Lab, with morning checks that report to the head agent every day.
-
 ## Frequently asked questions
 
 ### What is a multi-agent marketing team?

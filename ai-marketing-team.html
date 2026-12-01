@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://veronicapasqualin.github.io/ai-marketing-team.html" />
   <meta property="og:image" content="https://veronicapasqualin.github.io/images/ai-marketing-team/team-chat.png" />
   <link rel="alternate" type="text/markdown" href="ai-marketing-team.md" title="Markdown version" />
-  <meta property="og:description" content="Nine Claude agents read live marketing data, act only with approval, learn from feedback and monitor the accounts every weekday." />
+  <meta property="og:description" content="Nine AI agents read live marketing data, make real changes only with my approval, learn from feedback and check every account each morning." />
   <meta property="article:published_time" content="2026-12-01" />
   <script type="application/ld+json">
 {
@@ -22,7 +22,7 @@
       "@type": "Article",
       "@id": "https://veronicapasqualin.github.io/ai-marketing-team.html#article",
       "headline": "I built a multi-agent digital marketing team on Claude",
-      "description": "Nine Claude agents, eight channel managers and an orchestrator, read live marketing data, act only with approval, learn from feedback and monitor the accounts every weekday.",
+      "description": "Nine AI agents, eight channel managers and an orchestrator, read live marketing data, make real changes only with approval, learn from feedback and check every account each morning.",
       "datePublished": "2026-12-01",
       "dateModified": "2026-12-01",
       "image": "https://veronicapasqualin.github.io/images/ai-marketing-team/team-chat.png",
@@ -37,11 +37,10 @@
       "about": [
         "Multi-agent systems",
         "Marketing operations",
-        "Claude",
-        "Model Context Protocol",
+        "AI agents",
         "Generative engine optimisation"
       ],
-      "keywords": "AI marketing team, multi-agent, Claude, MCP, Google Ads, GA4, HubSpot, marketing automation"
+      "keywords": "AI marketing team, multi-agent, AI agents, Google Ads, GA4, HubSpot, marketing operations"
     },
     {
       "@type": "Person",
@@ -84,7 +83,7 @@
           "name": "What is a multi-agent marketing team?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A set of AI agents that each own one marketing channel, such as Google Ads, LinkedIn or SEO, plus an orchestrator agent that asks them questions in parallel and combines their answers into one plan. In this project all nine agents are personas of the same Claude model with different prompts, tools and context."
+            "text": "A set of AI agents that each own one marketing channel, such as Google Ads, LinkedIn or SEO, plus an orchestrator agent that asks them questions in parallel and combines their answers into one plan. Each agent has its own role, data and working methods."
           }
         },
         {
@@ -97,10 +96,10 @@
         },
         {
           "@type": "Question",
-          "name": "Do you need to fine-tune a model to build this?",
+          "name": "Do the agents get better over time?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. There is no fine-tuning. The agents improve through a long-term memory of facts and decisions, thumbs-up and thumbs-down feedback that becomes standing rules, and skills: working methods written once and followed every time."
+            "text": "Yes. They keep a long-term memory of facts and decisions, my thumbs-up and thumbs-down feedback becomes standing rules, and they follow working methods I write once."
           }
         },
         {
@@ -108,15 +107,15 @@
           "name": "Which data sources does the team read?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Google Ads, LinkedIn Ads and the LinkedIn company page, GA4, Search Console, HubSpot and Microsoft Clarity through Windsor.ai; keyword data from Semrush; HubSpot directly; and Outlook email and SharePoint through Microsoft 365, read only."
+            "text": "Google Ads, LinkedIn Ads and the LinkedIn company page, GA4, Search Console, HubSpot, Microsoft Clarity and keyword research data, plus my email and shared folders, read only."
           }
         },
         {
           "@type": "Question",
-          "name": "Did it need developers or new software?",
+          "name": "Who decides what the agents do?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. It was built by talking to Claude, as one HTML page published as a Claude artifact, using connectors and Claude's own storage and scheduled tasks. Most of it was built in two days."
+            "text": "I do. The agents analyse, recommend and prepare changes; I approve, reject or correct them, and every decision is logged."
           }
         }
       ]
@@ -166,19 +165,19 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
 <header>
   <p class="playbook-label">Case study · AI agents · Marketing operations</p>
   <h1>I built a multi-agent digital marketing team on Claude</h1>
-  <p class="playbook-intro">Eight tool-using Claude agents that read all my marketing data and make real changes in Google Ads, LinkedIn, HubSpot and on the website, each one only after my approval, plus an orchestrator agent, shared long-term memory that learns from my feedback, and a daily monitoring job.</p>
+  <p class="playbook-intro">Eight AI agents that read all my marketing data and make real changes in Google Ads, LinkedIn, HubSpot and on the website, each one only after my approval, plus an orchestrator agent, shared long-term memory that learns from my feedback, and a daily monitoring job.</p>
   <p class="byline">By <a href="index.html">Veronica Pasqualin</a> · Published <time datetime="2026-12-01">1 December 2026</time> · 8 min read</p>
-  <div class="tldr"><b>TL;DR</b> I built a marketing team of nine Claude agents inside one web page: eight channel managers and an orchestrator. They read live data from Google Ads, LinkedIn, GA4, Search Console, HubSpot, Clarity and Semrush, make real changes (keywords, Google Ads, LinkedIn posts, HubSpot, the website) only after my approval, learn from my feedback through memory instead of fine-tuning, and a scheduled job checks the accounts every weekday.</div>
+  <div class="tldr"><b>TL;DR</b> I built a marketing team of nine AI agents: eight channel managers and a Head of Digital Marketing who coordinates them. They read live data from Google Ads, LinkedIn, GA4, Search Console, HubSpot and Clarity, make real changes (keywords, ads, LinkedIn posts, HubSpot, the website) only after my approval, learn from my feedback, and check every account each morning.</div>
   <div class="amt-stats">
    <div><b>9</b><span>agents: 8 channel managers and 1 orchestrator</span></div>
-   <div><b>10+</b><span>data sources through MCP connectors</span></div>
-   <div><b>0</b><span>fine-tuning: agents learn from memory and feedback</span></div>
+   <div><b>10+</b><span>marketing data sources read live</span></div>
+   <div><b>Daily</b><span>automatic checks across every channel</span></div>
    <div><b>100%</b><span>of platform changes need my approval</span></div>
   </div>
   <figure class="shot"><div class="ph">Screenshot: the team app, with a chat per manager</div><img src="images/ai-marketing-team/team-chat.png" width="1091" height="879" alt="The AI marketing team app: a sidebar with nine channel managers and Sofia, the Head of Digital Marketing, building a team strategy, with Tracker, Team strategy, Library, Outputs, Skills, Reports and Memory buttons"><figcaption>One chat per manager. Here Sofia, the Head of Digital Marketing, checks HubSpot while building the team strategy.</figcaption></figure>
 </header>
 <nav class="toc" aria-label="On this page"><b>On this page</b><ol>
-<li><a href="#why">Why build an AI marketing team?</a></li><li><a href="#how">How does it work?</a></li><li><a href="#team">Which agents are in the team?</a></li><li><a href="#capabilities">What can it do?</a></li><li><a href="#safety">How is it kept safe?</a></li><li><a href="#learning">How do the agents learn?</a></li><li><a href="#monitoring">Daily monitoring</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
+<li><a href="#why">Why build an AI marketing team?</a></li><li><a href="#how">How does it work?</a></li><li><a href="#team">Which agents are in the team?</a></li><li><a href="#capabilities">What can it do?</a></li><li><a href="#safety">How is it kept safe?</a></li><li><a href="#learning">How do the agents improve?</a></li><li><a href="#monitoring">Daily monitoring</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
 <div class="amt-sec">
  <h2 id="why">Why build an AI marketing team?</h2>
  <p>Because answering one cross-channel question by hand took days. Our marketing data sits in Google Ads, LinkedIn, GA4, Search Console, HubSpot, Microsoft Clarity and Semrush. Answering a simple question such as "which leads did our ads bring this month?" meant exporting from several tools and joining the numbers by hand. Nobody had time to watch every channel every morning.</p>
@@ -187,8 +186,8 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
 
 <div class="amt-sec">
  <h2 id="how">How does the multi-agent marketing team work?</h2>
- <p>One orchestrator agent coordinates eight channel agents, and each agent reads live data through MCP connectors. The whole app is a single-page web app published as a Claude artifact. Each manager is a persona of the same Claude model, with its own system prompt, its own tools and its own context: channel knowledge, my documents and my GEO/AEO guidelines. The tools are MCP calls, and the model decides which tools to call and with what parameters.</p>
- <div class="fig" role="img" aria-label="Architecture: I talk to the app; Sofia orchestrates eight channel agents; agents read data through MCP connectors; changes go through an approval gate; memory and a daily job sit alongside.">
+ <p>One orchestrator agent coordinates eight channel agents. Each agent owns one channel: it reads that channel's live data, knows my documents and my GEO/AEO guidelines, and decides for itself what to check before it answers. I talk to any of them in plain English, and the orchestrator brings their findings together.</p>
+ <div class="fig" role="img" aria-label="Architecture: I talk to the app; Sofia orchestrates eight channel agents; agents read live marketing data; changes go through an approval gate; memory and a daily job sit alongside.">
  <svg class="desk" viewBox="0 0 760 430" xmlns="http://www.w3.org/2000/svg" font-family="Inter,system-ui,sans-serif">
   <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
   <g fill="none" stroke="currentColor" stroke-opacity=".45" stroke-width="1.25">
@@ -202,7 +201,7 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
    <text x="380" y="64" text-anchor="middle" font-size="11.5" fill-opacity=".7">questions, files, approvals, feedback</text>
    <rect x="260" y="100" width="240" height="56" rx="8" fill="#8d96ff" fill-opacity=".14" stroke="#8d96ff" stroke-width="2"/>
    <text x="380" y="124" text-anchor="middle" font-weight="600">Sofia, orchestrator</text>
-   <text x="380" y="142" text-anchor="middle" font-size="11.5" fill-opacity=".7">calls the other agents as tools, in parallel</text>
+   <text x="380" y="142" text-anchor="middle" font-size="11.5" fill-opacity=".7">calls the other agents in parallel</text>
    <rect x="12" y="104" width="152" height="48" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45"/>
    <text x="88" y="125" text-anchor="middle" font-weight="600">Memory</text>
    <text x="88" y="142" text-anchor="middle" font-size="11.5" fill-opacity=".7">facts, feedback, skills</text>
@@ -210,37 +209,37 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
    <text x="672" y="125" text-anchor="middle" font-weight="600">Daily job</text>
    <text x="672" y="142" text-anchor="middle" font-size="11.5" fill-opacity=".7">anomalies, push alert</text>
    <rect x="40" y="180" width="680" height="82" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45"/>
-   <text x="380" y="204" text-anchor="middle" font-weight="600">Eight channel managers, each with its own prompt, tools and context</text>
+   <text x="380" y="204" text-anchor="middle" font-weight="600">Eight channel managers, each with its own data, skills and memory</text>
    <text x="380" y="228" text-anchor="middle" font-size="11.5" fill-opacity=".7">Google Ads · LinkedIn · Analytics · CRM · SEO · Technical SEO</text>
    <text x="380" y="246" text-anchor="middle" font-size="11.5" fill-opacity=".7">AI visibility · Digital PR and events</text>
    <rect x="40" y="296" width="320" height="104" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45"/>
-   <text x="200" y="320" text-anchor="middle" font-weight="600">Read: MCP connectors</text>
-   <text x="200" y="344" text-anchor="middle" font-size="11.5" fill-opacity=".7">Windsor.ai: Google Ads, LinkedIn, GA4,</text>
+   <text x="200" y="320" text-anchor="middle" font-weight="600">Read: live data</text>
+   <text x="200" y="344" text-anchor="middle" font-size="11.5" fill-opacity=".7">Google Ads, LinkedIn, GA4,</text>
    <text x="200" y="362" text-anchor="middle" font-size="11.5" fill-opacity=".7">Search Console, HubSpot, Clarity</text>
-   <text x="200" y="380" text-anchor="middle" font-size="11.5" fill-opacity=".7">Semrush · HubSpot · Outlook (read only)</text>
+   <text x="200" y="380" text-anchor="middle" font-size="11.5" fill-opacity=".7">email and files (read only)</text>
    <rect x="400" y="296" width="320" height="104" rx="8" fill="#4cc38a" fill-opacity=".12" stroke="#4cc38a" stroke-width="2"/>
    <text x="560" y="320" text-anchor="middle" font-weight="600">Act: real changes, after my approval</text>
    <text x="560" y="344" text-anchor="middle" font-size="11.5" fill-opacity=".7">keywords, ads, budgets, LinkedIn posts</text>
-   <text x="560" y="362" text-anchor="middle" font-size="11.5" fill-opacity=".7">HubSpot updates, website edits in Elementor</text>
+   <text x="560" y="362" text-anchor="middle" font-size="11.5" fill-opacity=".7">HubSpot updates, website edits</text>
    <text x="560" y="380" text-anchor="middle" font-size="11.5" fill-opacity=".7">2nd confirmation if spend rises · all logged</text>
   </g>
  </svg>
- <svg class="mob" viewBox="0 0 320 694" xmlns="http://www.w3.org/2000/svg" font-family="Inter,system-ui,sans-serif"><defs><marker id="arm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs><g fill="none" stroke="currentColor" stroke-opacity=".45" stroke-width="1.25"><path d="M160 72V174" marker-end="url(#arm)"/><path d="M80 154V174" marker-end="url(#arm)"/><path d="M240 154V174" marker-end="url(#arm)"/><path d="M160 236V256" marker-end="url(#arm)"/><path d="M140 378V398" marker-end="url(#arm)"/><path d="M292 378V540" marker-end="url(#arm)"/></g><g fill="currentColor"><rect x="10" y="10" width="300" height="62" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45"/><text x="160.0" y="36" text-anchor="middle" font-size="16" font-weight="600">Me, in the chat app</text><text x="160.0" y="58" text-anchor="middle" font-size="14" fill-opacity=".75">questions, files, approvals</text><rect x="10" y="92" width="140" height="62" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45"/><text x="80.0" y="118" text-anchor="middle" font-size="15" font-weight="600">Memory</text><text x="80.0" y="140" text-anchor="middle" font-size="13" fill-opacity=".75">facts, feedback</text><rect x="170" y="92" width="140" height="62" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45"/><text x="240.0" y="118" text-anchor="middle" font-size="15" font-weight="600">Daily job</text><text x="240.0" y="140" text-anchor="middle" font-size="13" fill-opacity=".75">anomaly alerts</text><rect x="10" y="174" width="300" height="62" rx="8" fill="#8d96ff" fill-opacity=".14" stroke="#8d96ff" stroke-width="2"/><text x="160.0" y="200" text-anchor="middle" font-size="16" font-weight="600">Sofia, orchestrator</text><text x="160.0" y="222" text-anchor="middle" font-size="14" fill-opacity=".75">calls the agents in parallel</text><rect x="10" y="256" width="300" height="122" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45"/><text x="160.0" y="282" text-anchor="middle" font-size="16" font-weight="600">Eight channel managers</text><text x="160.0" y="304" text-anchor="middle" font-size="14" fill-opacity=".75">own prompt, tools, context</text><text x="160.0" y="324" text-anchor="middle" font-size="14" fill-opacity=".75">Google Ads · LinkedIn · GA4</text><text x="160.0" y="344" text-anchor="middle" font-size="14" fill-opacity=".75">CRM · SEO · Technical SEO</text><text x="160.0" y="364" text-anchor="middle" font-size="14" fill-opacity=".75">AI visibility · PR &amp; events</text><rect x="10" y="398" width="262" height="122" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45"/><text x="141.0" y="424" text-anchor="middle" font-size="16" font-weight="600">Read: MCP connectors</text><text x="141.0" y="446" text-anchor="middle" font-size="13.5" fill-opacity=".75">Windsor.ai: Google Ads,</text><text x="141.0" y="466" text-anchor="middle" font-size="13.5" fill-opacity=".75">LinkedIn, GA4, Search Console,</text><text x="141.0" y="486" text-anchor="middle" font-size="13.5" fill-opacity=".75">HubSpot, Clarity · Semrush</text><text x="141.0" y="506" text-anchor="middle" font-size="13.5" fill-opacity=".75">Outlook (read only)</text><rect x="10" y="540" width="300" height="142" rx="8" fill="#4cc38a" fill-opacity=".12" stroke="#4cc38a" stroke-width="2"/><text x="160.0" y="566" text-anchor="middle" font-size="16" font-weight="600">Act: after my approval</text><text x="160.0" y="588" text-anchor="middle" font-size="14" fill-opacity=".75">keywords, ads, budgets</text><text x="160.0" y="608" text-anchor="middle" font-size="14" fill-opacity=".75">LinkedIn posts, HubSpot</text><text x="160.0" y="628" text-anchor="middle" font-size="14" fill-opacity=".75">website edits in Elementor</text><text x="160.0" y="648" text-anchor="middle" font-size="14" fill-opacity=".75">2nd OK if spend rises</text><text x="160.0" y="668" text-anchor="middle" font-size="14" fill-opacity=".75">every action logged</text></g></svg>
+ <svg class="mob" viewBox="0 0 320 694" xmlns="http://www.w3.org/2000/svg" font-family="Inter,system-ui,sans-serif"><defs><marker id="arm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs><g fill="none" stroke="currentColor" stroke-opacity=".45" stroke-width="1.25"><path d="M160 72V174" marker-end="url(#arm)"/><path d="M80 154V174" marker-end="url(#arm)"/><path d="M240 154V174" marker-end="url(#arm)"/><path d="M160 236V256" marker-end="url(#arm)"/><path d="M140 378V398" marker-end="url(#arm)"/><path d="M292 378V540" marker-end="url(#arm)"/></g><g fill="currentColor"><rect x="10" y="10" width="300" height="62" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45"/><text x="160.0" y="36" text-anchor="middle" font-size="16" font-weight="600">Me, in the chat app</text><text x="160.0" y="58" text-anchor="middle" font-size="14" fill-opacity=".75">questions, files, approvals</text><rect x="10" y="92" width="140" height="62" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45"/><text x="80.0" y="118" text-anchor="middle" font-size="15" font-weight="600">Memory</text><text x="80.0" y="140" text-anchor="middle" font-size="13" fill-opacity=".75">facts, feedback</text><rect x="170" y="92" width="140" height="62" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45"/><text x="240.0" y="118" text-anchor="middle" font-size="15" font-weight="600">Daily job</text><text x="240.0" y="140" text-anchor="middle" font-size="13" fill-opacity=".75">anomaly alerts</text><rect x="10" y="174" width="300" height="62" rx="8" fill="#8d96ff" fill-opacity=".14" stroke="#8d96ff" stroke-width="2"/><text x="160.0" y="200" text-anchor="middle" font-size="16" font-weight="600">Sofia, orchestrator</text><text x="160.0" y="222" text-anchor="middle" font-size="14" fill-opacity=".75">calls the agents in parallel</text><rect x="10" y="256" width="300" height="122" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45"/><text x="160.0" y="282" text-anchor="middle" font-size="16" font-weight="600">Eight channel managers</text><text x="160.0" y="304" text-anchor="middle" font-size="14" fill-opacity=".75">own data, skills, memory</text><text x="160.0" y="324" text-anchor="middle" font-size="14" fill-opacity=".75">Google Ads · LinkedIn · GA4</text><text x="160.0" y="344" text-anchor="middle" font-size="14" fill-opacity=".75">CRM · SEO · Technical SEO</text><text x="160.0" y="364" text-anchor="middle" font-size="14" fill-opacity=".75">AI visibility · PR &amp; events</text><rect x="10" y="398" width="262" height="122" rx="8" fill="none" stroke="currentColor" stroke-opacity=".45"/><text x="141.0" y="424" text-anchor="middle" font-size="16" font-weight="600">Read: live data</text><text x="141.0" y="446" text-anchor="middle" font-size="13.5" fill-opacity=".75">Google Ads, LinkedIn,</text><text x="141.0" y="466" text-anchor="middle" font-size="13.5" fill-opacity=".75">GA4, Search Console,</text><text x="141.0" y="486" text-anchor="middle" font-size="13.5" fill-opacity=".75">HubSpot, Clarity</text><text x="141.0" y="506" text-anchor="middle" font-size="13.5" fill-opacity=".75">email and files (read only)</text><rect x="10" y="540" width="300" height="142" rx="8" fill="#4cc38a" fill-opacity=".12" stroke="#4cc38a" stroke-width="2"/><text x="160.0" y="566" text-anchor="middle" font-size="16" font-weight="600">Act: after my approval</text><text x="160.0" y="588" text-anchor="middle" font-size="14" fill-opacity=".75">keywords, ads, budgets</text><text x="160.0" y="608" text-anchor="middle" font-size="14" fill-opacity=".75">LinkedIn posts, HubSpot</text><text x="160.0" y="628" text-anchor="middle" font-size="14" fill-opacity=".75">website edits</text><text x="160.0" y="648" text-anchor="middle" font-size="14" fill-opacity=".75">2nd OK if spend rises</text><text x="160.0" y="668" text-anchor="middle" font-size="14" fill-opacity=".75">every action logged</text></g></svg>
  </div>
- <p class="note">Built with: Claude (Anthropic), Claude artifacts and their runtime (model calls, connectors, storage), MCP connectors for Windsor.ai, Semrush, HubSpot and Microsoft 365, and Claude scheduled tasks. No developers, no fine-tuning, no new software licences.</p>
+ 
 </div>
 
 <div class="amt-sec">
  <h2 id="team">Which agents are in the team, and what does each one do?</h2>
  <p>Nine agents: one Head of Digital Marketing and eight channel managers, each with its own data. The agents are invented characters. Sofia sees every channel; the others see only their own. They always answer in English unless I ask otherwise.</p>
  <div class="team">
-  <div class="agent lead"><b>Sofia Rossi</b><small>Head of Digital Marketing · orchestrator</small><p>Sees every channel, calls the other managers in parallel, combines their reports into one plan and leaves notes that brief the team. Knows my GEO/AEO skill and can run keyword research in Semrush.</p></div>
+  <div class="agent lead"><b>Sofia Rossi</b><small>Head of Digital Marketing · orchestrator</small><p>Sees every channel, calls the other managers in parallel, combines their reports into one plan and leaves notes that brief the team. Knows my GEO/AEO guidelines.</p></div>
   <div class="agent"><b>Giulia Ferri</b><small>Google Ads</small><p>Wasted search terms, pacing, conversions. Adds keywords and negative keywords, edits campaigns and ads, pauses and changes budgets.</p></div>
   <div class="agent"><b>Marco Bianchi</b><small>LinkedIn Ads and company page</small><p>Campaigns, followers, posts and competitors. Edits LinkedIn campaigns and publishes posts on the company page.</p></div>
   <div class="agent"><b>Luca Romano</b><small>Analytics (GA4)</small><p>Checks that tracking works and that sessions match clicks.</p></div>
   <div class="agent"><b>Sara Conti</b><small>CRM (HubSpot)</small><p>Separates real leads from imports, counts contacts by day and source, and updates HubSpot records.</p></div>
-  <div class="agent"><b>Paolo Greco</b><small>SEO</small><p>Search Console and Semrush keyword research, guided by my GEO/AEO skill. Works on site pages in Elementor.</p></div>
-  <div class="agent"><b>Davide Moretti</b><small>Technical SEO</small><p>Devices, sitemaps and user behaviour in Microsoft Clarity. Fixes technical issues on the website.</p></div>
+  <div class="agent"><b>Paolo Greco</b><small>SEO</small><p>Search Console and keyword research, guided by my GEO/AEO guidelines. Works on site pages.</p></div>
+  <div class="agent"><b>Davide Moretti</b><small>Technical SEO</small><p>Devices, sitemaps and user behaviour. Fixes technical issues on the website.</p></div>
   <div class="agent"><b>Elena Marino</b><small>AI visibility</small><p>Traffic from ChatGPT, Perplexity, Gemini, Copilot and Claude, and how often we are cited.</p></div>
   <div class="agent"><b>Chiara Esposito</b><small>Digital PR and events</small><p>Keeps a shared PR and events tracker and works out cost per lead after each event.</p></div>
  </div>
@@ -251,12 +250,12 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
  <h2 id="capabilities">What can the AI marketing team do?</h2>
  <p>It answers marketing questions from live data, works on several channels in parallel, reads files, email and shared folders, and makes real changes on the platforms once I approve them.</p>
  <div class="amt-grid">
-  <div class="card"><h3>Answer from live data</h3><p>Every agent calls its tools before giving a number, and says when a source failed instead of guessing.</p></div>
+  <div class="card"><h3>Answer from live data</h3><p>Every agent checks live data before giving a number, and says when a source failed instead of guessing.</p></div>
   <div class="card"><h3>Work in parallel</h3><p>I can chat with several managers at once while others are still working.</p></div>
   <div class="card"><h3>Read my files</h3><p>Attach Excel, CSV, PDF, text or images to any chat, or paste a screenshot.</p></div>
-  <div class="card"><h3>Read email and shared folders</h3><p>Search and read my Outlook email and SharePoint/OneDrive, read only: never send, reply, move, edit or delete.</p></div>
+  <div class="card"><h3>Read email and shared folders</h3><p>Search and read my email and shared folders, read only: never send, reply, move, edit or delete.</p></div>
   <div class="card"><h3>Make real changes</h3><p>Add keywords and negatives, edit Google Ads campaigns, ads and budgets, publish LinkedIn page posts and update HubSpot. Each change shows an approval card first.</p></div>
-  <div class="card"><h3>Work on the website</h3><p>In the Claude desktop app, agents drive the browser to edit pages in Elementor, check the live site and search Google. Every click or keystroke needs my approval.</p></div>
+  <div class="card"><h3>Work on the website</h3><p>Agents edit pages, check the live site and search Google. Every click or keystroke needs my approval.</p></div>
   <div class="card"><h3>Keep a PR and events tracker</h3><p>Events, reviews, statements and coverage with dates, owners, budget and results.</p></div>
  </div>
  <figure class="shot"><div class="ph">Screenshot: an approval card for a proposed change</div><img src="images/ai-marketing-team/approval-card.png" alt="An approval card showing exactly what will change and why, with Approve and Don't allow buttons"><figcaption>Nothing changes on a platform until I click Approve. Changes that raise spend ask a second time.</figcaption></figure>
@@ -275,15 +274,15 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
 </div>
 
 <div class="amt-sec">
- <h2 id="learning">How do the agents learn without fine-tuning?</h2>
- <p>Through memory, feedback and written skills, not by retraining the model. Each agent has a long-term memory of facts and decisions, saved by the agent, by Sofia, by me or by Claude. My thumbs-up and thumbs-down become standing rules and style examples. Skills are working methods I write once, such as my GEO/AEO guide, and the agent follows them every time. Chats, memory and feedback are stored in the app on claude.ai, so they follow me on any computer.</p>
+ <h2 id="learning">How do the agents get better over time?</h2>
+ <p>Through memory, feedback and written skills. Each agent keeps a long-term memory of facts and decisions. My thumbs-up and thumbs-down become standing rules and style examples. Skills are working methods I write once, such as my GEO/AEO guide, and the agents follow them every time.</p>
  <figure class="shot"><div class="ph">Screenshot: an agent correcting itself</div><img src="images/ai-marketing-team/agent-correction.png" width="1892" height="895" loading="lazy" alt="Elena, the AI visibility agent, re-reads live GA4 data, finds 11 real AI-referred sessions in November 2026 and corrects her own earlier answer"><figcaption>Elena re-checks live data and corrects her own earlier answer, then hands the fix to the right colleague. Property IDs and traffic figures are blurred.</figcaption></figure>
  <figure class="shot"><div class="ph">Screenshot: the Memory panel</div><img src="images/ai-marketing-team/memory.png" alt="The memory panel with facts and decisions saved per agent and for the whole team"><figcaption>Memory: facts per agent or for the whole team, with who saved them.</figcaption></figure>
 </div>
 
 <div class="amt-sec">
  <h2 id="monitoring">How does the daily monitoring work?</h2>
- <p>A scheduled task checks the accounts every weekday and alerts me when something is off. It looks for wasted ad spend and anomalies, writes a report into the app and sends me a push notification when something is off. The first full analysis found that tracking was broken: ad clicks and recorded sessions didn't match, so ad spend couldn't be tied to leads. Fixing measurement became the team's first priority.</p>
+ <p>An automatic check reviews every account each weekday morning. It looks for wasted ad spend and anomalies, writes a short report per channel and sends me a notification when something needs attention. The first full analysis found that tracking was broken: ad clicks and recorded sessions didn't match, so ad spend couldn't be tied to leads. Fixing measurement became the team's first priority.</p>
  <figure class="shot"><div class="ph">Screenshot: a morning report</div><img src="images/ai-marketing-team/morning-report.png" alt="A morning report at the top of a manager's chat"><figcaption>Morning reports appear at the top of each chat; Sofia turns them into the day's brief.</figcaption></figure>
 </div>
 
@@ -292,23 +291,23 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
  <div class="faq">
   <details>
    <summary>What is a multi-agent marketing team?</summary>
-   <p>A set of AI agents that each own one marketing channel, such as Google Ads, LinkedIn or SEO, plus an orchestrator agent that asks them questions in parallel and combines their answers into one plan. In this project all nine agents are personas of the same Claude model with different prompts, tools and context.</p>
+   <p>A set of AI agents that each own one marketing channel, such as Google Ads, LinkedIn or SEO, plus an orchestrator agent that asks them questions in parallel and combines their answers into one plan. Each agent has its own role, data and working methods.</p>
   </details>
   <details>
    <summary>Can the AI agents make changes on their own?</summary>
    <p>No. The agents do real work on the platforms: they add keywords and negative keywords, edit Google Ads campaigns, ads and budgets, publish posts on the LinkedIn company page, update HubSpot and work on the website. But every change waits for my approval: I see exactly what will change and why, changes that raise spend need a second confirmation, and every action is logged.</p>
   </details>
   <details>
-   <summary>Do you need to fine-tune a model to build this?</summary>
-   <p>No. There is no fine-tuning. The agents improve through a long-term memory of facts and decisions, thumbs-up and thumbs-down feedback that becomes standing rules, and skills: working methods written once and followed every time.</p>
+   <summary>Do the agents get better over time?</summary>
+   <p>Yes. They keep a long-term memory of facts and decisions, my thumbs-up and thumbs-down feedback becomes standing rules, and they follow working methods I write once.</p>
   </details>
   <details>
    <summary>Which data sources does the team read?</summary>
-   <p>Google Ads, LinkedIn Ads and the LinkedIn company page, GA4, Search Console, HubSpot and Microsoft Clarity through Windsor.ai; keyword data from Semrush; HubSpot directly; and Outlook email and SharePoint through Microsoft 365, read only.</p>
+   <p>Google Ads, LinkedIn Ads and the LinkedIn company page, GA4, Search Console, HubSpot, Microsoft Clarity and keyword research data, plus my email and shared folders, read only.</p>
   </details>
   <details>
-   <summary>Did it need developers or new software?</summary>
-   <p>No. It was built by talking to Claude, as one HTML page published as a Claude artifact, using connectors and Claude's own storage and scheduled tasks. Most of it was built in two days.</p>
+   <summary>Who decides what the agents do?</summary>
+   <p>I do. The agents analyse, recommend and prepare changes; I approve, reject or correct them, and every decision is logged.</p>
   </details>
  </div>
 </div>

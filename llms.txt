@@ -1,6 +1,6 @@
 # Veronica Pasqualin
 
-> International Performance Digital Marketing Manager specialising in AI-driven search, with 8+ years of experience across PPC, SEO and GEO/AEO/AIO.
+> International Performance Digital Marketing Manager specialising in AI-driven search and agentic AI, with 8+ years of experience across PPC, SEO and GEO/AEO/AIO, and hands-on experience designing and building multi-agent AI systems for marketing.
 
 Veronica works at the intersection of international search, performance marketing, analytics and AI, helping brands stay discoverable across both traditional search engines (Google) and AI-powered search ecosystems (ChatGPT, Perplexity, Gemini, AI Overviews).
 
@@ -15,6 +15,7 @@ Veronica works at the intersection of international search, performance marketin
 - International SEO, PPC and GEO/AEO/AIO strategy
 - Paid media across Google Ads, Meta, LinkedIn, TikTok, YouTube
 - AI-driven search visibility and generative discovery strategy
+- Agentic AI for marketing: multi-agent systems where an orchestrator coordinates channel agents that read live data and act only with human approval
 - Data analysis and Python-based marketing analytics
 
 ## Pages

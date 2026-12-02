@@ -10,10 +10,10 @@ aiContext:
   prerequisites: ["none"]
   contentType: "case study"
 semanticTags:
-  mainTopic: "Multi-agent AI marketing team"
+  mainTopic: "Agentic Digital Marketing Team: a multi-agent AI marketing team"
   subTopics: ["AI agents", "orchestrator agent", "approval-gated actions", "agent memory and feedback", "marketing monitoring", "GEO/AEO"]
 citationInfo:
-  preferredCitation: "Veronica Pasqualin, AI marketing team on Claude (2026)"
+  preferredCitation: "Veronica Pasqualin, Agentic Digital Marketing Team (2026)"
 ---
 
 # I built a multi-agent digital marketing team on Claude

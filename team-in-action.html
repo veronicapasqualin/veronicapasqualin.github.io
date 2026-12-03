@@ -3,104 +3,185 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>A day with my AI marketing team (interactive) | Veronica Pasqualin</title>
-  <meta name="description" content="An interactive, simulated day with my Agentic Digital Marketing Team. Meet the ten agents, see what each one proposes and try the approval step. Example data only." />
+  <title>Try the AI marketing team dashboard (demo) | Veronica Pasqualin</title>
+  <meta name="description" content="A demo replica of the dashboard I use to work with my Agentic Digital Marketing Team. Chat with each agent by typing or dictating, and try the approval step. Invented data only." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://veronicapasqualin.github.io/team-in-action.html" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="A day with my AI marketing team (interactive)" />
-  <meta property="og:description" content="Meet the ten AI agents of my marketing team and try the approval step yourself. Simulated example data." />
+  <meta property="og:title" content="Try the AI marketing team dashboard (demo)" />
+  <meta property="og:description" content="A demo replica of my AI marketing team dashboard: chat with each agent, dictate, and try the approval step. Invented data." />
   <meta property="og:url" content="https://veronicapasqualin.github.io/team-in-action.html" />
   <meta property="og:image" content="https://veronicapasqualin.github.io/images/ai-marketing-team/team-chat.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebPage","@id":"https://veronicapasqualin.github.io/team-in-action.html#page","name":"A day with my AI marketing team (interactive)","description":"An interactive, simulated day with the Agentic Digital Marketing Team, with example data only.","url":"https://veronicapasqualin.github.io/team-in-action.html","inLanguage":["en","it"],"author":{"@id":"https://veronicapasqualin.github.io/#person"},"isPartOf":{"@id":"https://veronicapasqualin.github.io/#website"}},
+{"@type":"WebPage","@id":"https://veronicapasqualin.github.io/team-in-action.html#page","name":"Try the AI marketing team dashboard (demo)","description":"A demo replica of the team dashboard with invented data.","url":"https://veronicapasqualin.github.io/team-in-action.html","inLanguage":["en","it"],"author":{"@id":"https://veronicapasqualin.github.io/#person"},"isPartOf":{"@id":"https://veronicapasqualin.github.io/#website"}},
 {"@type":"BreadcrumbList","itemListElement":[
 {"@type":"ListItem","position":1,"name":"Home","item":"https://veronicapasqualin.github.io/"},
 {"@type":"ListItem","position":2,"name":"Agentic Digital Marketing Team","item":"https://veronicapasqualin.github.io/ai-marketing-team.html"},
-{"@type":"ListItem","position":3,"name":"A day with my AI marketing team","item":"https://veronicapasqualin.github.io/team-in-action.html"}]}]}
+{"@type":"ListItem","position":3,"name":"The team dashboard (demo)","item":"https://veronicapasqualin.github.io/team-in-action.html"}]}]}
   </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 <style>
-nav.crumbs{position:static;display:block;font-size:.9rem;color:var(--muted);margin:-24px 0 32px;padding:0;background:none;border:0}.crumbs a{color:var(--muted)}
-.tldr{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:16px;padding:16px 20px;color:var(--muted);line-height:1.8}
-.langsw{display:flex;gap:8px;margin:0 0 16px}.langsw button{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:6px 14px;cursor:pointer;font:inherit}.langsw button[aria-pressed=true]{background:var(--accent);color:#111;border-color:var(--accent)}
-.stage{display:grid;grid-template-columns:260px 1fr;gap:20px;margin-top:24px}
-@media(max-width:768px){.stage{grid-template-columns:1fr}}
-.roster{display:flex;flex-direction:column;gap:8px}
-@media(max-width:768px){.roster{flex-direction:row;overflow-x:auto;padding-bottom:6px}}
-.ag{flex:none;text-align:left;background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:14px;padding:10px 14px;cursor:pointer;font:inherit;transition:transform .15s}
-.ag:hover{transform:translateY(-2px)}.ag:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.ag[aria-pressed=true]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
-.ag b{display:block}.ag small{color:var(--muted)}.ag .done{color:#25D366;float:right}
-.panel{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:22px}
-.panel h2{margin-top:0}.panel .role{color:var(--muted);margin-top:-8px}
-.lbl{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin:18px 0 4px}
-.card{border:1px dashed var(--accent);border-radius:14px;padding:14px 16px;margin-top:8px}
-.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
-.btns button{border:0;border-radius:999px;padding:9px 18px;font:inherit;font-weight:600;cursor:pointer}
-.btns .ok{background:var(--accent);color:#111}.btns .no,.btns .why{background:transparent;color:var(--text);border:1px solid var(--border)}
-.btns button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.log{margin-top:24px;font-size:.95rem;color:var(--muted)}.log li{margin:4px 0}
-.note{font-size:.85rem;color:var(--muted);margin-top:24px}
+nav.crumbs{position:static;display:block;font-size:.9rem;color:var(--muted);margin:-24px 0 24px;padding:0;background:none;border:0}.crumbs a{color:var(--muted)}
+.app{font-family:Inter,system-ui,sans-serif;--o:#e07a5f;--bd:#2c3140;--p1:#171a23;--p2:#1d212c;background:var(--p1);border:1px solid var(--bd);border-radius:18px;overflow:hidden;color:#f2f2f2;margin-top:8px}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:14px 18px;background:var(--p2);border-bottom:1px solid var(--bd)}
+.logo{width:34px;height:34px;border-radius:9px;background:var(--o)}.top b{font-size:1.15rem}.top small{color:#b7b7c2}
+.top .sp{flex:1}.pill{border:1px solid var(--bd);border-radius:999px;padding:7px 14px;background:transparent;color:inherit;font:inherit}.pill.o{border-color:var(--o);color:var(--o)}
+.langsw{display:flex;gap:6px}.langsw button{border:1px solid var(--bd);background:transparent;color:inherit;border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit}.langsw button[aria-pressed=true]{background:var(--o);border-color:var(--o);color:#fff}
+.cols{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr)}.cols>*{min-width:0}.app{max-width:100%}.top>*{min-width:0}
+@media(max-width:800px){.cols{grid-template-columns:minmax(0,1fr)}}
+.side{padding:18px;border-right:1px solid var(--bd);background:var(--p1)}
+@media(max-width:800px){.side{border-right:0;border-bottom:1px solid var(--bd)}}
+.side h2{margin:0 0 6px;font-size:1.35rem}.side p{color:#b7b7c2;margin:0 0 14px;font-size:.95rem;line-height:1.5}
+.list{display:flex;flex-direction:column;gap:6px;max-height:560px;overflow:auto;min-width:0}
+@media(max-width:800px){.list{flex-direction:row;max-height:none;padding-bottom:6px}}
+.ag{flex:none;display:flex;align-items:center;gap:12px;text-align:left;background:transparent;color:inherit;border:1px solid transparent;border-radius:14px;padding:9px 10px;cursor:pointer;font:inherit}
+.ag[aria-pressed=true]{background:var(--p2);border-color:var(--bd)}.ag:focus-visible,.tab:focus-visible,.chip:focus-visible,.ic:focus-visible,.send:focus-visible,.btns button:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+.ag b{display:block}.ag small{color:#b7b7c2}.live{font-size:.72rem;color:#3ecf8e;border:1px solid #3ecf8e;border-radius:999px;padding:1px 8px;margin-left:6px;font-weight:400}
+.dot{margin-left:auto;width:11px;height:11px;border-radius:50%;flex:none}.dot.r{background:var(--o)}.dot.y{background:#e0a93b}
+.av{flex:none}
+.main{display:flex;flex-direction:column;min-width:0}
+.hd{padding:18px 20px 8px}.hd h2{margin:10px 0 4px;font-size:1.6rem}.hd p{margin:0;color:#b7b7c2}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;padding:8px 20px 16px;border-bottom:1px solid var(--bd)}
+.tab{border:1px solid var(--bd);background:transparent;color:inherit;border-radius:12px;padding:8px 14px;cursor:pointer;font:inherit}.tab[aria-pressed=true]{border-color:var(--o);color:var(--o)}
+.view{padding:18px 20px;min-height:260px;max-height:460px;overflow:auto}
+.cardx{background:#11141b;border:1px solid var(--bd);border-left:4px solid var(--o);border-radius:14px;padding:16px 18px;line-height:1.6}.cardx h3{margin:0 0 8px;font-size:1.05rem}
+.msg{margin:14px 0;padding:12px 16px;border-radius:14px;line-height:1.6;max-width:92%}.msg.u{background:var(--o);color:#fff;margin-left:auto}.msg.a{background:#11141b;border:1px solid var(--bd)}
+.msg img{max-width:160px;border-radius:10px;display:block}
+.prop{border:1px dashed var(--o);border-radius:14px;padding:14px 16px;margin-top:10px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}.btns button{border:0;border-radius:999px;padding:9px 18px;font:inherit;font-weight:600;cursor:pointer}.btns .ok{background:var(--o);color:#fff}.btns .no{background:transparent;color:inherit;border:1px solid var(--bd)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0 20px 12px}.chip{border:1px solid var(--bd);background:transparent;color:inherit;border-radius:999px;padding:9px 16px;cursor:pointer;font:inherit}
+.comp{display:flex;gap:10px;align-items:flex-end;padding:14px 20px;border-top:1px solid var(--bd);background:var(--p1)}
+.ic{flex:none;width:48px;height:48px;border-radius:12px;border:1px solid var(--bd);background:var(--p2);color:#f2f2f2;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.ic[aria-pressed=true]{background:#c0392b;border-color:#c0392b;animation:pulse 1.2s infinite}
+@keyframes pulse{50%{opacity:.6}}@media(prefers-reduced-motion:reduce){.ic[aria-pressed=true]{animation:none}}
+.comp textarea{flex:1;min-width:0;resize:none;height:48px;border-radius:12px;border:2px solid var(--o);background:#11141b;color:#f2f2f2;padding:12px 14px;font:inherit}
+.send{flex:none;margin-left:auto;height:48px;border:0;border-radius:12px;background:var(--o);color:#fff;font-weight:700;padding:0 20px;cursor:pointer}
+table.t{width:100%;border-collapse:collapse}.t td,.t th{border-bottom:1px solid var(--bd);padding:8px 6px;text-align:left}
+.note{font-size:.85rem;color:var(--muted);margin-top:16px}.small{color:#b7b7c2;font-size:.9rem}
+@media(max-width:600px){.comp{flex-wrap:wrap}.comp textarea{order:-1;flex:1 1 100%;height:56px}.chips,.hd,.tabs,.view,.comp{padding-left:14px;padding-right:14px}}
 </style>
 </head>
 <body class="dark">
 <main class="playbook-page">
   <a href="ai-marketing-team.html" class="back-link" id="back">← Back to the case study</a>
-  <nav aria-label="Breadcrumb" class="crumbs"><a href="index.html">Home</a> › <a href="ai-marketing-team.html">Agentic Digital Marketing Team</a> › <span>A day with the team</span></nav>
+  <nav aria-label="Breadcrumb" class="crumbs"><a href="index.html">Home</a> › <a href="ai-marketing-team.html">Agentic Digital Marketing Team</a> › <span>The team dashboard (demo)</span></nav>
   <header>
-    <p class="playbook-label" id="kicker">Interactive · Agentic AI · Human approval</p>
-    <div class="langsw" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="it">IT</button></div>
-    <h1 id="h1">A day with my AI marketing team</h1>
-    <p class="tldr" id="tldr"></p>
+    <p class="playbook-label" id="kicker"></p>
+    <h1 id="h1"></h1>
+    <p class="tldr" id="tldr" style="background:var(--card);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:16px;padding:16px 20px;color:var(--muted);line-height:1.8"></p>
   </header>
-  <div class="stage">
-    <div class="roster" id="roster" role="group" aria-label="Agents"></div>
-    <section class="panel" id="panel" aria-live="polite"></section>
+  <div class="app">
+    <div class="top"><span class="logo" aria-hidden="true"></span><b>AI Marketing Team</b><small id="sub"></small><span class="sp"></span>
+      <span class="pill" id="co">Global Horeca Lab ▾</span><span class="pill o" id="newco"></span>
+      <div class="langsw" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="it">IT</button></div></div>
+    <div class="cols">
+      <aside class="side"><h2 id="sh"></h2><p id="sp"></p><div class="list" id="list" role="group" aria-label="Agents"></div></aside>
+      <div class="main">
+        <div class="hd" id="hd"></div>
+        <div class="tabs" id="tabs" role="group" aria-label="Sections"></div>
+        <div class="view" id="view" aria-live="polite"></div>
+        <div class="chips" id="chips"></div>
+        <form class="comp" id="comp">
+          <button type="button" class="ic" id="clip" aria-label="Attach a screenshot" title="Attach a screenshot"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5l-8.6 8.6a5.5 5.5 0 0 1-7.8-7.8l9-9a3.7 3.7 0 0 1 5.2 5.2l-9 9a1.8 1.8 0 0 1-2.6-2.6l8.2-8.2"/></svg></button>
+          <input type="file" id="file" accept="image/*" hidden>
+          <textarea id="txt" rows="1"></textarea>
+          <button type="button" class="ic" id="mic" aria-pressed="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+          <button class="send" id="send" type="submit"></button>
+        </form>
+      </div>
+    </div>
   </div>
-  <ul class="log" id="log"></ul>
   <p class="note" id="note"></p>
-  <p><a class="project-link" id="cta" href="ai-marketing-team.html">Read the case study →</a></p>
+  <p><a class="project-link" id="cta" href="ai-marketing-team.html"></a></p>
 </main>
 <footer><p>Veronica Pasqualin · International Digital Marketing Manager (PPC, SEO, GEO) · MSc Artificial Intelligence, University of Bath</p></footer>
 <script>
-var UI={en:{h1:"A day with my AI marketing team",kicker:"Interactive · Agentic AI · Human approval",
-tldr:"Meet the ten agents of my team and play the part I play every day: read what each one found and decide. Nothing happens until you press approve. Everything here is simulated example data.",
-back:"← Back to the case study",cta:"Read the case study →",checked:"What I looked at",prop:"What I propose",approve:"Approve",reject:"Not now",why:"Why?",confirm:"This increases spend. Confirm again?",confirm2:"Yes, confirm",
-okmsg:"Approved and logged. Only now does anything change.",nomsg:"Rejected. Nothing changed, and that is logged too.",log:"Your decisions",none:"No decisions yet. Pick an agent.",
-note:"Simulated example for illustration. Agents, names and numbers are invented here and are not real data. How the real team works stays with me."},
-it:{h1:"Una giornata con il mio team di marketing AI",kicker:"Interattivo · AI agentica · Approvazione umana",
-tldr:"Conosci i dieci agenti del mio team e fai la parte che faccio io ogni giorno: leggi cosa ha trovato ciascuno e decidi. Non succede nulla finché non premi approva. Tutto qui è un esempio simulato.",
-back:"← Torna al caso di studio",cta:"Leggi il caso di studio →",checked:"Cosa ho guardato",prop:"Cosa propongo",approve:"Approva",reject:"Non ora",why:"Perché?",confirm:"Questo aumenta la spesa. Confermi di nuovo?",confirm2:"Sì, conferma",
-okmsg:"Approvato e registrato. Solo adesso cambia qualcosa.",nomsg:"Rifiutato. Non è cambiato nulla, e anche questo viene registrato.",log:"Le tue decisioni",none:"Ancora nessuna decisione. Scegli un agente.",
-note:"Esempio simulato a scopo illustrativo. Agenti, nomi e numeri qui sono inventati e non sono dati reali. Come funziona il team vero resta con me."}};
+var T=function(a,b){return{en:a,it:b}};
+var UI={
+kicker:T("Demo · Agentic AI · Human approval","Demo · AI agentica · Approvazione umana"),
+h1:T("Try the dashboard I use with my AI marketing team","Prova la dashboard che uso con il mio team di marketing AI"),
+tldr:T("A replica of the panel I work in every day. Open an agent, read its brief, write or dictate a question, and try the approval step. Everything here is invented demo data. Nothing is connected to a real account.","Una replica del pannello in cui lavoro ogni giorno. Apri un agente, leggi il suo brief, scrivi o detta una domanda e prova l'approvazione. Tutto qui è inventato. Niente è collegato a un account reale."),
+back:T("← Back to the case study","← Torna al caso di studio"),sub:T("Demo · invented data","Demo · dati inventati"),newco:T("Set up a new company","Configura una nuova azienda"),
+sh:T("Your channel team","Il tuo team di canale"),sp:T("One manager per channel, each with its own job and skills. They read data and never change anything on their own.","Un manager per canale, ognuno con il proprio lavoro e le proprie competenze. Leggono i dati e non cambiano nulla da soli."),
+live:T("live","live"),ph:T("Write, dictate, or paste a screenshot…","Scrivi, detta o incolla uno screenshot…"),send:T("Send","Invia"),clip:T("Attach a screenshot","Allega uno screenshot"),mic:T("Dictate","Detta"),
+brief:T("Morning brief · demo day","Brief del mattino · giornata demo"),
+q1:T("What does today's morning brief say?","Cosa dice il brief di oggi?"),q2:T("Which channel needs attention first?","Quale canale richiede attenzione per primo?"),q3:T("What would you change today?","Cosa cambieresti oggi?"),
+look:T("What I looked at","Cosa ho guardato"),prop:T("Proposal","Proposta"),approve:T("Approve","Approva"),reject:T("Not now","Non ora"),
+conf:T("This increases spend. Confirm again?","Questo aumenta la spesa. Confermi di nuovo?"),yes:T("Yes, confirm","Sì, conferma"),
+okm:T("Approved and logged. Only now would anything change.","Approvato e registrato. Solo ora cambierebbe qualcosa."),nom:T("Rejected. Nothing changed, and that is logged too.","Rifiutato. Non è cambiato nulla, e anche questo viene registrato."),
+gen:T("In this demo I only know a few questions. Try one of the suggestions below.","In questa demo conosco solo poche domande. Prova uno dei suggerimenti qui sotto."),
+shot:T("Got your screenshot. In the real app I would read it. Here it stays in your browser and is not uploaded.","Ricevuto lo screenshot. Nell'app vera lo leggerei. Qui resta nel tuo browser e non viene caricato."),
+nomic:T("Dictation is not available in this browser. You can still type.","La dettatura non è disponibile in questo browser. Puoi comunque scrivere."),
+tabs:{track:T("Tracker","Tracker"),strat:T("Team strategy","Strategia del team"),brief:T("Morning brief","Brief del mattino"),lib:T("Library","Libreria"),out:T("Outputs","Output"),skills:T("Skills","Competenze"),rep:T("Reports","Report"),mem:T("Memory","Memoria"),conn:T("Connections","Collegamenti"),newc:T("New chat","Nuova chat")},
+tTask:T("Task","Attività"),tOwner:T("Owner","Responsabile"),tState:T("Status","Stato"),open:T("Waiting for approval","In attesa di approvazione"),done:T("Done","Fatto"),
+strat1:T("1. Fix what blocks results first.","1. Prima risolvere ciò che blocca i risultati."),strat2:T("2. Grow visibility where people already ask questions.","2. Crescere in visibilità dove le persone già fanno domande."),strat3:T("3. Every change goes through my approval.","3. Ogni modifica passa dalla mia approvazione."),
+libm:T("Demo library: a few invented briefs and guidelines would appear here.","Libreria demo: qui comparirebbero alcuni brief e linee guida inventati."),outm:T("No outputs yet in this demo.","Ancora nessun output in questa demo."),
+memm:T("The agent keeps short notes between days. In this demo: “The user prefers short answers and approves changes one at a time.”","L'agente conserva brevi note da un giorno all'altro. In questa demo: «L'utente preferisce risposte brevi e approva le modifiche una alla volta.»"),
+connm:T("Demo mode: no real accounts are connected.","Modalità demo: nessun account reale è collegato."),
+repm:T("Demo day report","Report della giornata demo"),
+note:T("Replica built for illustration. Agents, names, numbers and answers are invented and scripted. The real team and its data stay private.","Replica costruita a scopo illustrativo. Agenti, nomi, numeri e risposte sono inventati e scritti a mano. Il team vero e i suoi dati restano privati."),
+cta:T("Read the case study →","Leggi il caso di studio →")};
 var A=[
-{n:"Sofia Rossi",r:{en:"Head of Digital Marketing",it:"Head of Digital Marketing"},c:{en:"Read the reports of every channel and compared them.",it:"Ho letto i report di ogni canale e li ho confrontati."},p:{en:"Today's plan: look at search terms first, keep LinkedIn as it is.",it:"Piano di oggi: prima i termini di ricerca, LinkedIn resta com'è."},w:{en:"Two channels need a decision today, the others are steady.",it:"Due canali richiedono una decisione oggi, gli altri sono stabili."}},
-{n:"Martina Galli",r:{en:"Project Manager",it:"Project Manager"},c:{en:"Read a new request that came in.",it:"Ho letto una nuova richiesta arrivata."},p:{en:"Turn it into a task with a short brief and give it to the right colleague.",it:"Trasformarla in task con un breve brief e passarla al collega giusto."},w:{en:"So requests stop living only in my head.",it:"Così le richieste non vivono più solo nella mia testa."}},
-{n:"Giulia Ferri",r:{en:"Google Ads",it:"Google Ads"},c:{en:"Reviewed search terms and pacing.",it:"Ho rivisto termini di ricerca e andamento della spesa."},p:{en:"Raise one campaign's budget a little, because it keeps hitting its limit.",it:"Alzare un po' il budget di una campagna, perché finisce sempre il limite."},w:{en:"It is performing well and runs out early in the day.",it:"Va bene e finisce il budget presto durante la giornata."},spend:1},
-{n:"Marco Bianchi",r:{en:"LinkedIn Ads and company page",it:"LinkedIn Ads e pagina aziendale"},c:{en:"Checked the page and recent posts.",it:"Ho controllato la pagina e i post recenti."},p:{en:"Publish a short company page post I drafted.",it:"Pubblicare un breve post sulla pagina aziendale che ho preparato."},w:{en:"The page has been quiet for a few days.",it:"La pagina è ferma da qualche giorno."}},
-{n:"Luca Romano",r:{en:"Analytics",it:"Analytics"},c:{en:"Compared clicks with sessions.",it:"Ho confrontato clic e sessioni."},p:{en:"Ask the technical SEO agent to look at a gap I found.",it:"Chiedere all'agente SEO tecnico di guardare una differenza che ho trovato."},w:{en:"Numbers should match, and these do not quite.",it:"I numeri dovrebbero coincidere, e qui non del tutto."}},
-{n:"Sara Conti",r:{en:"CRM",it:"CRM"},c:{en:"Looked at new contacts by day and source.",it:"Ho guardato i nuovi contatti per giorno e fonte."},p:{en:"Mark a batch of contacts as imports, not real leads.",it:"Segnare un gruppo di contatti come importati, non lead veri."},w:{en:"They would make this week's lead count look better than it is.",it:"Farebbero sembrare il numero di lead di questa settimana migliore del reale."}},
-{n:"Paolo Greco",r:{en:"SEO",it:"SEO"},c:{en:"Read search data for one page.",it:"Ho letto i dati di ricerca di una pagina."},p:{en:"Rewrite its headings as the questions people really ask.",it:"Riscrivere i titoli come le domande che le persone fanno davvero."},w:{en:"Question-led pages are easier for AI answers to pick up.",it:"Le pagine con titoli a domanda sono più facili da citare per le risposte AI."}},
-{n:"Davide Moretti",r:{en:"Technical SEO",it:"SEO tecnico"},c:{en:"Checked sitemaps and how visitors behave by device.",it:"Ho controllato le sitemap e il comportamento dei visitatori per dispositivo."},p:{en:"Fix a small technical issue on one page.",it:"Correggere un piccolo problema tecnico su una pagina."},w:{en:"Small things add up if nobody looks.",it:"Le piccole cose si accumulano se nessuno le guarda."}},
-{n:"Elena Marino",r:{en:"AI visibility",it:"Visibilità AI"},c:{en:"Looked at visits that come from AI assistants.",it:"Ho guardato le visite che arrivano dagli assistenti AI."},p:{en:"Add a clear answer paragraph to a page they already send people to.",it:"Aggiungere un paragrafo di risposta chiara a una pagina dove già mandano visitatori."},w:{en:"Pages with a direct answer get cited more easily.",it:"Le pagine con una risposta diretta vengono citate più facilmente."}},
-{n:"Chiara Esposito",r:{en:"Digital PR and events",it:"Digital PR ed eventi"},c:{en:"Updated the shared events tracker.",it:"Ho aggiornato il tracker condiviso degli eventi."},p:{en:"Log the result of last event once the leads are counted.",it:"Registrare il risultato dell'ultimo evento quando i lead sono contati."},w:{en:"So the next event can be judged on cost per lead.",it:"Così il prossimo evento si valuta sul costo per lead."}}];
-var L=(function(){try{return localStorage.getItem("lang")==="it"?"it":"en"}catch(e){return"en"}})(),sel=-1,dec={},ask=false;
+{n:"Sofia Rossi",sk:"#e8b4a6",hr:"#4a2f25",bg:"#e8b4a6",s:"r",r:T("Head of Digital Marketing","Head of Digital Marketing"),d:T("Runs the team: reads every morning report, writes the daily brief, assigns actions.","Guida il team: legge ogni report del mattino, scrive il brief giornaliero, assegna le azioni."),w:T("Two channels need a decision today, the others are steady.","Due canali richiedono una decisione oggi, gli altri sono stabili."),c:T("Read the reports of every channel and compared them.","Ho letto i report di ogni canale e li ho confrontati."),p:T("Plan for today: search terms first, keep LinkedIn as it is.","Piano di oggi: prima i termini di ricerca, LinkedIn resta com'è."),sks:["Daily brief","Team planning","Priorities"]},
+{n:"Sara Conti",sk:"#8a5a3b",hr:"#1c1410",bg:"#f1d79a",s:"y",r:T("CRM manager","CRM manager"),d:T("Separates real leads from imports and counts contacts by day and source.","Separa i lead veri dalle importazioni e conta i contatti per giorno e fonte."),w:T("The lead count looks better than it really is.","Il numero di lead sembra migliore di quanto sia."),c:T("Looked at new contacts by day and source.","Ho guardato i nuovi contatti per giorno e fonte."),p:T("Mark a batch of contacts as imports, not real leads.","Segnare un gruppo di contatti come importati, non lead veri."),sks:["Lead check","Source report"]},
+{n:"Giulia Ferri",sk:"#e8b4a6",hr:"#2a1d18",bg:"#a9c4eb",s:"r",r:T("Google Ads manager","Google Ads manager"),d:T("Watches search terms, pacing and conversions in paid search.","Controlla termini di ricerca, andamento della spesa e conversioni nella ricerca a pagamento."),w:T("One campaign performs well and runs out of budget early.","Una campagna va bene e finisce il budget presto."),c:T("Reviewed search terms and pacing.","Ho rivisto termini di ricerca e andamento della spesa."),p:T("Raise one campaign's budget a little, because it keeps hitting its limit.","Alzare un po' il budget di una campagna, perché finisce sempre il limite."),spend:1,sks:["Search term review","Budget pacing"]},
+{n:"Davide Moretti",sk:"#d9a77c",hr:"#1c1410",bg:"#d8d1b8",s:"y",r:T("Technical SEO manager","SEO tecnico"),d:T("Checks sitemaps and how visitors behave by device.","Controlla le sitemap e il comportamento dei visitatori per dispositivo."),w:T("Small technical things add up if nobody looks.","Le piccole cose tecniche si accumulano se nessuno le guarda."),c:T("Checked a sitemap and mobile behaviour.","Ho controllato una sitemap e il comportamento da mobile."),p:T("Fix a small technical issue on one page.","Correggere un piccolo problema tecnico su una pagina."),sks:["Site checks"]},
+{n:"Luca Romano",sk:"#e8b4a6",hr:"#5a3b2a",bg:"#cdbef0",s:"y",r:T("Analytics manager · advice only","Analytics manager · solo consigli"),d:T("Checks that tracking works and that sessions match clicks.","Verifica che il tracciamento funzioni e che sessioni e clic coincidano."),w:T("Numbers should match, and these do not quite.","I numeri dovrebbero coincidere, e qui non del tutto."),c:T("Compared clicks with sessions.","Ho confrontato clic e sessioni."),p:T("Ask the technical SEO agent to look at a gap I found.","Chiedere all'agente SEO tecnico di guardare una differenza che ho trovato."),sks:["Tracking check"]},
+{n:"Elena Marino",sk:"#e8b4a6",hr:"#8a3b1f",bg:"#f2b3c4",s:"y",r:T("AI visibility manager · advice only","Visibilità AI · solo consigli"),d:T("Looks at visits that come from AI assistants.","Guarda le visite che arrivano dagli assistenti AI."),w:T("Pages with a direct answer get cited more easily.","Le pagine con una risposta diretta vengono citate più facilmente."),c:T("Looked at visits coming from AI assistants.","Ho guardato le visite che arrivano dagli assistenti AI."),p:T("Add a clear answer paragraph to a page they already send people to.","Aggiungere un paragrafo di risposta chiara a una pagina dove già mandano visitatori."),sks:["AI visibility"]},
+{n:"Paolo Greco",sk:"#d9a77c",hr:"#1c1410",bg:"#b9d6c3",s:"y",r:T("SEO manager","SEO manager"),d:T("Reads search data and keyword research, guided by GEO and AEO rules.","Legge i dati di ricerca e le parole chiave, seguendo le regole GEO e AEO."),w:T("Question-led pages are easier for AI answers to pick up.","Le pagine con titoli a domanda sono più facili da citare per le risposte AI."),c:T("Read search data for one page.","Ho letto i dati di ricerca di una pagina."),p:T("Rewrite its headings as the questions people really ask.","Riscrivere i titoli come le domande che le persone fanno davvero."),sks:["Keyword research","GEO / AEO"]},
+{n:"Marco Bianchi",sk:"#e8b4a6",hr:"#1c1410",bg:"#a9c4eb",s:"y",r:T("LinkedIn manager","LinkedIn manager"),d:T("Follows campaigns, followers and posts on LinkedIn.","Segue campagne, follower e post su LinkedIn."),w:T("The page has been quiet for a few days.","La pagina è ferma da qualche giorno."),c:T("Checked the company page and recent posts.","Ho controllato la pagina aziendale e i post recenti."),p:T("Publish a short company page post I drafted.","Pubblicare un breve post sulla pagina aziendale che ho preparato."),sks:["Post drafting"]},
+{n:"Chiara Esposito",sk:"#e8b4a6",hr:"#c9a45c",bg:"#c9d5e8",s:"y",r:T("Digital PR & Events manager","Digital PR ed eventi"),d:T("Keeps the shared events tracker and the cost per lead after each event.","Tiene il tracker condiviso degli eventi e il costo per lead dopo ogni evento."),w:T("So the next event can be judged on cost per lead.","Così il prossimo evento si valuta sul costo per lead."),c:T("Updated the shared events tracker.","Ho aggiornato il tracker condiviso degli eventi."),p:T("Log the result of the last event once the leads are counted.","Registrare il risultato dell'ultimo evento quando i lead sono contati."),sks:["Events tracker"]},
+{n:"Martina Galli",sk:"#e8b4a6",hr:"#3b2a1f",bg:"#f0c9a0",s:"y",r:T("Project Manager","Project Manager"),d:T("Turns incoming requests into tasks and briefs for the right colleague.","Trasforma le richieste in arrivo in attività e brief per il collega giusto."),w:T("So requests stop living only in my head.","Così le richieste non vivono più solo nella mia testa."),c:T("Read a new request that came in.","Ho letto una nuova richiesta arrivata."),p:T("Turn it into a task with a short brief and give it to the right colleague.","Trasformarla in attività con un breve brief e passarla al collega giusto."),sks:["Task briefs"]}];
+var L="en",sel=0,tab="brief",st={},ask=false;
+try{L=localStorage.getItem("lang")==="it"?"it":"en"}catch(e){}
 function $(i){return document.getElementById(i)}
-function el(t,txt,cls){var e=document.createElement(t);if(txt)e.textContent=txt;if(cls)e.className=cls;return e}
-function render(){var u=UI[L];document.documentElement.lang=L;$("h1").textContent=u.h1;$("kicker").textContent=u.kicker;$("tldr").textContent=u.tldr;$("back").textContent=u.back;$("cta").textContent=u.cta;$("note").textContent=u.note;
+function el(t,x,c){var e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e}
+function tx(o){return o[L]}
+function avatar(a,s){var n="http://www.w3.org/2000/svg",v=document.createElementNS(n,"svg");v.setAttribute("viewBox","0 0 64 64");v.setAttribute("width",s);v.setAttribute("height",s);v.setAttribute("aria-hidden","true");v.setAttribute("class","av");
+v.innerHTML='<circle cx="32" cy="32" r="32" fill="'+a.bg+'"/><path d="M14 44c0-14 8-24 18-24s18 10 18 24z" fill="'+a.hr+'"/><circle cx="32" cy="34" r="12" fill="'+a.sk+'"/><path d="M20 32c2-10 22-10 24 0-6-4-18-4-24 0z" fill="'+a.hr+'"/><circle cx="28" cy="35" r="1.4" fill="#222"/><circle cx="36" cy="35" r="1.4" fill="#222"/><path d="M28 40q4 3 8 0" stroke="#7a3b2a" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M12 64c2-10 10-14 20-14s18 4 20 14z" fill="#fff"/>';return v}
+function S(){var k=sel;if(!st[k])st[k]={m:[],dec:null};return st[k]}
+function render(){document.documentElement.lang=L;
+$("kicker").textContent=tx(UI.kicker);$("h1").textContent=tx(UI.h1);$("tldr").textContent=tx(UI.tldr);$("back").textContent=tx(UI.back);$("sub").textContent=tx(UI.sub);$("newco").textContent=tx(UI.newco);$("sh").textContent=tx(UI.sh);$("sp").textContent=tx(UI.sp);$("txt").placeholder=tx(UI.ph);$("send").textContent=tx(UI.send);$("clip").title=$("clip").ariaLabel=tx(UI.clip);$("mic").title=tx(UI.mic);$("mic").setAttribute("aria-label",tx(UI.mic));$("note").textContent=tx(UI.note);$("cta").textContent=tx(UI.cta);
 document.querySelectorAll(".langsw button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===L)});
-var ro=$("roster");ro.textContent="";A.forEach(function(a,i){var b=el("button","","ag");b.type="button";b.setAttribute("aria-pressed",i===sel);var n=el("b",a.n);if(dec[i])n.appendChild(el("span",dec[i]==="ok"?"✓":"–","done"));b.appendChild(n);b.appendChild(el("small",a.r[L]));b.onclick=function(){sel=i;ask=false;render()};ro.appendChild(b)});
-var p=$("panel");p.textContent="";if(sel<0){p.appendChild(el("p",u.none));}else{var a=A[sel];p.appendChild(el("h2",a.n));p.appendChild(el("p",a.r[L],"role"));p.appendChild(el("div",u.checked,"lbl"));p.appendChild(el("p",a.c[L]));p.appendChild(el("div",u.prop,"lbl"));var c=el("div","","card");c.appendChild(el("p",a.p[L]));
-if(dec[sel]){c.appendChild(el("p",dec[sel]==="ok"?u.okmsg:u.nomsg));}else{var bt=el("div","","btns");
-if(ask){c.appendChild(el("p",u.confirm));var y=el("button",u.confirm2,"ok");y.type="button";y.onclick=function(){dec[sel]="ok";ask=false;render()};bt.appendChild(y)}
-else{var ok=el("button",u.approve,"ok");ok.type="button";ok.onclick=function(){if(a.spend){ask=true}else{dec[sel]="ok"}render()};bt.appendChild(ok)}
-var no=el("button",u.reject,"no");no.type="button";no.onclick=function(){dec[sel]="no";ask=false;render()};bt.appendChild(no);
-var w=el("button",u.why,"why");w.type="button";w.onclick=function(){var x=c.querySelector(".wtxt");if(x){x.remove()}else{c.appendChild(el("p",a.w[L],"wtxt"))}};bt.appendChild(w);c.appendChild(bt)}
-p.appendChild(c)}
-var lg=$("log");lg.textContent="";var ks=Object.keys(dec);if(ks.length){lg.appendChild(el("li",u.log+":"));ks.forEach(function(k){lg.appendChild(el("li",A[k].n+" · "+(dec[k]==="ok"?u.approve:u.reject)))})}}
+var li=$("list");li.textContent="";A.forEach(function(a,i){var b=el("button","","ag");b.type="button";b.setAttribute("aria-pressed",i===sel);b.appendChild(avatar(a,48));var d=el("div");var n=el("b",a.n);n.appendChild(el("span",tx(UI.live),"live"));d.appendChild(n);d.appendChild(el("small",tx(a.r)));b.appendChild(d);b.appendChild(el("span","","dot "+a.s));b.onclick=function(){sel=i;tab="brief";ask=false;render()};li.appendChild(b)});
+var a=A[sel],hd=$("hd");hd.textContent="";hd.appendChild(avatar(a,64));hd.appendChild(el("h2",a.n));hd.appendChild(el("p",tx(a.d)));
+var tb=$("tabs");tb.textContent="";Object.keys(UI.tabs).filter(function(k){if(k==="track")return a.n==="Sofia Rossi"||a.n==="Chiara Esposito";if(k==="strat"||k==="brief")return a.n==="Sofia Rossi";return true}).forEach(function(k){var b=el("button",tx(UI.tabs[k]),"tab");b.type="button";b.setAttribute("aria-pressed",k===tab);b.onclick=function(){if(k==="newc"){st[sel]={m:[],dec:null};tab="brief"}else tab=k;ask=false;render()};tb.appendChild(b)});
+var v=$("view");v.textContent="";view(v,a);
+var ch=$("chips");ch.textContent="";["q1","q2","q3"].forEach(function(q){var b=el("button",tx(UI[q]),"chip");b.type="button";b.onclick=function(){say(tx(UI[q]),q)};ch.appendChild(b)})}
+function briefCard(a){var c=el("div","","cardx");c.appendChild(el("h3","● "+tx(UI.brief)));var p=el("p");p.appendChild(el("b",tx(a.w)));c.appendChild(p);c.appendChild(el("p",tx(UI.look)+": "+tx(a.c)));c.appendChild(el("p",tx(UI.prop)+": "+tx(a.p)));return c}
+function propCard(a){var s=S(),c=el("div","","prop");c.appendChild(el("p",tx(a.p)));if(s.dec){c.appendChild(el("p",s.dec==="ok"?tx(UI.okm):tx(UI.nom)));return c}
+var b=el("div","","btns");if(ask){c.appendChild(el("p",tx(UI.conf)));var y=el("button",tx(UI.yes),"ok");y.type="button";y.onclick=function(){s.dec="ok";ask=false;render()};b.appendChild(y)}else{var o=el("button",tx(UI.approve),"ok");o.type="button";o.onclick=function(){if(a.spend){ask=true}else{s.dec="ok"}render()};b.appendChild(o)}
+var n=el("button",tx(UI.reject),"no");n.type="button";n.onclick=function(){s.dec="no";ask=false;render()};b.appendChild(n);c.appendChild(b);return c}
+function view(v,a){var s=S();
+if(tab==="brief"){v.appendChild(briefCard(a));s.m.forEach(function(m){var d=el("div","","msg "+m.w);if(m.img){var i=document.createElement("img");i.src=m.img;i.alt="";d.appendChild(i)}if(m.t)d.appendChild(el("span",m.t));if(m.k==="prop")d.appendChild(propCard(a));v.appendChild(d)});v.scrollTop=v.scrollHeight}
+else if(tab==="track"){var t=el("table","","t"),r=el("tr");[UI.tTask,UI.tOwner,UI.tState].forEach(function(x){r.appendChild(el("th",tx(x)))});t.appendChild(r);[[a.p,a.n,UI.open],[T("Weekly check of the numbers","Controllo settimanale dei numeri"),a.n,UI.done]].forEach(function(x){var q=el("tr");q.appendChild(el("td",tx(x[0])));q.appendChild(el("td",x[1]));q.appendChild(el("td",tx(x[2])));t.appendChild(q)});v.appendChild(t)}
+else if(tab==="strat"){["strat1","strat2","strat3"].forEach(function(k){v.appendChild(el("p",tx(UI[k])))})}
+else if(tab==="skills"){var u=el("ul");a.sks.forEach(function(x){u.appendChild(el("li",x))});v.appendChild(u)}
+else if(tab==="lib")v.appendChild(el("p",tx(UI.libm),"small"));
+else if(tab==="out")v.appendChild(el("p",tx(UI.outm),"small"));
+else if(tab==="rep")v.appendChild(el("p","📄 "+tx(UI.repm)+" · "+a.n));
+else if(tab==="mem")v.appendChild(el("p",tx(UI.memm)));
+else if(tab==="conn")v.appendChild(el("p",tx(UI.connm)))}
+function say(text,key,img){tab="brief";var s=S(),a=A[sel];s.m.push({w:"u",t:text,img:img});var re=null;
+if(!img){var q=(key||"").toLowerCase()||text.toLowerCase();
+if(key==="q1"||/brief|morning|mattino|oggi|today/.test(q))re={t:tx(a.w)+" "+tx(a.c)};
+else if(key==="q2"||/attention|first|prim|attenzione|canale|channel/.test(q))re={t:tx(a.w)};
+else if(key==="q3"||/change|cambi|propos|budget|approv/.test(q))re={t:tx(UI.prop)+":",k:"prop"};
+else re={t:tx(UI.gen)}}else re={t:tx(UI.shot)};
+s.m.push({w:"a",t:re.t,k:re.k});render()}
+$("comp").onsubmit=function(e){e.preventDefault();var t=$("txt").value.trim();if(!t)return;$("txt").value="";say(t)};
+$("txt").onkeydown=function(e){if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();$("comp").requestSubmit()}};
+$("clip").onclick=function(){$("file").click()};
+$("file").onchange=function(){var f=this.files[0];if(!f)return;var r=new FileReader();r.onload=function(){say("",null,r.result)};r.readAsDataURL(f);this.value=""};
+var rec=null;$("mic").onclick=function(){var SR=window.SpeechRecognition||window.webkitSpeechRecognition,b=$("mic");
+if(!SR){S().m.push({w:"a",t:tx(UI.nomic)});tab="brief";render();return}
+if(rec){rec.stop();return}rec=new SR();rec.lang=L==="it"?"it-IT":"en-GB";rec.interimResults=false;
+rec.onresult=function(e){$("txt").value=(($("txt").value?$("txt").value+" ":"")+e.results[0][0].transcript)};
+rec.onend=function(){rec=null;b.setAttribute("aria-pressed","false")};rec.onerror=function(){rec=null;b.setAttribute("aria-pressed","false")};
+b.setAttribute("aria-pressed","true");rec.start()};
 document.querySelectorAll(".langsw button").forEach(function(b){b.onclick=function(){L=b.dataset.l;try{localStorage.setItem("lang",L)}catch(e){}render()}});
 render();
 </script>

@@ -92,6 +92,12 @@ Not every agent uses the same AI model. Since December 2026 the team runs on a m
 
 An automatic check reviews every account each weekday morning. It looks for wasted ad spend and anomalies, writes a short report per channel and sends a notification when something needs attention. The first full analysis found broken tracking, so fixing measurement became the team's first priority. Since December 2026 Sofia also closes every working day with an evening brief, so the morning checks and the evening summary frame the day.
 
+## What has improved since this case study was published?
+
+The team keeps evolving, and this page is updated as it does. Latest improvements, newest first:
+
+- **3 December 2026.** Every agent now gets the model its job needs: lighter, faster models for frequent checks, the most capable ones for the hard calls. A tenth agent, Martina the Project Manager, turns incoming requests into tasks and briefs. Sofia now closes each working day with an evening brief.
+
 ## Frequently asked questions
 
 ### What is a multi-agent marketing team?

@@ -24,6 +24,7 @@ Veronica works at the intersection of international search, performance marketin
 - [Market Entry Strategy](https://veronicapasqualin.github.io/market-entry-strategy.html): case study on an interactive regression-based revenue predictor for international market expansion
 - [AI Search Visibility](https://veronicapasqualin.github.io/hospitality-visibility-agent.html): AI visibility agent and approach for hospitality brands
 - [Agentic Digital Marketing Team](https://veronicapasqualin.github.io/ai-marketing-team.html) ([markdown](https://veronicapasqualin.github.io/ai-marketing-team.md)): case study on a multi-agent digital marketing team built on Claude, with eight channel agents, an orchestrator, shared memory, and real changes in Google Ads, LinkedIn, HubSpot and the website behind an approval step
+- [Build log](https://veronicapasqualin.github.io/build-log.html): dated, newest-first log of how the Agentic Digital Marketing Team grows: new agents and roles, working rhythms and lessons learned
 - [Paid Media & Channel Strategy](https://veronicapasqualin.github.io/demand-channel-strategy.html): framework connecting category/brand demand, Google Ads and Meta
 
 ## Contact

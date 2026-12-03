@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>A day with my AI marketing team (interactive) | Veronica Pasqualin</title>
+  <meta name="description" content="An interactive, simulated day with my Agentic Digital Marketing Team. Meet the ten agents, see what each one proposes and try the approval step. Example data only." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://veronicapasqualin.github.io/team-in-action.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="A day with my AI marketing team (interactive)" />
+  <meta property="og:description" content="Meet the ten AI agents of my marketing team and try the approval step yourself. Simulated example data." />
+  <meta property="og:url" content="https://veronicapasqualin.github.io/team-in-action.html" />
+  <meta property="og:image" content="https://veronicapasqualin.github.io/images/ai-marketing-team/team-chat.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","@id":"https://veronicapasqualin.github.io/team-in-action.html#page","name":"A day with my AI marketing team (interactive)","description":"An interactive, simulated day with the Agentic Digital Marketing Team, with example data only.","url":"https://veronicapasqualin.github.io/team-in-action.html","inLanguage":["en","it"],"author":{"@id":"https://veronicapasqualin.github.io/#person"},"isPartOf":{"@id":"https://veronicapasqualin.github.io/#website"}},
+{"@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Home","item":"https://veronicapasqualin.github.io/"},
+{"@type":"ListItem","position":2,"name":"Agentic Digital Marketing Team","item":"https://veronicapasqualin.github.io/ai-marketing-team.html"},
+{"@type":"ListItem","position":3,"name":"A day with my AI marketing team","item":"https://veronicapasqualin.github.io/team-in-action.html"}]}]}
+  </script>
+  <link rel="stylesheet" href="style.css">
+<style>
+nav.crumbs{position:static;display:block;font-size:.9rem;color:var(--muted);margin:-24px 0 32px;padding:0;background:none;border:0}.crumbs a{color:var(--muted)}
+.tldr{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:16px;padding:16px 20px;color:var(--muted);line-height:1.8}
+.langsw{display:flex;gap:8px;margin:0 0 16px}.langsw button{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:6px 14px;cursor:pointer;font:inherit}.langsw button[aria-pressed=true]{background:var(--accent);color:#111;border-color:var(--accent)}
+.stage{display:grid;grid-template-columns:260px 1fr;gap:20px;margin-top:24px}
+@media(max-width:768px){.stage{grid-template-columns:1fr}}
+.roster{display:flex;flex-direction:column;gap:8px}
+@media(max-width:768px){.roster{flex-direction:row;overflow-x:auto;padding-bottom:6px}}
+.ag{flex:none;text-align:left;background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:14px;padding:10px 14px;cursor:pointer;font:inherit;transition:transform .15s}
+.ag:hover{transform:translateY(-2px)}.ag:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.ag[aria-pressed=true]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.ag b{display:block}.ag small{color:var(--muted)}.ag .done{color:#25D366;float:right}
+.panel{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:22px}
+.panel h2{margin-top:0}.panel .role{color:var(--muted);margin-top:-8px}
+.lbl{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin:18px 0 4px}
+.card{border:1px dashed var(--accent);border-radius:14px;padding:14px 16px;margin-top:8px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.btns button{border:0;border-radius:999px;padding:9px 18px;font:inherit;font-weight:600;cursor:pointer}
+.btns .ok{background:var(--accent);color:#111}.btns .no,.btns .why{background:transparent;color:var(--text);border:1px solid var(--border)}
+.btns button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.log{margin-top:24px;font-size:.95rem;color:var(--muted)}.log li{margin:4px 0}
+.note{font-size:.85rem;color:var(--muted);margin-top:24px}
+</style>
+</head>
+<body class="dark">
+<main class="playbook-page">
+  <a href="ai-marketing-team.html" class="back-link" id="back">← Back to the case study</a>
+  <nav aria-label="Breadcrumb" class="crumbs"><a href="index.html">Home</a> › <a href="ai-marketing-team.html">Agentic Digital Marketing Team</a> › <span>A day with the team</span></nav>
+  <header>
+    <p class="playbook-label" id="kicker">Interactive · Agentic AI · Human approval</p>
+    <div class="langsw" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="it">IT</button></div>
+    <h1 id="h1">A day with my AI marketing team</h1>
+    <p class="tldr" id="tldr"></p>
+  </header>
+  <div class="stage">
+    <div class="roster" id="roster" role="group" aria-label="Agents"></div>
+    <section class="panel" id="panel" aria-live="polite"></section>
+  </div>
+  <ul class="log" id="log"></ul>
+  <p class="note" id="note"></p>
+  <p><a class="project-link" id="cta" href="ai-marketing-team.html">Read the case study →</a></p>
+</main>
+<footer><p>Veronica Pasqualin · International Digital Marketing Manager (PPC, SEO, GEO) · MSc Artificial Intelligence, University of Bath</p></footer>
+<script>
+var UI={en:{h1:"A day with my AI marketing team",kicker:"Interactive · Agentic AI · Human approval",
+tldr:"Meet the ten agents of my team and play the part I play every day: read what each one found and decide. Nothing happens until you press approve. Everything here is simulated example data.",
+back:"← Back to the case study",cta:"Read the case study →",checked:"What I looked at",prop:"What I propose",approve:"Approve",reject:"Not now",why:"Why?",confirm:"This increases spend. Confirm again?",confirm2:"Yes, confirm",
+okmsg:"Approved and logged. Only now does anything change.",nomsg:"Rejected. Nothing changed, and that is logged too.",log:"Your decisions",none:"No decisions yet. Pick an agent.",
+note:"Simulated example for illustration. Agents, names and numbers are invented here and are not real data. How the real team works stays with me."},
+it:{h1:"Una giornata con il mio team di marketing AI",kicker:"Interattivo · AI agentica · Approvazione umana",
+tldr:"Conosci i dieci agenti del mio team e fai la parte che faccio io ogni giorno: leggi cosa ha trovato ciascuno e decidi. Non succede nulla finché non premi approva. Tutto qui è un esempio simulato.",
+back:"← Torna al caso di studio",cta:"Leggi il caso di studio →",checked:"Cosa ho guardato",prop:"Cosa propongo",approve:"Approva",reject:"Non ora",why:"Perché?",confirm:"Questo aumenta la spesa. Confermi di nuovo?",confirm2:"Sì, conferma",
+okmsg:"Approvato e registrato. Solo adesso cambia qualcosa.",nomsg:"Rifiutato. Non è cambiato nulla, e anche questo viene registrato.",log:"Le tue decisioni",none:"Ancora nessuna decisione. Scegli un agente.",
+note:"Esempio simulato a scopo illustrativo. Agenti, nomi e numeri qui sono inventati e non sono dati reali. Come funziona il team vero resta con me."}};
+var A=[
+{n:"Sofia Rossi",r:{en:"Head of Digital Marketing",it:"Head of Digital Marketing"},c:{en:"Read the reports of every channel and compared them.",it:"Ho letto i report di ogni canale e li ho confrontati."},p:{en:"Today's plan: look at search terms first, keep LinkedIn as it is.",it:"Piano di oggi: prima i termini di ricerca, LinkedIn resta com'è."},w:{en:"Two channels need a decision today, the others are steady.",it:"Due canali richiedono una decisione oggi, gli altri sono stabili."}},
+{n:"Martina Galli",r:{en:"Project Manager",it:"Project Manager"},c:{en:"Read a new request that came in.",it:"Ho letto una nuova richiesta arrivata."},p:{en:"Turn it into a task with a short brief and give it to the right colleague.",it:"Trasformarla in task con un breve brief e passarla al collega giusto."},w:{en:"So requests stop living only in my head.",it:"Così le richieste non vivono più solo nella mia testa."}},
+{n:"Giulia Ferri",r:{en:"Google Ads",it:"Google Ads"},c:{en:"Reviewed search terms and pacing.",it:"Ho rivisto termini di ricerca e andamento della spesa."},p:{en:"Raise one campaign's budget a little, because it keeps hitting its limit.",it:"Alzare un po' il budget di una campagna, perché finisce sempre il limite."},w:{en:"It is performing well and runs out early in the day.",it:"Va bene e finisce il budget presto durante la giornata."},spend:1},
+{n:"Marco Bianchi",r:{en:"LinkedIn Ads and company page",it:"LinkedIn Ads e pagina aziendale"},c:{en:"Checked the page and recent posts.",it:"Ho controllato la pagina e i post recenti."},p:{en:"Publish a short company page post I drafted.",it:"Pubblicare un breve post sulla pagina aziendale che ho preparato."},w:{en:"The page has been quiet for a few days.",it:"La pagina è ferma da qualche giorno."}},
+{n:"Luca Romano",r:{en:"Analytics",it:"Analytics"},c:{en:"Compared clicks with sessions.",it:"Ho confrontato clic e sessioni."},p:{en:"Ask the technical SEO agent to look at a gap I found.",it:"Chiedere all'agente SEO tecnico di guardare una differenza che ho trovato."},w:{en:"Numbers should match, and these do not quite.",it:"I numeri dovrebbero coincidere, e qui non del tutto."}},
+{n:"Sara Conti",r:{en:"CRM",it:"CRM"},c:{en:"Looked at new contacts by day and source.",it:"Ho guardato i nuovi contatti per giorno e fonte."},p:{en:"Mark a batch of contacts as imports, not real leads.",it:"Segnare un gruppo di contatti come importati, non lead veri."},w:{en:"They would make this week's lead count look better than it is.",it:"Farebbero sembrare il numero di lead di questa settimana migliore del reale."}},
+{n:"Paolo Greco",r:{en:"SEO",it:"SEO"},c:{en:"Read search data for one page.",it:"Ho letto i dati di ricerca di una pagina."},p:{en:"Rewrite its headings as the questions people really ask.",it:"Riscrivere i titoli come le domande che le persone fanno davvero."},w:{en:"Question-led pages are easier for AI answers to pick up.",it:"Le pagine con titoli a domanda sono più facili da citare per le risposte AI."}},
+{n:"Davide Moretti",r:{en:"Technical SEO",it:"SEO tecnico"},c:{en:"Checked sitemaps and how visitors behave by device.",it:"Ho controllato le sitemap e il comportamento dei visitatori per dispositivo."},p:{en:"Fix a small technical issue on one page.",it:"Correggere un piccolo problema tecnico su una pagina."},w:{en:"Small things add up if nobody looks.",it:"Le piccole cose si accumulano se nessuno le guarda."}},
+{n:"Elena Marino",r:{en:"AI visibility",it:"Visibilità AI"},c:{en:"Looked at visits that come from AI assistants.",it:"Ho guardato le visite che arrivano dagli assistenti AI."},p:{en:"Add a clear answer paragraph to a page they already send people to.",it:"Aggiungere un paragrafo di risposta chiara a una pagina dove già mandano visitatori."},w:{en:"Pages with a direct answer get cited more easily.",it:"Le pagine con una risposta diretta vengono citate più facilmente."}},
+{n:"Chiara Esposito",r:{en:"Digital PR and events",it:"Digital PR ed eventi"},c:{en:"Updated the shared events tracker.",it:"Ho aggiornato il tracker condiviso degli eventi."},p:{en:"Log the result of last event once the leads are counted.",it:"Registrare il risultato dell'ultimo evento quando i lead sono contati."},w:{en:"So the next event can be judged on cost per lead.",it:"Così il prossimo evento si valuta sul costo per lead."}}];
+var L=(function(){try{return localStorage.getItem("lang")==="it"?"it":"en"}catch(e){return"en"}})(),sel=-1,dec={},ask=false;
+function $(i){return document.getElementById(i)}
+function el(t,txt,cls){var e=document.createElement(t);if(txt)e.textContent=txt;if(cls)e.className=cls;return e}
+function render(){var u=UI[L];document.documentElement.lang=L;$("h1").textContent=u.h1;$("kicker").textContent=u.kicker;$("tldr").textContent=u.tldr;$("back").textContent=u.back;$("cta").textContent=u.cta;$("note").textContent=u.note;
+document.querySelectorAll(".langsw button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===L)});
+var ro=$("roster");ro.textContent="";A.forEach(function(a,i){var b=el("button","","ag");b.type="button";b.setAttribute("aria-pressed",i===sel);var n=el("b",a.n);if(dec[i])n.appendChild(el("span",dec[i]==="ok"?"✓":"–","done"));b.appendChild(n);b.appendChild(el("small",a.r[L]));b.onclick=function(){sel=i;ask=false;render()};ro.appendChild(b)});
+var p=$("panel");p.textContent="";if(sel<0){p.appendChild(el("p",u.none));}else{var a=A[sel];p.appendChild(el("h2",a.n));p.appendChild(el("p",a.r[L],"role"));p.appendChild(el("div",u.checked,"lbl"));p.appendChild(el("p",a.c[L]));p.appendChild(el("div",u.prop,"lbl"));var c=el("div","","card");c.appendChild(el("p",a.p[L]));
+if(dec[sel]){c.appendChild(el("p",dec[sel]==="ok"?u.okmsg:u.nomsg));}else{var bt=el("div","","btns");
+if(ask){c.appendChild(el("p",u.confirm));var y=el("button",u.confirm2,"ok");y.type="button";y.onclick=function(){dec[sel]="ok";ask=false;render()};bt.appendChild(y)}
+else{var ok=el("button",u.approve,"ok");ok.type="button";ok.onclick=function(){if(a.spend){ask=true}else{dec[sel]="ok"}render()};bt.appendChild(ok)}
+var no=el("button",u.reject,"no");no.type="button";no.onclick=function(){dec[sel]="no";ask=false;render()};bt.appendChild(no);
+var w=el("button",u.why,"why");w.type="button";w.onclick=function(){var x=c.querySelector(".wtxt");if(x){x.remove()}else{c.appendChild(el("p",a.w[L],"wtxt"))}};bt.appendChild(w);c.appendChild(bt)}
+p.appendChild(c)}
+var lg=$("log");lg.textContent="";var ks=Object.keys(dec);if(ks.length){lg.appendChild(el("li",u.log+":"));ks.forEach(function(k){lg.appendChild(el("li",A[k].n+" · "+(dec[k]==="ok"?u.approve:u.reject)))})}}
+document.querySelectorAll(".langsw button").forEach(function(b){b.onclick=function(){L=b.dataset.l;try{localStorage.setItem("lang",L)}catch(e){}render()}});
+render();
+</script>
+</body>
+</html>

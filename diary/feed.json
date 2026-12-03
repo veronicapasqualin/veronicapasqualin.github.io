@@ -4,6 +4,15 @@
   "entries": [
     {
       "date": "2026-12-03",
+      "slug": "team-browser-every-click-approved",
+      "url": "https://veronicapasqualin.github.io/diary/team-browser-every-click-approved.html",
+      "title_en": "Letting the AI team use a browser, with my OK on every click",
+      "summary_en": "Every agent now has a shared browser, and I approve each click. It also taught me where a fixed routine beats an agent's judgement.",
+      "title_it": "Un browser per il team AI, con il mio OK a ogni clic",
+      "summary_it": "Ora tutti gli agenti hanno un browser condiviso e io approvo ogni clic. Mi ha anche fatto capire dove una routine fissa funziona meglio del giudizio di un agente."
+    },
+    {
+      "date": "2026-12-03",
       "slug": "right-sized-ai-models-project-manager-agent",
       "url": "https://veronicapasqualin.github.io/diary/right-sized-ai-models-project-manager-agent.html",
       "title_en": "Giving each AI agent the model its job needs",

@@ -96,6 +96,7 @@ An automatic check reviews every account each weekday morning. It looks for wast
 
 The team keeps evolving, and this page is updated as it does. Latest improvements, newest first:
 
+- **3 December 2026 (later).** All agents now share a browser, so they can work on screens as well as on data. Every click still needs my approval. You can also talk to the team instead of typing.
 - **3 December 2026.** Every agent now gets the model its job needs: lighter, faster models for frequent checks, the most capable ones for the hard calls. A tenth agent, Martina the Project Manager, turns incoming requests into tasks and briefs. Sofia now closes each working day with an evening brief.
 
 ## Frequently asked questions

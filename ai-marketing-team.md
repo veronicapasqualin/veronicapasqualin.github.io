@@ -2,7 +2,7 @@
 title: "I built a multi-agent digital marketing team on Claude"
 author: "Veronica Pasqualin"
 datePublished: "2026-12-01"
-dateModified: "2026-12-01"
+dateModified: "2026-12-03"
 url: "https://veronicapasqualin.github.io/ai-marketing-team.html"
 language: "en"
 aiContext:
@@ -11,16 +11,16 @@ aiContext:
   contentType: "case study"
 semanticTags:
   mainTopic: "Agentic Digital Marketing Team: a multi-agent AI marketing team"
-  subTopics: ["AI agents", "orchestrator agent", "approval-gated actions", "agent memory and feedback", "marketing monitoring", "GEO/AEO"]
+  subTopics: ["AI agents", "model selection per agent", "orchestrator agent", "approval-gated actions", "agent memory and feedback", "marketing monitoring", "GEO/AEO"]
 citationInfo:
   preferredCitation: "Veronica Pasqualin, Agentic Digital Marketing Team (2026)"
 ---
 
 # I built a multi-agent digital marketing team on Claude
 
-**TL;DR** I built a marketing team of nine AI agents: eight channel managers and a Head of Digital Marketing who coordinates them. They read live data from Google Ads, LinkedIn, GA4, Search Console, HubSpot and Clarity, make real changes (keywords, ads, LinkedIn posts, HubSpot, the website) only after my approval, learn from my feedback, and check every account each morning.
+**TL;DR** I built a marketing team of ten AI agents: eight channel managers, a Head of Digital Marketing who coordinates them and a Project Manager who turns requests into tasks. Each agent runs on the kind of model its job needs. They read live data from Google Ads, LinkedIn, GA4, Search Console, HubSpot and Clarity, make real changes (keywords, ads, LinkedIn posts, HubSpot, the website) only after my approval, learn from my feedback, and check every account each morning, with an evening brief to close the day.
 
-- 9 agents: 8 channel managers and 1 orchestrator
+- 10 agents: 8 channel managers, 1 orchestrator and 1 project manager
 - 10+ marketing data sources read live
 - Daily automatic checks across every channel
 - 100% of platform changes need my approval
@@ -43,11 +43,12 @@ I designed and built the integration between Claude and each marketing platform 
 
 ## Which agents are in the team, and what does each one do?
 
-Nine agents: one Head of Digital Marketing and eight channel managers. They are invented characters. Sofia sees every channel; the others see only their own.
+Ten agents: one Head of Digital Marketing, one Project Manager and eight channel managers. They are invented characters. Sofia sees every channel; the others see only their own.
 
 | Agent | Role | What it does |
 | --- | --- | --- |
 | Sofia Rossi | Head of Digital Marketing, orchestrator | Calls the other managers in parallel, combines their reports into one plan, briefs the team |
+| Martina | Project Manager | Reads incoming requests, turns them into tasks and briefs, hands each one to the right colleague |
 | Giulia Ferri | Google Ads | Wasted search terms, pacing, conversions; adds keywords and negatives, edits campaigns and ads, pauses and changes budgets |
 | Marco Bianchi | LinkedIn Ads and company page | Campaigns, followers, posts and competitors; edits LinkedIn campaigns and publishes company page posts |
 | Luca Romano | Analytics (GA4) | Checks tracking and that sessions match clicks |
@@ -83,9 +84,13 @@ Through memory, feedback and written skills. Each agent keeps a long-term memory
 
 ![Elena, the AI visibility agent, re-reads live data and corrects her own earlier answer](https://veronicapasqualin.github.io/images/ai-marketing-team/agent-correction.png)
 
+## Which AI model does each agent use?
+
+Not every agent uses the same AI model. Since December 2026 the team runs on a mix: lighter, faster models for frequent, repetitive checks, and the most capable models where judgement matters, such as planning events and PR. Routine work gets cheaper and quicker, and the hard calls get more thinking, not less.
+
 ## How does the daily monitoring work?
 
-An automatic check reviews every account each weekday morning. It looks for wasted ad spend and anomalies, writes a short report per channel and sends a notification when something needs attention. The first full analysis found broken tracking, so fixing measurement became the team's first priority.
+An automatic check reviews every account each weekday morning. It looks for wasted ad spend and anomalies, writes a short report per channel and sends a notification when something needs attention. The first full analysis found broken tracking, so fixing measurement became the team's first priority. Since December 2026 Sofia also closes every working day with an evening brief, so the morning checks and the evening summary frame the day.
 
 ## Frequently asked questions
 
@@ -100,6 +105,9 @@ Yes. They keep a long-term memory of facts and decisions, feedback becomes stand
 
 ### Which data sources does the team read?
 Google Ads, LinkedIn Ads and the company page, GA4, Search Console, HubSpot, Microsoft Clarity and keyword research data, plus email and shared folders, read only.
+
+### Do all the agents use the same AI model?
+No. The team runs on a mix: lighter, faster models for frequent, repetitive checks and the most capable models where judgement matters, so routine work is cheaper and quicker and the hard calls get more thinking.
 
 ### Who decides what the agents do?
 I do. The agents analyse, recommend and prepare changes; I approve, reject or correct them, and every decision is logged.

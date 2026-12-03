@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Giving each AI agent the model its job needs | Veronica Pasqualin</title>
+  <meta name="description" content="This week my team of AI marketing agents changed: each agent now uses a model sized for its job, a project manager agent joined, and the head of the team closes each day with a summary." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://veronicapasqualin.github.io/diary/right-sized-ai-models-project-manager-agent.html" />
+  <link rel="alternate" type="text/markdown" href="right-sized-ai-models-project-manager-agent.md" title="Markdown version" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Giving each AI agent the model its job needs" />
+  <meta property="og:description" content="This week my team of AI marketing agents changed: each agent now uses a model sized for its job, a project manager agent joined, and the head of the team closes each day with a summary." />
+  <meta property="og:url" content="https://veronicapasqualin.github.io/diary/right-sized-ai-models-project-manager-agent.html" />
+  <meta property="og:image" content="https://veronicapasqualin.github.io/images/ai-marketing-team/team-chat.png" />
+  <meta property="article:published_time" content="2026-12-03" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Giving each AI agent the model its job needs" />
+  <meta name="twitter:description" content="This week my team of AI marketing agents changed: each agent now uses a model sized for its job, a project manager agent joined, and the head of the team closes each day with a summary." />
+  <meta name="twitter:image" content="https://veronicapasqualin.github.io/images/ai-marketing-team/team-chat.png" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://veronicapasqualin.github.io/diary/right-sized-ai-models-project-manager-agent.html#article",
+      "headline": "Giving each AI agent the model its job needs",
+      "description": "This week my team of AI marketing agents changed: each agent now uses a model sized for its job, a project manager agent joined, and the head of the team closes each day with a summary.",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "image": "https://veronicapasqualin.github.io/images/ai-marketing-team/team-chat.png",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://veronicapasqualin.github.io/#person"
+      },
+      "publisher": {
+        "@id": "https://veronicapasqualin.github.io/#person"
+      },
+      "mainEntityOfPage": "https://veronicapasqualin.github.io/diary/right-sized-ai-models-project-manager-agent.html",
+      "about": [
+        "AI agents",
+        "Multi-agent systems",
+        "Marketing operations"
+      ],
+      "keywords": "AI agents, agentic AI, digital marketing team, project manager agent, model selection, marketing automation"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://veronicapasqualin.github.io/#person",
+      "name": "Veronica Pasqualin",
+      "url": "https://veronicapasqualin.github.io/",
+      "sameAs": [
+        "https://www.linkedin.com/in/veronica-pasqualin/",
+        "https://github.com/veronicapasqualin"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://veronicapasqualin.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Diary of a Digital Marketing Engineer",
+          "item": "https://veronicapasqualin.github.io/diary-of-a-digital-marketing-engineer.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Giving each AI agent the model its job needs",
+          "item": "https://veronicapasqualin.github.io/diary/right-sized-ai-models-project-manager-agent.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does it mean to give an AI agent a model sized for its job?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It means matching how capable the model is to how hard the task is. Frequent, simple checks use a lighter and faster model, and harder decisions use the most capable one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the project manager agent change anything on its own?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. She organises requests into tasks and briefs. As with every agent in the team, nothing is changed without my approval."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many agents are in the team now?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ten: eight channel managers, the head of the team and a project manager."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this diary a guide to building the same thing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It's a personal diary of what I try and what I learn, so I share the ideas and why they matter, not step-by-step instructions."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="../style.css">
+<style>
+nav.crumbs,nav.toc{position:static;display:block;backdrop-filter:none;z-index:auto}nav.crumbs{font-size:.9rem;color:var(--muted);margin:-24px 0 32px;padding:0;background:none;border:0}.crumbs a{color:var(--muted)}
+.byline{font-size:.95rem!important;margin:0 0 20px}
+.tldr{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:16px;padding:16px 20px;color:var(--muted);line-height:1.8}.tldr b{color:var(--text);margin-right:6px}
+nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 20px;margin-top:40px;color:var(--text)}.toc ol{margin:8px 0 0;columns:2;gap:24px}.toc li{line-height:1.9}
+@media(max-width:768px){.toc ol{columns:1}}
+.faq{margin-top:20px;border-top:1px solid var(--border)}.faq details{border-bottom:1px solid var(--border)}.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 4px;font-size:1.1rem;font-weight:600;color:var(--text)}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--accent);font-size:1.5rem;line-height:1;flex:none;transition:transform .2s}.faq details[open] summary::after{transform:rotate(45deg)}.faq summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}.faq details p{margin:0 4px 18px}
+@media(prefers-reduced-motion:reduce){.faq summary::after{transition:none}}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:24px 0}.share-label{font-weight:600;color:var(--text);margin-right:4px}.share a,.share button{background:var(--card);border:1px solid var(--border);color:var(--text);border-radius:999px;padding:6px 14px;font:inherit;font-size:.9rem;cursor:pointer;text-decoration:none}.share a:hover,.share button:hover{border-color:var(--accent);color:var(--accent)}.share a:focus-visible,.share button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.talk{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:24px 22px;margin:40px 0 0}.talk h2{margin-top:0}
+</style>
+</head>
+
+<body class="dark">
+
+<main class="playbook-page">
+
+  <a href="../diary-of-a-digital-marketing-engineer.html" class="back-link">← Back to the diary</a>
+  <nav aria-label="Breadcrumb" class="crumbs"><a href="../index.html">Home</a> › <a href="../diary-of-a-digital-marketing-engineer.html">Diary of a Digital Marketing Engineer</a> › <span>Giving each AI agent the model its job needs</span></nav>
+<header>
+  <p class="playbook-label">Diary · Agentic AI · Marketing automation</p>
+  <h1>Giving each AI agent the model its job needs</h1>
+  <p class="byline">By <a href="../index.html">Veronica Pasqualin</a> · <time datetime="2026-12-03">3 December 2026</time> · 3 min read</p>
+  <p class="tldr"><b>TL;DR</b>This week the team changed in three ways. Each agent now uses a model sized for its job, a new project manager agent joined, and the head of the team closes each working day with a short summary. Here is why I did it and what I noticed.</p>
+</header>
+<div class="share" role="group" aria-label="Share this article">
+ <span class="share-label">Share this article</span>
+ <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fveronicapasqualin.github.io%2Fdiary%2Fright-sized-ai-models-project-manager-agent.html" target="_blank" rel="noopener" aria-label="Share on LinkedIn">LinkedIn</a>
+ <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fveronicapasqualin.github.io%2Fdiary%2Fright-sized-ai-models-project-manager-agent.html&amp;text=Giving%20each%20AI%20agent%20the%20model%20its%20job%20needs" target="_blank" rel="noopener" aria-label="Share on X">X</a>
+ <a href="https://wa.me/?text=Giving%20each%20AI%20agent%20the%20model%20its%20job%20needs%20https%3A%2F%2Fveronicapasqualin.github.io%2Fdiary%2Fright-sized-ai-models-project-manager-agent.html" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp</a>
+ <a href="mailto:?subject=Giving%20each%20AI%20agent%20the%20model%20its%20job%20needs&amp;body=https%3A%2F%2Fveronicapasqualin.github.io%2Fdiary%2Fright-sized-ai-models-project-manager-agent.html" target="_blank" rel="noopener" aria-label="Share by email">Email</a>
+ <button type="button" class="copy-link" data-url="https://veronicapasqualin.github.io/diary/right-sized-ai-models-project-manager-agent.html" aria-label="Copy link to this article">Copy link</button>
+</div>
+<nav class="toc" aria-label="On this page"><b>On this page</b><ol>
+<li><a href="#why">Why does it matter which AI model each agent uses?</a></li><li><a href="#pm">Who is Martina, the new project manager agent?</a></li><li><a href="#evening">What does the evening summary add to the team?</a></li><li><a href="#lessons">What did I learn from the first day?</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
+
+<div class="amt-sec">
+ <h2 id="why">Why does it matter which AI model each agent uses?</h2>
+ <p><b>Not every job in a marketing team needs the same amount of thinking. Checking yesterday&#x27;s numbers is a different task from deciding where budget should go. On 2 December 2026 I started giving each agent a model sized for its job: a lighter, faster one for frequent checks and the most capable one for the harder calls.</b></p>
+ <p>Think of a real team. You wouldn&#x27;t ask your most senior person to sort the inbox every hour, and you wouldn&#x27;t hand the biggest decision to someone who has just joined. It&#x27;s the same here.</p>
+ <p>The practical effect is that the quick, repeated work stays quick, and the best thinking is saved for the moments where it counts.</p>
+</div>
+
+<div class="amt-sec">
+ <h2 id="pm">Who is Martina, the new project manager agent?</h2>
+ <p><b>Martina Galli is the tenth agent in the team, and she is its project manager. She takes what comes in, turns it into tasks and briefs, and gets it to the right colleague. Until now I did that myself, and a lot of it lived only in my head.</b></p>
+ <p>Having someone whose whole job is keeping track of requests is a small change that I think will matter a lot. The channel agents can stay focused on their own area.</p>
+ <p>Like the rest of the team, she works under the same rule: nothing changes without my OK.</p>
+</div>
+
+<div class="amt-sec">
+ <h2 id="evening">What does the evening summary add to the team?</h2>
+ <p><b>The head of the team, Sofia, now closes each working day with a short summary of what the agents found and did. The first one arrived on 2 December 2026. The morning checks open the day, and this gives the day a proper ending.</b></p>
+ <p>Before this I had to piece the day together from several places. Now there is one view, and it also feeds into the next morning.</p>
+</div>
+
+<div class="amt-sec">
+ <h2 id="lessons">What did I learn from the first day?</h2>
+ <p><b>That new things rarely work perfectly the first time, and that is fine. A few things didn&#x27;t go as planned on day one, like a data source that showed less history than I expected. I&#x27;d rather find that out early, with a small team, than later with a big one.</b></p>
+ <p>I&#x27;m keeping a note of those moments, because they usually teach me more than the things that worked straight away.</p>
+</div>
+
+<div class="amt-sec">
+ <h2 id="faq">Frequently asked questions</h2>
+ <div class="faq">
+  <details>
+   <summary>What does it mean to give an AI agent a model sized for its job?</summary>
+   <p>It means matching how capable the model is to how hard the task is. Frequent, simple checks use a lighter and faster model, and harder decisions use the most capable one.</p>
+  </details>
+  <details>
+   <summary>Does the project manager agent change anything on its own?</summary>
+   <p>No. She organises requests into tasks and briefs. As with every agent in the team, nothing is changed without my approval.</p>
+  </details>
+  <details>
+   <summary>How many agents are in the team now?</summary>
+   <p>Ten: eight channel managers, the head of the team and a project manager.</p>
+  </details>
+  <details>
+   <summary>Is this diary a guide to building the same thing?</summary>
+   <p>No. It&#x27;s a personal diary of what I try and what I learn, so I share the ideas and why they matter, not step-by-step instructions.</p>
+  </details>
+ </div>
+ <p>This is part of my <a href="../ai-marketing-team.html">Agentic Digital Marketing Team</a> story. More entries are in the <a href="../diary-of-a-digital-marketing-engineer.html">diary</a>.</p>
+</div>
+
+<div class="share" role="group" aria-label="Share this article">
+ <span class="share-label">Share this article</span>
+ <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fveronicapasqualin.github.io%2Fdiary%2Fright-sized-ai-models-project-manager-agent.html" target="_blank" rel="noopener" aria-label="Share on LinkedIn">LinkedIn</a>
+ <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fveronicapasqualin.github.io%2Fdiary%2Fright-sized-ai-models-project-manager-agent.html&amp;text=Giving%20each%20AI%20agent%20the%20model%20its%20job%20needs" target="_blank" rel="noopener" aria-label="Share on X">X</a>
+ <a href="https://wa.me/?text=Giving%20each%20AI%20agent%20the%20model%20its%20job%20needs%20https%3A%2F%2Fveronicapasqualin.github.io%2Fdiary%2Fright-sized-ai-models-project-manager-agent.html" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp</a>
+ <a href="mailto:?subject=Giving%20each%20AI%20agent%20the%20model%20its%20job%20needs&amp;body=https%3A%2F%2Fveronicapasqualin.github.io%2Fdiary%2Fright-sized-ai-models-project-manager-agent.html" target="_blank" rel="noopener" aria-label="Share by email">Email</a>
+ <button type="button" class="copy-link" data-url="https://veronicapasqualin.github.io/diary/right-sized-ai-models-project-manager-agent.html" aria-label="Copy link to this article">Copy link</button>
+</div>
+<div class="talk">
+ <h2 id="talk">Let's talk</h2>
+ <p>Have a thought, a question or a different experience? I'd love to hear it. Leave a comment on LinkedIn or send me a message there.</p>
+ <a class="project-link" href="https://www.linkedin.com/in/veronica-pasqualin/" target="_blank" rel="noopener">Talk to me on LinkedIn →</a>
+</div>
+</main>
+
+<footer>
+  <p>Veronica Pasqualin · International Digital Marketing Manager (PPC, SEO, GEO) · MSc Artificial Intelligence, University of Bath</p>
+</footer>
+<script>
+document.querySelectorAll('.copy-link').forEach(function(b){b.addEventListener('click',function(){var u=b.dataset.url,old=b.textContent;function done(){b.textContent='Link copied';setTimeout(function(){b.textContent=old},2000)}function fb(){var i=document.createElement('input');i.value=u;i.setAttribute('readonly','');i.style.position='absolute';i.style.left='-9999px';document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}document.body.removeChild(i)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(done,fb)}else{fb()}})});
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "updated": "2026-12-03",
+  "diary_url": "https://veronicapasqualin.github.io/diary-of-a-digital-marketing-engineer.html",
+  "entries": [
+    {
+      "date": "2026-12-03",
+      "slug": "right-sized-ai-models-project-manager-agent",
+      "url": "https://veronicapasqualin.github.io/diary/right-sized-ai-models-project-manager-agent.html",
+      "title_en": "Giving each AI agent the model its job needs",
+      "summary_en": "Each agent in the team now uses a model sized for its job. I also added a project manager agent, and the head of the team now closes each working day with a summary.",
+      "title_it": "Ogni agente AI con il modello giusto per il suo lavoro",
+      "summary_it": "Ora ogni agente del team usa un modello adatto al proprio compito. Ho aggiunto anche una project manager, e la responsabile del team chiude ogni giornata di lavoro con un riepilogo."
+    }
+  ]
+}

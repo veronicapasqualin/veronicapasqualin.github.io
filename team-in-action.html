@@ -81,7 +81,10 @@ h1{font-size:1.6rem!important}.tldr{font-size:.95rem;line-height:1.6!important}
 @media(max-width:800px){.view p,.view li,.view td,.view th,.msg,.cardx,.prop p{font-size:.8rem;line-height:1.4}.cardx h3{font-size:.85rem}.cardx{padding:10px 12px}.msg{padding:8px 11px;margin:8px 0}.prop{padding:10px 12px}.btns button{padding:7px 14px;font-size:.8rem}.view p{margin:0 0 6px}.cardx p{margin:0 0 4px}}
 .view p,.view li,.view td,.view th,.msg,.cardx,.prop p{font-size:.85rem;line-height:1.45}.cardx h3{font-size:.88rem}
 @media(max-width:800px){.view p,.view li,.view td,.view th,.msg,.cardx,.prop p{font-size:.72rem;line-height:1.35}.cardx h3{font-size:.78rem}.cardx{padding:8px 10px}.msg{padding:6px 9px;margin:6px 0}.prop{padding:8px 10px}.btns button{padding:6px 12px;font-size:.74rem}.view p{margin:0 0 4px}.cardx p{margin:0 0 3px}}
-@media(max-width:800px){.top b{font-size:.95rem}.top{flex-wrap:nowrap;justify-content:space-between}.logo{flex:none}.view{height:46vh}}
+@media(max-width:800px){.top b{font-size:.95rem}.top{flex-wrap:wrap}.top b{flex:1 1 140px}.langsw{flex:none}.logo{flex:none}.view{height:46vh}}
+.rl{color:var(--o);font-size:.9rem;font-weight:600;margin:2px 0 4px}
+.typ{display:flex;align-items:center;gap:8px;color:#b7b7c2;font-style:italic}.dots{display:inline-flex;gap:3px}.dots i{width:5px;height:5px;border-radius:50%;background:var(--o);animation:bl 1s infinite}.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}@keyframes bl{0%,80%,100%{opacity:.25}40%{opacity:1}}@media(prefers-reduced-motion:reduce){.dots i{animation:none;opacity:.7}}
+@media(max-width:800px){.hd{grid-template-columns:44px 1fr}.hd svg{grid-row:span 3}.rl{font-size:.8rem;margin:0 0 2px}.ag{width:92px}.ag small{display:block!important;font-size:.62rem;line-height:1.2;color:#b7b7c2;white-space:normal;max-height:2.4em;overflow:hidden}.ag b{font-size:.75rem}}
 </style>
 </head>
 <body class="dark">
@@ -136,6 +139,7 @@ okm:T("Approved and logged. Only now would anything change.","Approvato e regist
 sgen:T("Ask me about the morning brief, which channel needs attention first, or what I would change today.","Chiedimi del brief del mattino, di quale canale richiede attenzione per primo o di cosa cambierei oggi."),gen:T("I can help with my own channel. Try: \"{a}\" or \"{b}\".","Posso aiutarti sul mio canale. Prova: «{a}» oppure «{b}»."),
 sofia:T("I'll check with {n} and bring you one combined answer.","Chiedo a {n} e ti porto una risposta unica."),redir:T("That's not my channel, so I won't guess. Ask {n}, who looks after {r}. {p} is {s}.","Questo non è il mio canale, quindi preferisco non tirare a indovinare. Chiedi a {n}, che si occupa di {r}. {p} {s}."),askb:T("Ask {n}","Chiedi a {n}"),q4a:T("How are our Google Ads doing?","Come vanno le nostre Google Ads?"),q4b:T("How is our LinkedIn doing?","Come va il nostro LinkedIn?"),
 rot:T("Tip: turn your phone sideways for a better view of the dashboard.","Consiglio: ruota il telefono in orizzontale per vedere meglio la dashboard."),
+typ:T("{n} is typing","{n} sta scrivendo"),
 shot:T("Got your screenshot. In the real app I would read it. Here it stays in your browser and is not uploaded.","Ricevuto lo screenshot. Nell'app vera lo leggerei. Qui resta nel tuo browser e non viene caricato."),
 nomic:T("Dictation is not available in this browser. You can still type.","La dettatura non è disponibile in questo browser. Puoi comunque scrivere."),
 tabs:{track:T("Tracker","Tracker"),strat:T("Team strategy","Strategia del team"),brief:T("Morning brief","Brief del mattino"),lib:T("Library","Libreria"),out:T("Outputs","Output"),skills:T("Skills","Competenze"),rep:T("Reports","Report"),mem:T("Memory","Memoria"),conn:T("Connections","Collegamenti"),newc:T("New chat","Nuova chat")},
@@ -181,8 +185,8 @@ function S(){var k=sel;if(!st[k])st[k]={m:[],dec:null};return st[k]}
 function render(){document.documentElement.lang=L;
 $("kicker").textContent=tx(UI.kicker);$("h1").textContent=tx(UI.h1);$("tldr").textContent=tx(UI.tldr);$("back").textContent=tx(UI.back);$("sub").textContent=tx(UI.sub);$("newco").textContent=tx(UI.newco);$("sh").textContent=tx(UI.sh);$("sp").textContent=tx(UI.sp);$("txt").placeholder=tx(UI.ph);$("send").textContent=tx(UI.send);$("clip").title=$("clip").ariaLabel=tx(UI.clip);$("mic").title=tx(UI.mic);$("mic").setAttribute("aria-label",tx(UI.mic));$("note").textContent=tx(UI.note);$("rott").textContent=tx(UI.rot);$("cta").textContent=tx(UI.cta);
 document.querySelectorAll(".langsw button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===L)});
-var li=$("list");li.textContent="";var ORD=[0,9,2,7,4,1,6,3,5,8];ORD.forEach(function(i){var a=A[i];var b=el("button","","ag");b.type="button";b.setAttribute("aria-pressed",i===sel);b.appendChild(avatar(a,48));var d=el("div");var n=el("b",a.n.split(" ")[0]);n.appendChild(el("span"," "+a.n.split(" ").slice(1).join(" "),"ln"));d.appendChild(n);d.appendChild(el("small",tx(a.r)));b.appendChild(d);b.appendChild(el("span","","dot "+a.s));b.onclick=function(){sel=i;tab="brief";ask=false;render()};li.appendChild(b)});
-var a=A[sel],hd=$("hd");hd.textContent="";hd.appendChild(avatar(a,64));hd.appendChild(el("h2",a.n));hd.appendChild(el("p",tx(a.d)));
+var li=$("list");li.textContent="";var ORD=[0,9,2,7,4,1,6,3,5,8];ORD.forEach(function(i){var a=A[i];var b=el("button","","ag");b.type="button";b.setAttribute("aria-pressed",i===sel);b.appendChild(avatar(a,48));var d=el("div");var n=el("b",a.n.split(" ")[0]);n.appendChild(el("span"," "+a.n.split(" ").slice(1).join(" "),"ln"));d.appendChild(n);d.appendChild(el("small",tx(a.r).split(",")[0]));b.appendChild(d);b.appendChild(el("span","","dot "+a.s));b.onclick=function(){sel=i;tab="brief";ask=false;render()};li.appendChild(b)});
+var a=A[sel],hd=$("hd");hd.textContent="";hd.appendChild(avatar(a,64));hd.appendChild(el("h2",a.n));hd.appendChild(el("div",tx(a.r),"rl"));hd.appendChild(el("p",tx(a.d)));
 var tb=$("tabs");tb.textContent="";Object.keys(UI.tabs).filter(function(k){if(k==="track")return a.n==="Sofia Rossi"||a.n==="Chiara Esposito";if(k==="strat"||k==="brief")return a.n==="Sofia Rossi";return true}).forEach(function(k){var b=el("button",tx(UI.tabs[k]),"tab");b.type="button";b.setAttribute("aria-pressed",k===tab);b.onclick=function(){if(k==="newc"){st[sel]={m:[],dec:null};tab="brief"}else tab=k;ask=false;render()};tb.appendChild(b)});
 var v=$("view");v.textContent="";view(v,a);
 var ch=$("chips");ch.textContent="";var cl=[];if(sel===0){["q1","q2","q3"].forEach(function(q){cl.push([tx(UI[q]),q])})}else{(QA[sel]||[]).forEach(function(x){cl.push([tx(x.q),null])});cl.push([tx(sel===2?UI.q4b:UI.q4a),"q4"])}
@@ -192,7 +196,7 @@ function propCard(a){var s=S(),c=el("div","","prop");c.appendChild(el("p",tx(a.p
 var b=el("div","","btns");if(ask){c.appendChild(el("p",tx(UI.conf)));var y=el("button",tx(UI.yes),"ok");y.type="button";y.onclick=function(){s.dec="ok";ask=false;render()};b.appendChild(y)}else{var o=el("button",tx(UI.approve),"ok");o.type="button";o.onclick=function(){if(a.spend){ask=true}else{s.dec="ok"}render()};b.appendChild(o)}
 var n=el("button",tx(UI.reject),"no");n.type="button";n.onclick=function(){s.dec="no";ask=false;render()};b.appendChild(n);c.appendChild(b);return c}
 function view(v,a){var s=S();
-if(tab==="brief"){v.appendChild(briefCard(a));s.m.forEach(function(m){var d=el("div","","msg "+m.w);if(m.img){var i=document.createElement("img");i.src=m.img;i.alt="";d.appendChild(i)}if(m.t)d.appendChild(el("span",m.t));if(m.k==="prop")d.appendChild(propCard(a));if(m.k==="redir"){var bt=el("div","","btns"),go=el("button",tx(UI.askb).replace("{n}",A[m.to].n.split(" ")[0]),"ok");go.type="button";go.onclick=function(){sel=m.to;tab="brief";ask=false;render();say(m.q)};bt.appendChild(go);d.appendChild(bt)}v.appendChild(d)});v.scrollTop=v.scrollHeight}
+if(tab==="brief"){v.appendChild(briefCard(a));s.m.forEach(function(m){var d=el("div","","msg "+m.w);if(m.typing){d.className="msg a typ";d.setAttribute("aria-label",tx(UI.typ).replace("{n}",a.n.split(" ")[0]));d.appendChild(el("span",tx(UI.typ).replace("{n}",a.n.split(" ")[0])));var dd=el("span","","dots");dd.innerHTML="<i></i><i></i><i></i>";d.appendChild(dd);v.appendChild(d);return}if(m.img){var i=document.createElement("img");i.src=m.img;i.alt="";d.appendChild(i)}if(m.t)d.appendChild(el("span",m.t));if(m.k==="prop")d.appendChild(propCard(a));if(m.k==="redir"){var bt=el("div","","btns"),go=el("button",tx(UI.askb).replace("{n}",A[m.to].n.split(" ")[0]),"ok");go.type="button";go.onclick=function(){sel=m.to;tab="brief";ask=false;render();say(m.q)};bt.appendChild(go);d.appendChild(bt)}v.appendChild(d)});v.scrollTop=v.scrollHeight}
 else if(tab==="track"){var t=el("table","","t"),r=el("tr");[UI.tTask,UI.tOwner,UI.tState].forEach(function(x){r.appendChild(el("th",tx(x)))});t.appendChild(r);[[a.p,a.n,UI.open],[T("Weekly check of the numbers","Controllo settimanale dei numeri"),a.n,UI.done]].forEach(function(x){var q=el("tr");q.appendChild(el("td",tx(x[0])));q.appendChild(el("td",x[1]));q.appendChild(el("td",tx(x[2])));t.appendChild(q)});v.appendChild(t)}
 else if(tab==="strat"){["strat1","strat2","strat3"].forEach(function(k){v.appendChild(el("p",tx(UI[k])))})}
 else if(tab==="skills"){var u=el("ul");a.sks.forEach(function(x){u.appendChild(el("li",x))});v.appendChild(u)}
@@ -201,6 +205,7 @@ else if(tab==="out")v.appendChild(el("p",tx(UI.outm),"small"));
 else if(tab==="rep")v.appendChild(el("p","📄 "+tx(UI.repm)+" · "+a.n));
 else if(tab==="mem")v.appendChild(el("p",tx(UI.memm)));
 else if(tab==="conn")v.appendChild(el("p",tx(UI.connm)))}
+function deliver(s,m){var t={w:"a",typing:1,who:sel};s.m.push(t);render();setTimeout(function(){var i=s.m.indexOf(t);if(i>=0)s.m[i]=m;render()},1100+Math.floor(Math.random()*500))}
 function say(text,key,img){tab="brief";var s=S(),a=A[sel];s.m.push({w:"u",t:text,img:img});var re=null;
 if(img){re={t:tx(UI.shot)}}else{var q=text,ow=key==="q4"?(sel===2?7:2):owner(q);
 if(sel===0){var ow0=owner(q);
@@ -208,10 +213,10 @@ if(sel===0){var ow0=owner(q);
  else if(key==="q3"||/change|cambi|propos|propon/i.test(q))re={t:tx(UI.prop)+":",k:"prop"};
  else if(key==="q2"||/attention|first|prim|attenzione|channel|canale/i.test(q))re={t:tx(a.w)};
  else if(key==="q1"||/brief|morning|mattino|oggi|today/i.test(q))re={t:tx(a.w)+" "+tx(a.c)}}
-else if(ow>=0&&ow!==sel){var o=A[ow];re={t:tx(UI.redir).replace("{n}",o.n.split(" ")[0]).replace("{r}",tx(o.r).split(" ·")[0]).replace("{p}",L==="it"?(o.g==="m"?"È lui":"È lei"):(o.g==="m"?"He":"She")).replace("{s}",L==="it"?(o.g==="m"?"lo specialista":"la specialista"):"the specialist"),k:"redir",to:ow,q:text};s.m.push({w:"a",t:re.t,k:re.k,to:re.to,q:re.q});render();return}
+else if(ow>=0&&ow!==sel){var o=A[ow];re={t:tx(UI.redir).replace("{n}",o.n.split(" ")[0]).replace("{r}",tx(o.r).split(" ·")[0]).replace("{p}",L==="it"?(o.g==="m"?"È lui":"È lei"):(o.g==="m"?"He":"She")).replace("{s}",L==="it"?(o.g==="m"?"lo specialista":"la specialista"):"the specialist"),k:"redir",to:ow,q:text};deliver(s,{w:"a",t:re.t,k:re.k,to:re.to,q:re.q});return}
 else{var list=QA[sel]||[];for(var i=0;i<list.length;i++){if(list[i].k.test(q)){re=list[i].prop?{t:tx(UI.prop)+":",k:"prop"}:{t:tx(list[i].a)};break}}}
 if(!re&&sel===0)re={t:tx(UI.sgen)};if(!re){var l=QA[sel]||[];re={t:tx(UI.gen).replace("{a}",l[0]?tx(l[0].q):"").replace("{b}",l[1]?tx(l[1].q):"")}}}
-s.m.push({w:"a",t:re.t,k:re.k});render()}
+deliver(s,{w:"a",t:re.t,k:re.k})}
 $("comp").onsubmit=function(e){e.preventDefault();var t=$("txt").value.trim();if(!t)return;$("txt").value="";say(t)};
 $("txt").onkeydown=function(e){if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();$("comp").requestSubmit()}};
 $("clip").onclick=function(){$("file").click()};

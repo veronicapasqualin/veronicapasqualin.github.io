@@ -69,12 +69,14 @@ h1{font-size:1.6rem!important}.tldr{font-size:.95rem;line-height:1.6!important}
 .ag{flex-direction:column;gap:4px;width:74px;padding:6px 4px;text-align:center;position:relative}
 .ag svg{width:44px;height:44px}.ag small,.ag .live,.ag .ln{display:none}.ag b{font-size:.78rem;font-weight:600;white-space:nowrap}.ag .dot{position:absolute;top:6px;right:10px;width:9px;height:9px}
 .hd{display:grid;grid-template-columns:44px 1fr;column-gap:12px;align-items:center;padding:12px 14px 6px}.hd svg{width:44px;height:44px;grid-row:span 2}.hd h2{margin:0;font-size:1.2rem}.hd p{font-size:.85rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.tabs{flex-wrap:nowrap;overflow-x:auto;padding:6px 14px 10px;gap:6px;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tab{flex:none;padding:7px 12px;font-size:.9rem;white-space:nowrap}
-.view{height:52vh;min-height:260px;max-height:none;padding:14px}
-.chips{flex-wrap:nowrap;overflow-x:auto;padding:0 14px 10px;gap:8px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chip{flex:none;white-space:nowrap;padding:8px 14px;font-size:.88rem}
+.tabs{flex-wrap:wrap;padding:6px 12px 8px;gap:4px}.tab{padding:4px 9px;font-size:.78rem;border-radius:8px;white-space:nowrap}
+.view{height:50vh;min-height:240px;max-height:none;padding:14px}
+.chips{flex-wrap:wrap;padding:0 12px 8px;gap:4px}.chip{padding:4px 10px;font-size:.78rem}
 .comp{flex-wrap:nowrap;gap:6px;padding:10px 12px}.ic{width:42px;height:42px}.comp textarea{height:42px;padding:9px 10px;font-size:16px}.send{height:42px;padding:0 14px;margin-left:0}
 .msg{max-width:100%;padding:10px 12px}.cardx{padding:12px 14px}
 }
+.rot{display:none;align-items:center;gap:10px;padding:8px 14px;background:var(--p2);border-bottom:1px solid var(--bd);font-size:.85rem;color:#e0e0e8}.rot svg{flex:none;color:var(--o)}.rot button{margin-left:auto;background:transparent;border:0;color:inherit;font-size:1.2rem;cursor:pointer;padding:0 4px}
+@media(max-width:800px) and (orientation:portrait){.rot{display:flex}.rot[hidden]{display:none}}
 </style>
 </head>
 <body class="dark">
@@ -87,6 +89,7 @@ h1{font-size:1.6rem!important}.tldr{font-size:.95rem;line-height:1.6!important}
     <p class="tldr" id="tldr" style="background:var(--card);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:16px;padding:16px 20px;color:var(--muted);line-height:1.8"></p>
   </header>
   <div class="app">
+    <div class="rot" id="rot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="13" height="9" rx="1.5" transform="rotate(-20 8 11)"/><path d="M18 4a6 6 0 0 1 3 5M21 9l-1.5-2.6M21 9l-2.6-.4"/></svg><span id="rott"></span><button type="button" id="rotx" aria-label="Close">×</button></div>
     <div class="top"><span class="logo" aria-hidden="true"></span><b>AI Marketing Team</b><small id="sub"></small><span class="sp"></span>
       <span class="pill" id="co">Global Horeca Lab ▾</span><span class="pill o" id="newco"></span>
       <div class="langsw" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="it">IT</button></div></div>
@@ -127,6 +130,7 @@ conf:T("This increases spend. Confirm again?","Questo aumenta la spesa. Confermi
 okm:T("Approved and logged. Only now would anything change.","Approvato e registrato. Solo ora cambierebbe qualcosa."),nom:T("Rejected. Nothing changed, and that is logged too.","Rifiutato. Non è cambiato nulla, e anche questo viene registrato."),
 gen:T("In this demo I only know a few questions. Try one of the suggestions below.","In questa demo conosco solo poche domande. Prova uno dei suggerimenti qui sotto."),
 sofia:T("I'll check with {n} and bring you one combined answer.","Chiedo a {n} e ti porto una risposta unica."),redir:T("That's not my channel, so I won't guess. Ask {n}, our {r}. {p} is {s}.","Questo non è il mio canale, quindi preferisco non tirare a indovinare. Chiedi a {n}, {r}. {p} {s}."),askb:T("Ask {n}","Chiedi a {n}"),q4a:T("How are our Google Ads doing?","Come vanno le nostre Google Ads?"),q4b:T("How is our LinkedIn doing?","Come va il nostro LinkedIn?"),
+rot:T("Tip: turn your phone sideways for a better view of the dashboard.","Consiglio: ruota il telefono in orizzontale per vedere meglio la dashboard."),
 shot:T("Got your screenshot. In the real app I would read it. Here it stays in your browser and is not uploaded.","Ricevuto lo screenshot. Nell'app vera lo leggerei. Qui resta nel tuo browser e non viene caricato."),
 nomic:T("Dictation is not available in this browser. You can still type.","La dettatura non è disponibile in questo browser. Puoi comunque scrivere."),
 tabs:{track:T("Tracker","Tracker"),strat:T("Team strategy","Strategia del team"),brief:T("Morning brief","Brief del mattino"),lib:T("Library","Libreria"),out:T("Outputs","Output"),skills:T("Skills","Competenze"),rep:T("Reports","Report"),mem:T("Memory","Memoria"),conn:T("Connections","Collegamenti"),newc:T("New chat","Nuova chat")},
@@ -160,7 +164,7 @@ function avatar(a,s){var n="http://www.w3.org/2000/svg",v=document.createElement
 v.innerHTML='<circle cx="32" cy="32" r="32" fill="'+a.bg+'"/><path d="M14 44c0-14 8-24 18-24s18 10 18 24z" fill="'+a.hr+'"/><circle cx="32" cy="34" r="12" fill="'+a.sk+'"/><path d="M20 32c2-10 22-10 24 0-6-4-18-4-24 0z" fill="'+a.hr+'"/><circle cx="28" cy="35" r="1.4" fill="#222"/><circle cx="36" cy="35" r="1.4" fill="#222"/><path d="M28 40q4 3 8 0" stroke="#7a3b2a" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M12 64c2-10 10-14 20-14s18 4 20 14z" fill="#fff"/>';return v}
 function S(){var k=sel;if(!st[k])st[k]={m:[],dec:null};return st[k]}
 function render(){document.documentElement.lang=L;
-$("kicker").textContent=tx(UI.kicker);$("h1").textContent=tx(UI.h1);$("tldr").textContent=tx(UI.tldr);$("back").textContent=tx(UI.back);$("sub").textContent=tx(UI.sub);$("newco").textContent=tx(UI.newco);$("sh").textContent=tx(UI.sh);$("sp").textContent=tx(UI.sp);$("txt").placeholder=tx(UI.ph);$("send").textContent=tx(UI.send);$("clip").title=$("clip").ariaLabel=tx(UI.clip);$("mic").title=tx(UI.mic);$("mic").setAttribute("aria-label",tx(UI.mic));$("note").textContent=tx(UI.note);$("cta").textContent=tx(UI.cta);
+$("kicker").textContent=tx(UI.kicker);$("h1").textContent=tx(UI.h1);$("tldr").textContent=tx(UI.tldr);$("back").textContent=tx(UI.back);$("sub").textContent=tx(UI.sub);$("newco").textContent=tx(UI.newco);$("sh").textContent=tx(UI.sh);$("sp").textContent=tx(UI.sp);$("txt").placeholder=tx(UI.ph);$("send").textContent=tx(UI.send);$("clip").title=$("clip").ariaLabel=tx(UI.clip);$("mic").title=tx(UI.mic);$("mic").setAttribute("aria-label",tx(UI.mic));$("note").textContent=tx(UI.note);$("rott").textContent=tx(UI.rot);$("cta").textContent=tx(UI.cta);
 document.querySelectorAll(".langsw button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===L)});
 var li=$("list");li.textContent="";A.forEach(function(a,i){var b=el("button","","ag");b.type="button";b.setAttribute("aria-pressed",i===sel);b.appendChild(avatar(a,48));var d=el("div");var n=el("b",a.n.split(" ")[0]);n.appendChild(el("span"," "+a.n.split(" ").slice(1).join(" "),"ln"));n.appendChild(el("span",tx(UI.live),"live"));d.appendChild(n);d.appendChild(el("small",tx(a.r)));b.appendChild(d);b.appendChild(el("span","","dot "+a.s));b.onclick=function(){sel=i;tab="brief";ask=false;render()};li.appendChild(b)});
 var a=A[sel],hd=$("hd");hd.textContent="";hd.appendChild(avatar(a,64));hd.appendChild(el("h2",a.n));hd.appendChild(el("p",tx(a.d)));
@@ -201,6 +205,7 @@ rec.onresult=function(e){$("txt").value=(($("txt").value?$("txt").value+" ":"")+
 rec.onend=function(){rec=null;b.setAttribute("aria-pressed","false")};rec.onerror=function(){rec=null;b.setAttribute("aria-pressed","false")};
 b.setAttribute("aria-pressed","true");rec.start()};
 document.querySelectorAll(".langsw button").forEach(function(b){b.onclick=function(){L=b.dataset.l;try{localStorage.setItem("lang",L)}catch(e){}render()}});
+$("rotx").onclick=function(){$("rot").hidden=true};
 render();
 </script>
 </body>

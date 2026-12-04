@@ -178,7 +178,7 @@ var QA=[[],
 var TOP=[[/google ads|adwords|search term|termini di ricerca|ppc|paid search|ricerca a pagamento|budget|\bcpc\b|campagn|annunci/i,2],[/linkedin|company page|follower|pagina aziendale/i,7],[/\bevents?\b|evento|eventi|trade show|fiera|press|stampa|tracker|cost per lead|costo per lead/i,8],[/crm|hubspot|\blead\b|contact|contatt/i,1],[/chatgpt|perplexity|gemini|ai visib|visibilit|citat|cited|ai assistant|assistenti ai/i,5],[/ga4|analytics|tracking|tracciament|sessions|sessioni/i,4],[/sitemap|technical|indexing|tecnic|page speed|velocit/i,3],[/\bseo\b|keyword|ranking|organic|parole chiave|quer/i,6],[/\btask\b|attivit|richiesta|request/i,9]];
 function owner(q){for(var i=0;i<TOP.length;i++)if(TOP[i][0].test(q))return TOP[i][1];return -1}
 var L="en",sel=0,tab="brief",st={},ask=false;
-try{L=localStorage.getItem("lang")==="it"?"it":"en"}catch(e){}
+try{L=localStorage.getItem("lang")==="it"?"it":"en"}catch(e){}try{var q=new URLSearchParams(location.search).get("lang");if(q==="it"||q==="en")L=q}catch(e){}
 function $(i){return document.getElementById(i)}
 function el(t,x,c){var e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e}
 function tx(o){return o[L]}

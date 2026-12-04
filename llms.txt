@@ -26,6 +26,7 @@ Veronica works at the intersection of international search, performance marketin
 - [Agentic Digital Marketing Team](https://veronicapasqualin.github.io/ai-marketing-team.html) ([markdown](https://veronicapasqualin.github.io/ai-marketing-team.md)): case study on a multi-agent digital marketing team built on Claude, with eight channel agents, an orchestrator, shared memory, and real changes in Google Ads, LinkedIn, HubSpot and the website behind an approval step
 - [The team dashboard (demo)](https://veronicapasqualin.github.io/team-in-action.html): demo replica of the dashboard used to work with ten AI marketing agents, with invented data, chat, dictation and a human approval step, in English and Italian
 - [Diary of a Digital Marketing Engineer](https://veronicapasqualin.github.io/diary-of-a-digital-marketing-engineer.html): articles explaining the ideas behind AI agents, marketing automation and agentic AI, written from hands-on work
+  - [An AI agent that writes my email drafts but never sends them](https://veronicapasqualin.github.io/diary/ai-agent-email-drafts-never-sends.html) ([markdown](https://veronicapasqualin.github.io/diary/ai-agent-email-drafts-never-sends.md)): diary entry of 4 December 2026 on splitting email work between agents, with drafts only and no sending
 - [Paid Media & Channel Strategy](https://veronicapasqualin.github.io/demand-channel-strategy.html): framework connecting category/brand demand, Google Ads and Meta
 
 ## Contact

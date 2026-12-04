@@ -1,5 +1,15 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "diary_url": "https://veronicapasqualin.github.io/diary-of-a-digital-marketing-engineer.html",
-  "entries": []
+  "entries": [
+    {
+      "date": "2026-12-04",
+      "slug": "ai-agent-email-drafts-never-sends",
+      "url": "https://veronicapasqualin.github.io/diary/ai-agent-email-drafts-never-sends.html",
+      "title_en": "An AI agent that writes my email drafts but never sends them",
+      "summary_en": "One agent reads my inbox and another writes the reply drafts, and none of them can send anything. I made that rule part of how the team is built.",
+      "title_it": "Un agente AI che scrive le bozze delle mie email ma non le invia mai",
+      "summary_it": "Un agente legge la posta e un altro scrive le bozze di risposta, e nessuno dei due può inviare nulla. Ho fatto di questa regola parte di come è costruito il team."
+    }
+  ]
 }

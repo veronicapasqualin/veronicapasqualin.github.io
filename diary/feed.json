@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "diary_url": "https://veronicapasqualin.github.io/diary-of-a-digital-marketing-engineer.html",
   "entries": [
+    {
+      "date": "2026-12-05",
+      "slug": "ai-agents-pre-approved-actions-reduce-spend",
+      "url": "https://veronicapasqualin.github.io/diary/ai-agents-pre-approved-actions-reduce-spend.html",
+      "title_en": "Letting AI agents act on my ad account, but only to spend less",
+      "summary_en": "I let one agent act on my ad account without asking, but only for a task that can reduce spend. Anything that could spend more still waits for me.",
+      "title_it": "Lascio agire gli agenti AI sul mio account pubblicitario, ma solo per spendere meno",
+      "summary_it": "Ho lasciato che un agente agisca sul mio account pubblicitario senza chiedermi il permesso, ma solo per un compito che può ridurre la spesa. Tutto ciò che potrebbe far spendere di più aspetta il mio OK."
+    },
     {
       "date": "2026-12-04",
       "slug": "ai-agent-email-drafts-never-sends",

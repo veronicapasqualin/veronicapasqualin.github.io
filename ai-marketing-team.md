@@ -76,18 +76,13 @@ Eleven agents: one Head of Digital Marketing, one Client Director, one People an
 
 ## What is in the app itself?
 
-One chat per manager, and eight panels they all share: Skills, Memory, Library, Outputs, Reports, Team, Tracker and Competitors. The panels are what makes it a team rather than eleven separate chatbots, because what one manager learns or records is there for the others the next morning.
+One chat per manager, over a layer they all share. What one manager learns, records or gets corrected on is there for the others the next morning. That shared layer is the difference between a team and eleven separate chatbots, and it is most of the work.
 
-| Panel | What it holds |
-| --- | --- |
-| Skills | The standing rules each manager works by; I can read, edit and add my own |
-| Memory | Facts and decisions that survive between chats, per manager or for the whole team |
-| Library | Documents the managers read before answering; I choose who sees each one |
-| Outputs | Answers I keep: briefs, plans, drafts, saved from any reply |
-| Reports | The latest morning check from every manager, each with a status light |
-| Team | How each manager is doing, and the skills Valentina suggests for them |
-| Competitors | The public websites Marco reads every morning, with their market |
-| Connected apps | Which data sources are live, so I know what is data and what is advice |
+Three decisions inside it matter more than any feature:
+
+- **Nothing persists by accident.** A manager remembers a fact because I decided it should be remembered, not because it came up in a conversation. The alternative is a team that slowly fills with half-true things nobody wrote down on purpose.
+- **A correction becomes a rule, not a reminder.** When I correct the same thing twice, that is a missing instruction, not a bad day. It gets written down once and applies from then on.
+- **Every answer says where it came from.** Live data or advice, and which source. An agent that cannot check something says so instead of filling the gap.
 
 ## How do you keep AI agents safe on live ad accounts?
 

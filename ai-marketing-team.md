@@ -120,6 +120,9 @@ The team keeps evolving, and this page is updated as it does. Latest improvement
 - **3 December 2026.** Every agent now gets the model its job needs: lighter, faster models for frequent checks, the most capable ones for the hard calls. A tenth agent, Martina the Project Manager, turns incoming requests into tasks and briefs. Sofia now closes each working day with an evening brief.
 - **March 2026.** It started on maternity leave. I was teaching myself Python with a laptop open between naps, and the first version of this was the thing I practised on. It has been running and changing ever since. I only started writing it up here in December, which is why the entries above are dated from December while the work is a good deal older than the page.
 
+![A laptop open on a bed next to a baby, during the maternity leave when the first version of this project was built](images/ai-marketing-team/python-maternity-leave.jpg)
+*Spring 2026. The laptop I was teaching myself Python on, with my daughter supervising. The first version of this team was built in the gaps of a maternity leave.*
+
 ## Can the agents read their answers out loud?
 
 Yes. Every answer and every morning report has a Listen button. Each manager keeps the same voice, so the orchestrator always sounds like the orchestrator. The voice follows the language of the answer, English or Italian, and a switch forces one of the two when I do not want it choosing.

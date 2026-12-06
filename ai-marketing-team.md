@@ -1,5 +1,5 @@
 ---
-title: "I built a multi-agent digital marketing team on Claude"
+title: "I built a multi-agent AI digital marketing team"
 author: "Veronica Pasqualin"
 datePublished: "2026-12-01"
 dateModified: "2026-12-06"
@@ -16,7 +16,7 @@ citationInfo:
   preferredCitation: "Veronica Pasqualin, Agentic Digital Marketing Team (2026)"
 ---
 
-# I built a multi-agent digital marketing team on Claude
+# I built a multi-agent AI digital marketing team
 
 **TL;DR** I built a marketing team of eleven AI agents: eight channel managers, a Head of Digital Marketing who coordinates them, a Client Director who holds the brief and a People and Team Development manager who looks after the agents themselves. Each agent runs on the kind of model its job needs. They read live data from Google Ads, GA4, Search Console, HubSpot and Clarity, make real changes (keywords, ads, HubSpot, the website) only after my approval, read any answer aloud in the manager's own voice, learn from my feedback, and check every account each morning, with an evening brief to close the day.
 
@@ -35,7 +35,7 @@ Because answering one cross-channel question by hand took days. Our marketing da
 
 One orchestrator agent coordinates eight channel agents. Each agent owns one channel: it reads that channel's live data, knows my documents and my GEO/AEO guidelines, and decides for itself what to check before it answers. I talk to any of them in plain English, and the orchestrator brings their findings together. Two agents sit outside the channels: a Client Director who holds the brief and checks the work against it, and a People and Team Development manager who reads the team's own reports and writes new skills into the shared memory.
 
-I designed and built the integration between Claude and each marketing platform myself: the tools the agents use to read and change data, the agent roles and their instructions, the approval workflow, the shared memory and the daily monitoring.
+I designed and built the integration between the agents and each marketing platform myself: the tools the agents use to read and change data, the agent roles and their instructions, the approval workflow, the shared memory and the daily monitoring.
 
 - Read: live data from Google Ads, GA4, Search Console, HubSpot and Clarity, the shared PR and events tracker and competitors' public websites; email and files read only.
 - Act: real changes (keywords, ads, budgets, HubSpot updates, website edits), each only after my approval, with a second confirmation when spend goes up, and every action logged.

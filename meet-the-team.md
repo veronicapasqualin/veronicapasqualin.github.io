@@ -35,6 +35,12 @@ That sounds like decoration and I don't think it is. A name and a face change ho
 
 I also work on my own. Opening a laptop to a set of reports from people with faces is a different morning from opening rows in a table. That is not a small thing to me, and I doubt it will matter less as the technology gets better. If anything I think it will matter more.
 
+**This is my preference, not a recommendation.** The faces and the names are configuration, not the product. Anyone running a team like this can rename every agent, swap the portraits for initials or abstract marks, or take the faces away altogether and keep the channels. Nothing in how the team works depends on them.
+
+There is good reason to make that easy. The uncanny valley, first described by the roboticist Masahiro Mori in 1970, is the discomfort people feel around something almost human but not quite. A [systematic review published in Frontiers in Psychology in September 2025](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1625984/full) looked at it specifically for conversational agents: the authors screened 21,897 papers and kept 29, and found that human-like features can produce anxiety, disgust and avoidance rather than warmth. The review ends with a checklist for avoiding the effect, covering appearance, how the agent speaks, and the social and cultural norms it follows.
+
+Which way it goes depends on the person. A face helps me and it might unsettle you, and the research does not say either of us is wrong. So the right default is not faces or no faces. It is that whoever works with the team every day gets to choose.
+
 ## Who is on the AI marketing team?
 
 Eleven agents, each with one job. Nine of them watch a marketing channel. One watches the other nine. One owns what the client actually asked for. They work on our clients’ accounts, on live data, and every change waits for a person.
@@ -86,6 +92,10 @@ No. Every name, face and voice is invented. Each one stands for an AI agent in a
 
 **Why did I give AI agents a human face?**
 Because now more than ever I think we need human contact, and to work alongside someone who communicates in a way that feels human. A name and a face also keep each agent to one job, which is what makes the answers good.
+
+**Can I turn off the faces and the names?**
+
+Yes. They are configuration, not the product. Every agent can be renamed, given an abstract mark instead of a portrait, or left with no face at all, and nothing about how the team works changes. Research on the uncanny valley finds that near-human features unsettle some people, so this should be the user’s choice, not mine.
 
 **Can the agents change anything on their own?**
 Almost never. They read live data and report. The only exception is HubSpot, where Sara can propose a change and I approve it on a card that shows the current and new values side by side.

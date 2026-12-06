@@ -33,13 +33,13 @@ Because answering one cross-channel question by hand took days. Our marketing da
 
 ## How does the multi-agent marketing team work?
 
-One orchestrator agent coordinates eight channel agents. Each agent owns one channel: it reads that channel's live data, knows my documents and my GEO/AEO guidelines, and decides for itself what to check before it answers. I talk to any of them in plain English, and the orchestrator brings their findings together.
+One orchestrator agent coordinates eight channel agents. Each agent owns one channel: it reads that channel's live data, knows my documents and my GEO/AEO guidelines, and decides for itself what to check before it answers. I talk to any of them in plain English, and the orchestrator brings their findings together. Two agents sit outside the channels: a Client Director who holds the brief and checks the work against it, and a People and Team Development manager who reads the team's own reports and writes new skills into the shared memory.
 
 I designed and built the integration between Claude and each marketing platform myself: the tools the agents use to read and change data, the agent roles and their instructions, the approval workflow, the shared memory and the daily monitoring.
 
 - Read: live data from Google Ads, GA4, Search Console, HubSpot and Clarity, the shared PR and events tracker and competitors' public websites; email and files read only.
 - Act: real changes (keywords, ads, budgets, HubSpot updates, website edits), each only after my approval, with a second confirmation when spend goes up, and every action logged.
-- Memory and a daily check sit beside the orchestrator.
+- Memory and a daily check sit beside the orchestrator, and the People and Team Development manager writes back into that memory.
 
 ## Which agents are in the team, and what does each one do?
 
@@ -58,6 +58,8 @@ Eleven agents: one Head of Digital Marketing, one Client Director, one People an
 | Elena Marino | AI visibility | Traffic from ChatGPT, Perplexity, Gemini, Copilot and Claude |
 | Chiara Esposito | Digital PR and events | Shared PR and events tracker, cost per lead after each event |
 | Marco Bellini | Competitor Watch | Reads competitors' public pages every morning, compares them with yesterday, reports only what changed |
+
+[Meet the team](https://veronicapasqualin.github.io/meet-the-team.html). Nine of the eleven have a face, a short introduction and a video where each one says what it does.
 
 ## What can the AI marketing team do?
 

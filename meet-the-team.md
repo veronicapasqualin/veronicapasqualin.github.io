@@ -53,7 +53,7 @@ Eleven agents, each with one job. Nine of them watch a marketing channel. One wa
 | Valentina Serra | People & Team Development manager | The only one whose job is the other agents: who is blocked, who repeats themselves, who keeps getting the same correction. |
 | Matteo Fabbri | Client Director | Holds the brief and checks every week's work against what the client actually asked for. |
 
-Valentina and Matteo joined after the video was made, so they have no portrait yet.
+Valentina and Matteo joined after the video was made, so their portraits were generated separately, in the same style as the other nine.
 
 ## Does a face change how you work with an agent?
 

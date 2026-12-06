@@ -59,7 +59,7 @@ Eleven agents: one Head of Digital Marketing, one Client Director, one People an
 | Chiara Esposito | Digital PR and events | Shared PR and events tracker, cost per lead after each event |
 | Marco Bellini | Competitor Watch | Reads competitors' public pages every morning, compares them with yesterday, reports only what changed |
 
-[Meet the team](https://veronicapasqualin.github.io/meet-the-team.html). Nine of the eleven have a face, a short introduction and a video where each one says what it does.
+[Meet the team](https://veronicapasqualin.github.io/meet-the-team.html). All eleven have a face, a short introduction and a video where each one says what it does.
 
 ## What can the AI marketing team do?
 
@@ -117,7 +117,7 @@ An automatic check reviews every account each weekday morning. It looks for wast
 
 The team keeps evolving, and this page is updated as it does. Latest improvements, newest first:
 
-- **6 December 2026.** The team is eleven agents. Marco Bellini reads competitors' public pages every morning and reports only what changed, Valentina Serra looks after the agents themselves and turns my corrections into new skills, and Matteo Fabbri holds the client brief and checks the week's work against it. Nine of the eleven now have a face.
+- **6 December 2026.** The team is eleven agents. Marco Bellini reads competitors' public pages every morning and reports only what changed, Valentina Serra looks after the agents themselves and turns my corrections into new skills, and Matteo Fabbri holds the client brief and checks the week's work against it. All eleven now have a face.
 - **6 December 2026.** The managers can speak. Every answer and every morning report has a Listen button, each manager keeps the same voice, and the voice follows the language of the answer, with a switch to force English or Italian so it never mixes the two. The connected data sources moved out of the header into a menu.
 - **5 December 2026.** I can now approve a one-off task in advance when it can only reduce wasted ad spend. Anything that could raise spend or change what the public sees still waits for my OK.
 - **4 December 2026.** Email work is now split between two agents. One reads the inbox, and Martina writes reply drafts for me to check. No agent can send anything, and I made that a permanent rule of the team.

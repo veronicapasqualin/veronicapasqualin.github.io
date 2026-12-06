@@ -1,0 +1,103 @@
+---
+title: "Meet the AI marketing team"
+author: "Veronica Pasqualin"
+datePublished: "2026-12-06"
+dateModified: "2026-12-06"
+url: "https://veronicapasqualin.github.io/meet-the-team.html"
+language: "en"
+aiContext:
+  targetAudience: "Marketers and founders curious about multi-agent AI systems in digital marketing"
+  prerequisites: "None"
+  contentType: "Team introduction page"
+semanticTags:
+  mainTopic: "Agentic AI marketing team"
+  subTopics:
+    - "Multi-agent systems"
+    - "Human approval in AI workflows"
+    - "Marketing channel ownership"
+    - "AI visibility and GEO"
+    - "AI-generated personas and disclosure"
+citationInfo:
+  preferredCitation: "Pasqualin, V. (2026). Meet the AI marketing team. veronicapasqualin.github.io"
+---
+
+# Meet the AI marketing team
+
+**TL;DR** A team of AI agents that help me look after our clients. Eleven of them, each watching one channel and reporting every morning. None of them is a real person. I gave them faces anyway, because now more than ever I think we need human contact, and to work alongside someone who communicates in a way that feels human.
+
+Published 6 December 2026 by Veronica Pasqualin.
+
+## Why did I give AI agents a human face?
+
+None of them is a real person and every face and voice in the introduction video was generated. I gave them faces anyway, because now more than ever I think we need human contact, and to work alongside someone who communicates in a way that feels human.
+
+That sounds like decoration and I don't think it is. A name and a face change how you talk to something, and how you talk to something changes what comes back. Asking Giulia why spend went up is a different question from querying a system, and it gets a different kind of answer.
+
+I also work on my own. Opening a laptop to a set of reports from people with faces is a different morning from opening rows in a table. That is not a small thing to me, and I doubt it will matter less as the technology gets better. If anything I think it will matter more.
+
+## Who is on the AI marketing team?
+
+Eleven agents, each with one job. Nine of them watch a marketing channel. One watches the other nine. One owns what the client actually asked for. They work on our clients’ accounts, on live data, and every change waits for a person.
+
+| Agent | Role | What it does |
+|---|---|---|
+| Sofia Rossi | Head of Digital Marketing | Reads every manager's morning report and writes one brief with the three things that matter most that day, each with an owner. |
+| Sara Conti | CRM manager | Reads every message and form in HubSpot and separates the real leads from the noise. The only agent allowed to propose a change. |
+| Giulia Ferri | Google Ads manager | Watches where the budget goes. Finds search terms that spent money without converting. Never suggests raising a budget unless asked. |
+| Paolo Greco | SEO manager | Works on being found by people who don't already know us. Separates branded from non-branded search. |
+| Davide Moretti | Technical SEO manager | Site health: mobile against desktop, and which pages get impressions but no clicks. |
+| Luca Romano | Analytics manager | Checks that the measuring works at all, which comes before optimising anything. His data source is not connected yet. |
+| Elena Marino | AI visibility manager | Works on being cited when someone asks an AI assistant about marketing. |
+| Chiara Esposito | Digital PR & Events manager | Keeps the tracker of events, press, awards and partnerships, and works out cost per lead after each one. |
+| Marco Bellini | Competitor Watch manager | Reads competitors' public pages every morning and reports only what actually changed. |
+| Valentina Serra | People & Team Development manager | The only one whose job is the other agents: who is blocked, who repeats themselves, who keeps getting the same correction. |
+| Matteo Fabbri | Client Director | Holds the brief and checks every week's work against what the client actually asked for. |
+
+Valentina and Matteo joined after the video was made, so they have no portrait yet.
+
+## Does a face change how you work with an agent?
+
+It changed how I build them, which I did not expect. Giving an agent a name and a job forces its instructions to be short and specific, and short specific instructions are what make the answers good.
+
+The moment an agent becomes "the marketing assistant" it starts answering everything badly. Chiara knows about events and says so when a question is not hers. That boundary came from giving her a name, not from any clever prompt.
+
+It changed how I read the work too. A report from Giulia is something I argue with. A row in a dashboard is something I skim.
+
+## What can the agents change on their own?
+
+Almost nothing. They read live data and they write reports. Everywhere except HubSpot they have no write access at all, by design rather than by accident.
+
+HubSpot is the one exception. Sara can propose creating or updating a record, and I get a card showing the current value and the new one side by side before anything happens. If I say no, nothing happens and she asks what I want instead.
+
+I have made one narrow exception since: a clean-up task on the ad account that can only reduce spend. Anything that could spend more still waits for me. That line is the thing I keep coming back to as the team grows.
+
+## What happens every morning?
+
+At 06:31 UK time the whole team runs. Each agent does the checks for its channel against live data and writes a short report with a status: fine, worth watching, or needs attention today.
+
+Then Valentina reads the reports and looks at the team itself. Then Sofia reads everything and writes one brief: three things, each with an action and one name against it.
+
+By the time I open my laptop it is already there. That is the part that changed how I work, more than any single clever answer.
+
+## Frequently asked questions
+
+**Are the people in this video real?**
+No. Every name, face and voice is invented. Each one stands for an AI agent in a system I built, and the portraits and voices were generated for this video.
+
+**Why did I give AI agents a human face?**
+Because now more than ever I think we need human contact, and to work alongside someone who communicates in a way that feels human. A name and a face also keep each agent to one job, which is what makes the answers good.
+
+**Can the agents change anything on their own?**
+Almost never. They read live data and report. The only exception is HubSpot, where Sara can propose a change and I approve it on a card that shows the current and new values side by side.
+
+**What runs automatically every day?**
+At 06:31 UK time every agent runs the checks for its channel and writes a short report. Valentina reviews how the team itself is doing, and Sofia turns all of it into one brief with three things that matter most.
+
+**Is this a product I can buy?**
+Not yet. Today the team runs on live accounts and that is where I work out what agentic AI can actually do for a client. Turning it into something other people can use is the plan.
+
+---
+
+The longer story is in the [Agentic Digital Marketing Team case study](https://veronicapasqualin.github.io/ai-marketing-team.html), and what I build week by week is in the [Diary of a Digital Marketing Engineer](https://veronicapasqualin.github.io/diary-of-a-digital-marketing-engineer.html).
+
+Have a thought or a question? [Talk to me on LinkedIn](https://www.linkedin.com/in/veronica-pasqualin/).

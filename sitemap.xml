@@ -33,7 +33,7 @@
 
   <url>
     <loc>https://veronicapasqualin.github.io/diary-of-a-digital-marketing-engineer.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
@@ -46,6 +46,18 @@
   <url>
     <loc>https://veronicapasqualin.github.io/diary/ai-agent-email-drafts-never-sends.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://veronicapasqualin.github.io/meet-the-team.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://veronicapasqualin.github.io/diary/who-does-hr-for-a-team-of-ai-agents.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

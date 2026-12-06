@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "diary_url": "https://veronicapasqualin.github.io/diary-of-a-digital-marketing-engineer.html",
   "entries": [
+    {
+      "date": "2026-12-06",
+      "slug": "who-does-hr-for-a-team-of-ai-agents",
+      "url": "https://veronicapasqualin.github.io/diary/who-does-hr-for-a-team-of-ai-agents.html",
+      "title_en": "Who does HR for a team of AI agents?",
+      "summary_en": "I added an eleventh agent to my AI marketing team and her job is the other agents. Nobody was watching whether the team itself was working.",
+      "title_it": "Chi si occupa delle risorse umane in un team di agenti AI?",
+      "summary_it": "Ho aggiunto un undicesimo agente al mio team di marketing AI e il suo lavoro sono gli altri agenti. Nessuno controllava se il team stesse funzionando."
+    },
     {
       "date": "2026-12-05",
       "slug": "ai-agents-pre-approved-actions-reduce-spend",

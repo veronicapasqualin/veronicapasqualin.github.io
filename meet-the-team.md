@@ -31,11 +31,11 @@ Published 6 December 2026 by Veronica Pasqualin.
 
 None of them is a real person and every face and voice in the introduction video was generated. I gave them faces anyway, because now more than ever I think we need human contact, and to work alongside someone who communicates in a way that feels human.
 
-That sounds like decoration and I don't think it is. A name and a face change how you talk to something, and how you talk to something changes what comes back. Asking Giulia why spend went up is a different question from querying a system, and it gets a different kind of answer.
+A name and a face change how you talk to something, and how you talk to something changes what comes back. Asking Giulia why spend went up is a different question from querying a system, and it gets a different kind of answer.
 
 I also work on my own. Opening a laptop to a set of reports from people with faces is a different morning from opening rows in a table. That is not a small thing to me, and I doubt it will matter less as the technology gets better. If anything I think it will matter more.
 
-**This is my preference, not a recommendation.** The faces and the names are configuration, not the product. Anyone running a team like this can rename every agent, swap the portraits for initials or abstract marks, or take the faces away altogether and keep the channels. Nothing in how the team works depends on them.
+**This is my preference.** The faces and the names are configuration, not the product. Anyone running a team like this can rename every agent, swap the portraits for initials or abstract marks, or take the faces away altogether and keep the channels. Nothing in how the team works depends on them.
 
 There is good reason to make that easy. The uncanny valley, first described by the roboticist Masahiro Mori in 1970, is the discomfort people feel around something almost human but not quite. A [systematic review published in Frontiers in Psychology in September 2025](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1625984/full) looked at it specifically for conversational agents: the authors screened 21,897 papers and kept 29, and found that human-like features can produce anxiety, disgust and avoidance rather than warmth. The review ends with a checklist for avoiding the effect, covering appearance, how the agent speaks, and the social and cultural norms it follows.
 

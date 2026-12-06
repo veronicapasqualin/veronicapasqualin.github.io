@@ -41,6 +41,10 @@ There is good reason to make that easy. The uncanny valley, first described by t
 
 Which way it goes depends on the person. A face helps me and it might unsettle you, and the research does not say either of us is wrong. So the right default is not faces or no faces. It is that whoever works with the team every day gets to choose.
 
+And the choice does not have to be serious. If you would rather picture your Google Ads manager as a horned warlord with a spreadsheet, that works too. The agents do not mind what you see when you look at them, and neither do I 😄
+
+![The same team dashboard drawn as fantasy characters: a warband sidebar with eleven invented champions, a morning report about wasted ad spend written as a scrying, and the same approval card asking before anything changes](https://veronicapasqualin.github.io/images/ai-marketing-team/fantasy-team.png)
+
 ## Who is on the AI marketing team?
 
 Eleven agents, each with one job. Nine of them watch a marketing channel. One watches the other nine. One owns what the client actually asked for. They work on our clients’ accounts, on live data, and every change waits for a person.

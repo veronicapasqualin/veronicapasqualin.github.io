@@ -38,18 +38,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://veronicapasqualin.github.io/diary/ai-agents-pre-approved-actions-reduce-spend.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://veronicapasqualin.github.io/diary/ai-agent-email-drafts-never-sends.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://veronicapasqualin.github.io/blog/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
@@ -84,11 +72,5 @@
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://veronicapasqualin.github.io/diary/ai-agent-optimises-for-the-wrong-goal.html</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
   </url>
 </urlset>

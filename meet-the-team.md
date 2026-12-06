@@ -23,7 +23,7 @@ citationInfo:
 
 # Meet the AI marketing team
 
-**TL;DR** A team of AI agents that help me look after our clients. Eleven of them, each watching one channel and reporting every morning. None of them is a real person. I gave them faces anyway, because now more than ever I think we need human contact, and to work alongside someone who communicates in a way that feels human.
+**TL;DR** A team of AI agents that help me look after our clients, built since June 2026. Eleven of them, each watching one channel and reporting every morning. None of them is a real person. I gave them faces anyway, because now more than ever I think we need human contact, and to work alongside someone who communicates in a way that feels human.
 
 Published 6 December 2026 by Veronica Pasqualin.
 

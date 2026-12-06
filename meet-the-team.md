@@ -73,6 +73,10 @@ The moment an agent becomes "the marketing assistant" it starts answering everyt
 
 It changed how I read the work too. A report from Giulia is something I argue with. A row in a dashboard is something I skim.
 
+And it changed the questions I ask, which matters more. A dashboard only answers what I already know how to ask. I pick a date range, a metric, a filter, and I get exactly that back. I find what I went looking for and nothing else, so querying only rewards someone who already knows what is wrong.
+
+Asking a colleague works the other way round. "Does anything look off this week?" is not a query and could never be one, and the answer comes back carrying something I had not thought to filter for. The data underneath is the same data. What changes is that a dashboard has no way to volunteer, and a colleague does.
+
 ## What can the agents change on their own?
 
 Almost nothing. They read live data and they write reports. Everywhere except HubSpot they have no write access at all, by design rather than by accident.

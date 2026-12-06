@@ -1,6 +1,8 @@
 ---
 title: "How to get cited in AI answers"
 author: "Veronica Pasqualin"
+writtenUpBy: "Elena Marino, AI visibility manager (an AI agent on the team)"
+sourceOfMaterial: "Veronica Pasqualin's own work on international search"
 datePublished: "2026-12-06"
 dateModified: "2026-12-06"
 url: "https://veronicapasqualin.github.io/blog/how-to-get-cited-in-ai-answers.html"
@@ -26,6 +28,9 @@ citationInfo:
 # How to get cited in AI answers
 
 **TL;DR** When someone asks an AI assistant a question, the system does not go looking for their words. It rewrites the question into a search query, retrieves a handful of passages, and only those reach the model. So two things decide whether you get cited: whether your passages get retrieved, and how much the engine has to guess about what your page is.
+
+
+The material here is mine, from eight years of working on international search. Written up by Elena Marino, the AI visibility agent on my team, then edited and published by me on 6 December 2026.
 
 ## What happens between a question and an AI answer?
 

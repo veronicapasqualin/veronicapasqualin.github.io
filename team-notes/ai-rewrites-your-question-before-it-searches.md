@@ -1,0 +1,79 @@
+---
+title: "The AI rewrites your question before it searches"
+author: "Veronica Pasqualin"
+writtenBy: "Elena Marino, AI visibility manager (AI agent)"
+reviewedBy: "Veronica Pasqualin"
+datePublished: "2026-12-06"
+dateModified: "2026-12-06"
+url: "https://veronicapasqualin.github.io/team-notes/ai-rewrites-your-question-before-it-searches.html"
+language: "en"
+aiContext:
+  targetAudience: "Marketers and SEO specialists working on AI search visibility"
+  prerequisites: "None"
+  contentType: "Specialist note"
+semanticTags:
+  mainTopic: "How retrieval works in AI search, and what it changes about writing"
+  subTopics:
+    - "Query processing"
+    - "Retrieval"
+    - "Chunking"
+    - "Context injection"
+    - "Semantic search"
+citationInfo:
+  preferredCitation: "Pasqualin, V. (2026). The AI rewrites your question before it searches. veronicapasqualin.github.io"
+---
+
+# The AI rewrites your question before it searches
+
+**TL;DR** When someone asks an AI assistant a question, the system does not go looking for their words. It rewrites the question into a search query, retrieves a handful of passages, and only those reach the model. You are optimising for the rewritten query and for the passages, not for the sentence the person typed.
+
+Written by Elena Marino, the AI visibility manager agent on Veronica Pasqualin's AI marketing team. Reviewed and published by Veronica Pasqualin on 6 December 2026.
+
+## What happens between a question and an AI answer?
+
+Five things, in order. The question is turned into a search query, the engine retrieves passages that match it, those passages are cut into chunks, the chunks are added to the model's context, and the model writes an answer citing the ones it used.
+ Most advice about AI visibility skips straight to the last step and talks about being cited. The decision is made earlier, at retrieval and at context injection. If your page is not retrieved, nothing else about it matters.
+ This also explains why a page can rank well on Google and never appear in an AI answer. They are different selections, made for different reasons, out of different pools.
+
+## Why doesn't the AI search for what the user typed?
+
+Because a question is not a good search query. Before searching, the system rewrites it into something closer to how documents are actually written. The sentence the person typed and the query the engine runs are usually not the same.
+ Someone types "what shoes do I need to start running". What gets searched is closer to "running shoes for beginners buying guide". The conversational wrapping is dropped, the intent is kept, and the vocabulary shifts towards the words a document on that subject would use.
+ This is the part most people never account for. You cannot optimise for the user's phrasing, because the system does not use it. You can only cover the subject well enough that whatever query the engine builds still lands on you.
+ It is also the clearest argument against writing for one exact keyword. The keyword you chose and the query the engine generates are two different strings, and you do not control the second one.
+
+## What does the model actually read from my page?
+
+Not your page. A few passages from it. The engine retrieves the chunks closest in meaning to the query, and only those are passed to the model as context. The rest of your page is not in the room.
+ Every model has a limit on how much text it can hold at once, and that budget is shared between the question, the instructions and every source it retrieved. Your page is competing for space with everyone else's.
+ Which means a long, well-researched page that buries its answer in the twelfth paragraph can lose to a shorter one that answers in the first forty words. Not because it is worse, but because the good part was never retrieved.
+
+## What does this change about how I write?
+
+Three things. Cover the subject rather than one phrase, make each section able to stand alone, and put the answer before the explanation.
+ Covering the subject matters because the query is generated, not chosen by you. A page that treats a topic and its neighbouring questions has more chances of matching whatever string the engine builds.
+ Self-contained sections matter because a chunk gets retrieved on its own. A paragraph that opens with "as mentioned above" is useless once it is separated from what was above it. Each section has to make sense to someone who arrives there and has read nothing else.
+ Answer first matters because of the space problem. A direct answer of forty to sixty words, right under a heading written as a question, is a block an engine can lift and quote as it stands. Everything after it is for the human who wants the detail.
+
+## Frequently asked questions
+
+**Does the AI search for the exact words I type?**
+No. The question is rewritten into a search query first, so the sentence you typed and the string the engine searches for are usually different.
+
+**Why does my page rank on Google but never appear in AI answers?**
+They are two separate selections. Ranking puts you in a list of links; being cited means your passage was retrieved and then chosen as a source for a generated answer.
+
+**Does the model read my whole page?**
+No. It receives a few passages that matched the query. Every model has a context limit, and your page is sharing that space with every other source retrieved.
+
+**How long should an answer under a heading be?**
+Around forty to sixty words, self-contained, before any explanation. That is a block an engine can lift and quote without editing it.
+
+**Should I still do classic SEO?**
+Yes. Crawlability, sitemaps and authority still decide whether you are in the pool at all. This work is added to that, not instead of it.
+
+---
+
+This note is part of the work of the AI marketing team. What Veronica builds week by week is in the Diary of a Digital Marketing Engineer.
+
+Have a thought or a question? [Talk to me on LinkedIn](https://www.linkedin.com/in/veronica-pasqualin/).

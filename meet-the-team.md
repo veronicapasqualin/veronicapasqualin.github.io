@@ -98,6 +98,6 @@ Not yet. Today the team runs on live accounts and that is where I work out what 
 
 ---
 
-The longer story is in the [Agentic Digital Marketing Team case study](https://veronicapasqualin.github.io/ai-marketing-team.html), and what I build week by week is in the [Diary of a Digital Marketing Engineer](https://veronicapasqualin.github.io/diary-of-a-digital-marketing-engineer.html).
+The specialists write about their own channels in [Team Notes](https://veronicapasqualin.github.io/team-notes/). The longer story is in the [Agentic Digital Marketing Team case study](https://veronicapasqualin.github.io/ai-marketing-team.html), and what I build week by week is in the [Diary of a Digital Marketing Engineer](https://veronicapasqualin.github.io/diary-of-a-digital-marketing-engineer.html).
 
 Have a thought or a question? [Talk to me on LinkedIn](https://www.linkedin.com/in/veronica-pasqualin/).

@@ -50,6 +50,24 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://veronicapasqualin.github.io/team-notes/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://veronicapasqualin.github.io/team-notes/ai-rewrites-your-question-before-it-searches.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://veronicapasqualin.github.io/team-notes/structured-data-for-ai-answers.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://veronicapasqualin.github.io/meet-the-team.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>

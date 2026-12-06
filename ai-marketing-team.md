@@ -29,10 +29,10 @@ citationInfo:
 
 ## When did this start?
 
-In January 2026, on maternity leave. I was teaching myself Python with a laptop open between naps, and the first version of this team was the thing I practised on. It has been running and changing ever since. I only started writing it up here in December 2026, which is why the page is much younger than the work.
+In January 2026, on maternity leave, while I was studying for my Application of Artificial Intelligence exam. Working through it gave me the idea of applying the same thing to my own field, and the first version of this team came out of that. It has been running and changing ever since. I only started writing it up here in December 2026.
 
 ![A laptop open on a bed next to a baby, during the maternity leave when the first version of this project was built](https://veronicapasqualin.github.io/images/ai-marketing-team/python-maternity-leave.jpg)
-*January 2026. The laptop I was teaching myself Python on, with my daughter supervising. The first version of this team was built in the gaps of a maternity leave.*
+*January 2026. Studying between naps, with my daughter supervising. The first version of this team was built in the gaps of a maternity leave.*
 
 ## Why build an AI marketing team?
 

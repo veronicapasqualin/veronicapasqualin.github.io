@@ -25,7 +25,7 @@ citationInfo:
 - Daily automatic checks across every channel
 - 100% of platform changes need my approval
 
-![The AI marketing team: nine channel managers, Sofia building a team strategy](https://veronicapasqualin.github.io/images/ai-marketing-team/team-chat.png)
+![The AI marketing team app: all eleven managers with their portraits in the sidebar, a Connected apps menu, a language switch for the reading voice, and a morning check with a Listen button](https://veronicapasqualin.github.io/images/ai-marketing-team/app-today.png)
 
 ## Why build an AI marketing team?
 

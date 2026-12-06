@@ -18,7 +18,7 @@ citationInfo:
 
 # I built a multi-agent AI digital marketing team
 
-**TL;DR** I have been building a marketing team of AI agents since March 2026. It is now eleven of them: eight channel managers, a Head of Digital Marketing who coordinates them, a Client Director who holds the brief and a People and Team Development manager who looks after the agents themselves. Each agent runs on the kind of model its job needs. They read live data from Google Ads, GA4, Search Console, HubSpot and Clarity, make real changes (keywords, ads, HubSpot, the website) only after my approval, read any answer aloud in the manager's own voice, learn from my feedback, and check every account each morning, with an evening brief to close the day.
+**TL;DR** I have been building a marketing team of AI agents since January 2026. It is now eleven of them: eight channel managers, a Head of Digital Marketing who coordinates them, a Client Director who holds the brief and a People and Team Development manager who looks after the agents themselves. Each agent runs on the kind of model its job needs. They read live data from Google Ads, GA4, Search Console, HubSpot and Clarity, make real changes (keywords, ads, HubSpot, the website) only after my approval, read any answer aloud in the manager's own voice, learn from my feedback, and check every account each morning, with an evening brief to close the day.
 
 - 10 agents: 8 channel managers, 1 orchestrator and 1 project manager
 - 10+ marketing data sources read live
@@ -26,6 +26,13 @@ citationInfo:
 - 100% of platform changes need my approval
 
 ![The AI marketing team app: all eleven managers with their portraits in the sidebar, a Connected apps menu, a language switch for the reading voice, and a morning check with a Listen button](https://veronicapasqualin.github.io/images/ai-marketing-team/app-today.png)
+
+## When did this start?
+
+In January 2026, on maternity leave. I was teaching myself Python with a laptop open between naps, and the first version of this team was the thing I practised on. It has been running and changing ever since. I only started writing it up here in December 2026, which is why the page is much younger than the work.
+
+![A laptop open on a bed next to a baby, during the maternity leave when the first version of this project was built](https://veronicapasqualin.github.io/images/ai-marketing-team/python-maternity-leave.jpg)
+*January 2026. The laptop I was teaching myself Python on, with my daughter supervising. The first version of this team was built in the gaps of a maternity leave.*
 
 ## Why build an AI marketing team?
 
@@ -108,20 +115,9 @@ Not every agent uses the same AI model. Since December 2026 the team runs on a m
 
 An automatic check reviews every account each weekday morning. It looks for wasted ad spend and anomalies, writes a short report per channel and sends a notification when something needs attention. The first full analysis found broken tracking, so fixing measurement became the team's first priority. Since December 2026 Sofia also closes every working day with an evening brief, so the morning checks and the evening summary frame the day.
 
-## What has improved since this case study was published?
-
-The team keeps evolving, and this page is updated as it does. Latest improvements, newest first:
+## What has changed most recently?
 
 - **6 December 2026.** The team is eleven agents. Marco Bellini reads competitors' public pages every morning and reports only what changed, Valentina Serra looks after the agents themselves and turns my corrections into new skills, and Matteo Fabbri holds the client brief and checks the week's work against it. All eleven now have a face.
-- **6 December 2026.** The managers can speak. Every answer and every morning report has a Listen button, each manager keeps the same voice, and the voice follows the language of the answer, with a switch to force English or Italian so it never mixes the two. The connected data sources moved out of the header into a menu.
-- **5 December 2026.** I can now approve a one-off task in advance when it can only reduce wasted ad spend. Anything that could raise spend or change what the public sees still waits for my OK.
-- **4 December 2026.** Email work is now split between two agents. One reads the inbox, and Martina writes reply drafts for me to check. No agent can send anything, and I made that a permanent rule of the team.
-- **3 December 2026 (later).** All agents now share a browser, so they can work on screens as well as on data. Every click still needs my approval. You can also talk to the team instead of typing.
-- **3 December 2026.** Every agent now gets the model its job needs: lighter, faster models for frequent checks, the most capable ones for the hard calls. A tenth agent, Martina the Project Manager, turns incoming requests into tasks and briefs. Sofia now closes each working day with an evening brief.
-- **March 2026.** It started on maternity leave. I was teaching myself Python with a laptop open between naps, and the first version of this was the thing I practised on. It has been running and changing ever since. I only started writing it up here in December, which is why the entries above are dated from December while the work is a good deal older than the page.
-
-![A laptop open on a bed next to a baby, during the maternity leave when the first version of this project was built](images/ai-marketing-team/python-maternity-leave.jpg)
-*Spring 2026. The laptop I was teaching myself Python on, with my daughter supervising. The first version of this team was built in the gaps of a maternity leave.*
 
 ## Can the agents read their answers out loud?
 

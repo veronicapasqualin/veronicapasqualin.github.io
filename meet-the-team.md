@@ -23,13 +23,13 @@ citationInfo:
 
 # Meet the AI marketing team
 
-**TL;DR** A team of AI agents that help me look after our clients, built since January 2026. Eleven of them, each watching one channel and reporting every morning. None of them is a real person. I gave them faces anyway, because now more than ever I think we need human contact, and to work alongside someone who communicates in a way that feels human.
+**TL;DR** A team of AI agents that help me look after our clients, built since January 2026. Eleven of them, each watching one channel and reporting every morning. I gave them faces because now more than ever I think we need human contact, and to work alongside someone who communicates in a way that feels human.
 
 Published 6 December 2026 by Veronica Pasqualin.
 
 ## Why did I give AI agents a human face?
 
-None of them is a real person and every face and voice in the introduction video was generated. I gave them faces anyway, because now more than ever I think we need human contact, and to work alongside someone who communicates in a way that feels human.
+I gave them faces because now more than ever I think we need human contact, and to work alongside someone who communicates in a way that feels human.
 
 A name and a face change how you talk to something, and how you talk to something changes what comes back. The system underneath does not change, whether I call it Giulia or call it by the name of the platform it reads. What changes is how I approach it. Talking to it makes the work feel collaborative rather than mechanical, and I find that more pleasant. Some people will not, and that is fair.
 

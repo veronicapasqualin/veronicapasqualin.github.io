@@ -163,7 +163,6 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
 .entries{list-style:none;padding:0;margin:20px 0 0}.entries li{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:16px 20px;margin-top:14px}.entries time{color:var(--muted);font-size:.9rem}.entries a{color:var(--text);font-weight:600}.entries p{margin:6px 0 0;color:var(--muted)}
 </style>
 <style>
-.tl{list-style:none;margin:20px 0 0;padding:0 0 0 22px;border-left:2px solid var(--accent)}.tl li{position:relative;margin:0 0 22px}.tl li::before{content:'';position:absolute;left:-30px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--bg)}.tl time{color:var(--muted);font-size:.9rem}.tl a{display:block;font-weight:600}.tl p{margin:4px 0 0;color:var(--muted)}@media(prefers-reduced-motion:no-preference){.tl li{animation:tlin .5s ease both}@keyframes tlin{from{opacity:0;transform:translateY(8px)}}}
 </style>
 </head>
 
@@ -200,11 +199,6 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
  </ul>
 </div>
 
-<div class="amt-sec" id="timeline-sec" hidden>
- <h2 id="timeline">How has the team changed over time?</h2>
- <p>A timeline of the diary, built from the entries themselves and updated every time I add one.</p>
- <ol class="tl" id="tl"></ol>
-</div>
 
 <div class="amt-sec">
  <h2 id="faq">Frequently asked questions</h2>
@@ -241,8 +235,5 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
 <footer>
   <p>Veronica Pasqualin · International Digital Marketing Manager (PPC, SEO, GEO) · MSc Artificial Intelligence, University of Bath</p>
 </footer>
-<script>
-fetch("diary/feed.json").then(function(r){return r.json()}).then(function(f){var o=document.getElementById("tl");f.entries.forEach(function(e){var li=document.createElement("li"),t=document.createElement("time"),a=document.createElement("a"),p=document.createElement("p");t.dateTime=e.date;t.textContent=new Date(e.date+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});a.href="diary/"+e.slug+".html";a.textContent=e.title_en;p.textContent=e.summary_en;li.append(t,a,p);o.appendChild(li)});if(f.entries.length)document.getElementById("timeline-sec").hidden=false}).catch(function(){});
-</script>
 </body>
 </html>

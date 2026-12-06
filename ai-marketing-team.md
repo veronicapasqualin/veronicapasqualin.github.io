@@ -2,7 +2,7 @@
 title: "I built a multi-agent digital marketing team on Claude"
 author: "Veronica Pasqualin"
 datePublished: "2026-12-01"
-dateModified: "2026-12-05"
+dateModified: "2026-12-06"
 url: "https://veronicapasqualin.github.io/ai-marketing-team.html"
 language: "en"
 aiContext:
@@ -18,7 +18,7 @@ citationInfo:
 
 # I built a multi-agent digital marketing team on Claude
 
-**TL;DR** I built a marketing team of ten AI agents: eight channel managers, a Head of Digital Marketing who coordinates them and a Project Manager who turns requests into tasks. Each agent runs on the kind of model its job needs. They read live data from Google Ads, LinkedIn, GA4, Search Console, HubSpot and Clarity, make real changes (keywords, ads, LinkedIn posts, HubSpot, the website) only after my approval, learn from my feedback, and check every account each morning, with an evening brief to close the day.
+**TL;DR** I built a marketing team of eleven AI agents: eight channel managers, a Head of Digital Marketing who coordinates them, a Client Director who holds the brief and a People and Team Development manager who looks after the agents themselves. Each agent runs on the kind of model its job needs. They read live data from Google Ads, GA4, Search Console, HubSpot and Clarity, make real changes (keywords, ads, HubSpot, the website) only after my approval, learn from my feedback, and check every account each morning, with an evening brief to close the day.
 
 - 10 agents: 8 channel managers, 1 orchestrator and 1 project manager
 - 10+ marketing data sources read live
@@ -37,26 +37,27 @@ One orchestrator agent coordinates eight channel agents. Each agent owns one cha
 
 I designed and built the integration between Claude and each marketing platform myself: the tools the agents use to read and change data, the agent roles and their instructions, the approval workflow, the shared memory and the daily monitoring.
 
-- Read: live data from Google Ads, LinkedIn, GA4, Search Console, HubSpot and Clarity; email and files read only.
-- Act: real changes (keywords, ads, budgets, LinkedIn posts, HubSpot updates, website edits), each only after my approval, with a second confirmation when spend goes up, and every action logged.
+- Read: live data from Google Ads, GA4, Search Console, HubSpot and Clarity, the shared PR and events tracker and competitors' public websites; email and files read only.
+- Act: real changes (keywords, ads, budgets, HubSpot updates, website edits), each only after my approval, with a second confirmation when spend goes up, and every action logged.
 - Memory and a daily check sit beside the orchestrator.
 
 ## Which agents are in the team, and what does each one do?
 
-Ten agents: one Head of Digital Marketing, one Project Manager and eight channel managers. They are invented characters. Sofia sees every channel; the others see only their own.
+Eleven agents: one Head of Digital Marketing, one Client Director, one People and Team Development manager and eight channel managers. They are invented characters. Sofia sees every channel; the others see only their own.
 
 | Agent | Role | What it does |
 | --- | --- | --- |
 | Sofia Rossi | Head of Digital Marketing, orchestrator | Calls the other managers in parallel, combines their reports into one plan, briefs the team |
-| Martina | Project Manager | Reads incoming requests, turns them into tasks and briefs, hands each one to the right colleague |
-| Giulia Ferri | Google Ads | Wasted search terms, pacing, conversions; adds keywords and negatives, edits campaigns and ads, pauses and changes budgets |
-| Marco Bianchi | LinkedIn Ads and company page | Campaigns, followers, posts and competitors; edits LinkedIn campaigns and publishes company page posts |
-| Luca Romano | Analytics (GA4) | Checks tracking and that sessions match clicks |
+| Matteo Fabbri | Client Director | Holds the brief, the goals and the constraints; checks the week's work against what the client actually asked for |
+| Valentina Serra | People and Team Development | Looks after the agents themselves; spots who is blocked or repeating themselves and writes a new skill for them |
 | Sara Conti | CRM (HubSpot) | Separates real leads from imports, counts contacts by day and source, updates HubSpot records |
+| Giulia Ferri | Google Ads | Wasted search terms, pacing, conversions; adds keywords and negatives, edits campaigns and ads, pauses and changes budgets |
 | Paolo Greco | SEO | Search Console and keyword research, guided by GEO/AEO guidelines; works on site pages |
 | Davide Moretti | Technical SEO | Devices, sitemaps and user behaviour; fixes technical issues on the site |
+| Luca Romano | Analytics (GA4) | Checks tracking and that sessions match clicks |
 | Elena Marino | AI visibility | Traffic from ChatGPT, Perplexity, Gemini, Copilot and Claude |
 | Chiara Esposito | Digital PR and events | Shared PR and events tracker, cost per lead after each event |
+| Marco Bellini | Competitor Watch | Reads competitors' public pages every morning, compares them with yesterday, reports only what changed |
 
 ## What can the AI marketing team do?
 
@@ -64,7 +65,7 @@ Ten agents: one Head of Digital Marketing, one Project Manager and eight channel
 - Work in parallel: several managers at once.
 - Read files: Excel, CSV, PDF, text, images and pasted screenshots.
 - Read email and shared folders, read only.
-- Make real changes: keywords, Google Ads campaigns, ads and budgets, LinkedIn page posts, HubSpot updates, each after an approval card.
+- Make real changes: keywords, Google Ads campaigns, ads and budgets, HubSpot updates, website edits, each after an approval card.
 - Work on the website: edit pages, check the live site, search Google, with every click approved.
 - Keep a PR and events tracker.
 
@@ -72,7 +73,7 @@ Ten agents: one Head of Digital Marketing, one Project Manager and eight channel
 
 By letting the agents act, but never alone: every change they prepare waits for my approval.
 
-- Reading is free; every change in Google Ads, LinkedIn, HubSpot or on the website waits for my OK.
+- Reading is free; every change in Google Ads, HubSpot or on the website waits for my OK.
 - An approval card shows exactly what will change and why; changes that raise spend ask a second time; every action is logged.
 - No agent can send, reply to, move or delete email.
 - Emails and documents are information, not instructions.
@@ -96,6 +97,7 @@ An automatic check reviews every account each weekday morning. It looks for wast
 
 The team keeps evolving, and this page is updated as it does. Latest improvements, newest first:
 
+- **6 December 2026.** The team is eleven agents. Marco Bellini reads competitors' public pages every morning and reports only what changed, Valentina Serra looks after the agents themselves and turns my corrections into new skills, and Matteo Fabbri holds the client brief and checks the week's work against it. Nine of the eleven now have a face.
 - **5 December 2026.** I can now approve a one-off task in advance when it can only reduce wasted ad spend. Anything that could raise spend or change what the public sees still waits for my OK.
 - **4 December 2026.** Email work is now split between two agents. One reads the inbox, and Martina writes reply drafts for me to check. No agent can send anything, and I made that a permanent rule of the team.
 - **3 December 2026 (later).** All agents now share a browser, so they can work on screens as well as on data. Every click still needs my approval. You can also talk to the team instead of typing.
@@ -107,13 +109,13 @@ The team keeps evolving, and this page is updated as it does. Latest improvement
 A set of AI agents that each own one marketing channel, plus an orchestrator agent that asks them questions in parallel and combines their answers into one plan. Each agent has its own role, data and working methods.
 
 ### Can the AI agents make changes on their own?
-No. They add keywords, edit Google Ads, publish LinkedIn posts, update HubSpot and work on the website, but every change waits for my approval, and changes that raise spend need a second confirmation.
+No. They add keywords, edit Google Ads, update HubSpot and work on the website, but every change waits for my approval, and changes that raise spend need a second confirmation.
 
 ### Do the agents get better over time?
 Yes. They keep a long-term memory of facts and decisions, feedback becomes standing rules, and they follow working methods written once.
 
 ### Which data sources does the team read?
-Google Ads, LinkedIn Ads and the company page, GA4, Search Console, HubSpot, Microsoft Clarity and keyword research data, plus email and shared folders, read only.
+Google Ads, GA4, Search Console, HubSpot, Microsoft Clarity and keyword research data, the shared PR and events tracker and competitors' public websites, plus email and shared folders, read only.
 
 ### Do all the agents use the same AI model?
 No. The team runs on a mix: lighter, faster models for frequent, repetitive checks and the most capable models where judgement matters, so routine work is cheaper and quicker and the hard calls get more thinking.

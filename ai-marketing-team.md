@@ -18,7 +18,7 @@ citationInfo:
 
 # I built a multi-agent AI digital marketing team
 
-**TL;DR** I have been building a marketing team of AI agents since June 2026. It is now eleven of them: eight channel managers, a Head of Digital Marketing who coordinates them, a Client Director who holds the brief and a People and Team Development manager who looks after the agents themselves. Each agent runs on the kind of model its job needs. They read live data from Google Ads, GA4, Search Console, HubSpot and Clarity, make real changes (keywords, ads, HubSpot, the website) only after my approval, read any answer aloud in the manager's own voice, learn from my feedback, and check every account each morning, with an evening brief to close the day.
+**TL;DR** I have been building a marketing team of AI agents since March 2026. It is now eleven of them: eight channel managers, a Head of Digital Marketing who coordinates them, a Client Director who holds the brief and a People and Team Development manager who looks after the agents themselves. Each agent runs on the kind of model its job needs. They read live data from Google Ads, GA4, Search Console, HubSpot and Clarity, make real changes (keywords, ads, HubSpot, the website) only after my approval, read any answer aloud in the manager's own voice, learn from my feedback, and check every account each morning, with an evening brief to close the day.
 
 - 10 agents: 8 channel managers, 1 orchestrator and 1 project manager
 - 10+ marketing data sources read live
@@ -118,7 +118,7 @@ The team keeps evolving, and this page is updated as it does. Latest improvement
 - **4 December 2026.** Email work is now split between two agents. One reads the inbox, and Martina writes reply drafts for me to check. No agent can send anything, and I made that a permanent rule of the team.
 - **3 December 2026 (later).** All agents now share a browser, so they can work on screens as well as on data. Every click still needs my approval. You can also talk to the team instead of typing.
 - **3 December 2026.** Every agent now gets the model its job needs: lighter, faster models for frequent checks, the most capable ones for the hard calls. A tenth agent, Martina the Project Manager, turns incoming requests into tasks and briefs. Sofia now closes each working day with an evening brief.
-- **June 2026.** First prototype. The team has been running and changing since then. I only started writing it up here in December, which is why the entries above are dated from December and the work is older than the page.
+- **March 2026.** It started on maternity leave. I was teaching myself Python with a laptop open between naps, and the first version of this was the thing I practised on. It has been running and changing ever since. I only started writing it up here in December, which is why the entries above are dated from December while the work is a good deal older than the page.
 
 ## Can the agents read their answers out loud?
 

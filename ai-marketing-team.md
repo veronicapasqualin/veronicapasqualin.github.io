@@ -18,7 +18,7 @@ citationInfo:
 
 # I built a multi-agent digital marketing team on Claude
 
-**TL;DR** I built a marketing team of eleven AI agents: eight channel managers, a Head of Digital Marketing who coordinates them, a Client Director who holds the brief and a People and Team Development manager who looks after the agents themselves. Each agent runs on the kind of model its job needs. They read live data from Google Ads, GA4, Search Console, HubSpot and Clarity, make real changes (keywords, ads, HubSpot, the website) only after my approval, learn from my feedback, and check every account each morning, with an evening brief to close the day.
+**TL;DR** I built a marketing team of eleven AI agents: eight channel managers, a Head of Digital Marketing who coordinates them, a Client Director who holds the brief and a People and Team Development manager who looks after the agents themselves. Each agent runs on the kind of model its job needs. They read live data from Google Ads, GA4, Search Console, HubSpot and Clarity, make real changes (keywords, ads, HubSpot, the website) only after my approval, read any answer aloud in the manager's own voice, learn from my feedback, and check every account each morning, with an evening brief to close the day.
 
 - 10 agents: 8 channel managers, 1 orchestrator and 1 project manager
 - 10+ marketing data sources read live
@@ -68,8 +68,26 @@ Eleven agents: one Head of Digital Marketing, one Client Director, one People an
 - Read files: Excel, CSV, PDF, text, images and pasted screenshots.
 - Read email and shared folders, read only.
 - Make real changes: keywords, Google Ads campaigns, ads and budgets, HubSpot updates, website edits, each after an approval card.
+- Read their answers aloud: every answer and every morning report has a Listen button, and each manager keeps the same voice.
+- One language at a time: the voice follows the language of the answer, English or Italian, and a switch forces one of the two.
+- Dictate instead of typing, which is how I use it on a phone.
 - Work on the website: edit pages, check the live site, search Google, with every click approved.
 - Keep a PR and events tracker.
+
+## What is in the app itself?
+
+One chat per manager, and eight panels they all share: Skills, Memory, Library, Outputs, Reports, Team, Tracker and Competitors. The panels are what makes it a team rather than eleven separate chatbots, because what one manager learns or records is there for the others the next morning.
+
+| Panel | What it holds |
+| --- | --- |
+| Skills | The standing rules each manager works by; I can read, edit and add my own |
+| Memory | Facts and decisions that survive between chats, per manager or for the whole team |
+| Library | Documents the managers read before answering; I choose who sees each one |
+| Outputs | Answers I keep: briefs, plans, drafts, saved from any reply |
+| Reports | The latest morning check from every manager, each with a status light |
+| Team | How each manager is doing, and the skills Valentina suggests for them |
+| Competitors | The public websites Marco reads every morning, with their market |
+| Connected apps | Which data sources are live, so I know what is data and what is advice |
 
 ## How do you keep AI agents safe on live ad accounts?
 
@@ -100,10 +118,15 @@ An automatic check reviews every account each weekday morning. It looks for wast
 The team keeps evolving, and this page is updated as it does. Latest improvements, newest first:
 
 - **6 December 2026.** The team is eleven agents. Marco Bellini reads competitors' public pages every morning and reports only what changed, Valentina Serra looks after the agents themselves and turns my corrections into new skills, and Matteo Fabbri holds the client brief and checks the week's work against it. Nine of the eleven now have a face.
+- **6 December 2026.** The managers can speak. Every answer and every morning report has a Listen button, each manager keeps the same voice, and the voice follows the language of the answer, with a switch to force English or Italian so it never mixes the two. The connected data sources moved out of the header into a menu.
 - **5 December 2026.** I can now approve a one-off task in advance when it can only reduce wasted ad spend. Anything that could raise spend or change what the public sees still waits for my OK.
 - **4 December 2026.** Email work is now split between two agents. One reads the inbox, and Martina writes reply drafts for me to check. No agent can send anything, and I made that a permanent rule of the team.
 - **3 December 2026 (later).** All agents now share a browser, so they can work on screens as well as on data. Every click still needs my approval. You can also talk to the team instead of typing.
 - **3 December 2026.** Every agent now gets the model its job needs: lighter, faster models for frequent checks, the most capable ones for the hard calls. A tenth agent, Martina the Project Manager, turns incoming requests into tasks and briefs. Sofia now closes each working day with an evening brief.
+
+## Can the agents read their answers out loud?
+
+Yes. Every answer and every morning report has a Listen button. Each manager keeps the same voice, so the orchestrator always sounds like the orchestrator. The voice follows the language of the answer, English or Italian, and a switch forces one of the two when I do not want it choosing.
 
 ## Frequently asked questions
 

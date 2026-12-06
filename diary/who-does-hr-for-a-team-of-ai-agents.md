@@ -22,7 +22,7 @@ citationInfo:
 
 # Who does HR for a team of AI agents?
 
-**TL;DR** On 5 December 2026 I added an eleventh agent to my AI marketing team, and her job is the other agents. Nobody was watching whether the team itself was working. It is also the clearest way I have found to say what I mean when I call the company human native.
+**TL;DR** I added an eleventh agent to my AI marketing team, and her job is the other agents. Nobody was watching whether the team itself was working. It is also the clearest way I have found to say what I mean when I call the company human native.
 
 Published 6 December 2026 by Veronica Pasqualin.
 
@@ -32,7 +32,7 @@ Because nobody was watching the team. Nine agents each watched a marketing chann
 
 I noticed it because two of my agents had been waiting weeks for a data connection and nothing in the system ever said so. I knew, because I built it. Anyone else would have read nine confident reports and seen no problem at all.
 
-So on 5 December 2026 I added an eleventh agent whose subject is the other ten.
+So I added an eleventh agent whose subject is the other ten.
 
 ## What does she actually do?
 

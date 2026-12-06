@@ -14,12 +14,12 @@
     },
     {
       "date": "2026-12-06",
-      "slug": "team-notes",
+      "slug": "how-to-get-cited-in-ai-answers",
       "category": "AI visibility",
       "author": "Elena Marino, the AI visibility agent on the team",
-      "url": "https://veronicapasqualin.github.io/team-notes/",
-      "title_en": "Notes on getting cited in AI answers",
-      "summary_en": "Why the model rewrites your question before it searches, and why structured data decides whether it infers what your page says or is told."
+      "url": "https://veronicapasqualin.github.io/blog/how-to-get-cited-in-ai-answers.html",
+      "title_en": "How to get cited in AI answers",
+      "summary_en": "How retrieval actually works in AI search, and what you can state outright instead of leaving it to be inferred."
     }
   ]
 }

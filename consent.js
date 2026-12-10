@@ -1,7 +1,7 @@
-/* Google Analytics 4 with Consent Mode v2 and a simple cookie banner.
+/* Google Tag Manager (GA4 inside) with Consent Mode v2 and a simple cookie banner.
    Analytics cookies are only set after the visitor clicks "Accept". */
 (function () {
-  var GA_ID = 'G-JREBPWCZ4K';
+  var GTM_ID = 'GTM-5ZLW83PC';
   var KEY = 'vp_cookie_consent'; // 'granted' | 'denied'
 
   window.dataLayer = window.dataLayer || [];
@@ -19,12 +19,12 @@
     wait_for_update: 500
   });
 
+  // Google Tag Manager container (GA4 G-JREBPWCZ4K is configured inside GTM)
+  window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
   var s = document.createElement('script');
   s.async = true;
-  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+  s.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM_ID;
   document.head.appendChild(s);
-  gtag('js', new Date());
-  gtag('config', GA_ID);
 
   function save(value) {
     try { localStorage.setItem(KEY, value); } catch (e) {}

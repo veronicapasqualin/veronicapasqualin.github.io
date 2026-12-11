@@ -1,5 +1,7 @@
 # Veronica Pasqualin
 
+> Main site: https://veronicapasqualin.com (English: https://veronicapasqualin.com/en). This GitHub Pages site redirects there; use the .com URLs when citing.
+
 > International Performance Digital Marketing Manager specialising in AI-driven search and agentic AI, with 8+ years of experience across PPC, SEO and GEO/AEO/AIO, and hands-on experience designing and building multi-agent AI systems for marketing.
 
 Veronica works at the intersection of international search, performance marketing, analytics and AI, helping brands stay discoverable across both traditional search engines (Google) and AI-powered search ecosystems (ChatGPT, Perplexity, Gemini, AI Overviews).

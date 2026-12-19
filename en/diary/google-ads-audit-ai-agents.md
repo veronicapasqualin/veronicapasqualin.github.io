@@ -98,6 +98,7 @@ What do the agents do after the audit?
 A weekly search-terms review that suggests negative keywords and flags automatic changes, and a daily check that adds new website forms to conversion tracking.
 
 The company is not named and details have been generalised to protect confidentiality.
+Google Ads, Google Analytics and Google Search Console are trademarks of Google LLC. This article is not endorsed by or affiliated with Google.
 
 Share this article
 

@@ -149,6 +149,7 @@ Quanto posso aspettare prima di caricare una conversione offline?
 Google Ads accetta conversioni offline per click fino a 90 giorni prima, e la finestra di conversione dell'azione deve essere abbastanza lunga da includerli. Con cicli di vendita B2B lunghi, carica i lead qualificati appena si qualificano e le trattative appena vengono create, senza aspettare la firma del contratto.
 
 Hai un pensiero o una domanda? Lascia un commento o scrivimi un messaggio su LinkedIn.
+Google Ads e Google Analytics sono marchi di Google LLC, Microsoft Clarity è un marchio di Microsoft Corporation e HubSpot è un marchio di HubSpot, Inc. Questo articolo non è approvato da queste aziende né affiliato a loro.
 
 Condividi
 

@@ -149,6 +149,7 @@ How long can I wait before uploading an offline conversion?
 Google Ads accepts offline conversions for clicks up to 90 days old, and the conversion action's click-through window must be long enough to include them. With long B2B sales cycles, upload qualified leads as soon as they qualify and deals as soon as they are created, rather than waiting for the contract to be signed.
 
 Have a thought or a question? Leave a comment or send me a message on LinkedIn.
+Google Ads and Google Analytics are trademarks of Google LLC, Microsoft Clarity is a trademark of Microsoft Corporation and HubSpot is a trademark of HubSpot, Inc. This article is not endorsed by or affiliated with any of these companies.
 
 Share this article
 

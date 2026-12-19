@@ -33,6 +33,6 @@ Condividi
 
 Hai un’idea, una domanda o un’esperienza diversa? Mi farebbe piacere sentirla. Scrivimi o lascia un commento su LinkedIn.
 
-[Parliamone su LinkedIn →](https://www.linkedin.com/in/veronica-pasqualin/)
+[LinkedIn](https://www.linkedin.com/in/veronica-pasqualin/)
 
 [GEO Engineering](https://veronicapasqualin.com/geo-engineering)[Tutti gli articoli del diario](https://veronicapasqualin.com/diario)

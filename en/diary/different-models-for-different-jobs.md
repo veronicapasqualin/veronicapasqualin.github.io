@@ -25,6 +25,6 @@ Share this article
 
 Have a thought, a question or a different experience? I'd love to hear it. Leave a comment on LinkedIn or send me a message there.
 
-[Talk to me on LinkedIn →](https://www.linkedin.com/in/veronica-pasqualin/)
+[LinkedIn](https://www.linkedin.com/in/veronica-pasqualin/)
 
-[← Back to the diary](https://veronicapasqualin.com/en/diary)
+[Back to the diary](https://veronicapasqualin.com/en/diary)

@@ -39,7 +39,19 @@ Quasi tutto ciò di cui scrivo qui viene da un unico posto: un team di undici ag
 
 Come gli agenti AI collegati a Google Ads, Analytics e CRM hanno scoperto dove finiva davvero il budget, e cosa ho cambiato.
 
-Leggi l’articolo →](https://veronicapasqualin.com/diario/audit-google-ads-agenti-ai)[6 dicembre 2026
+Leggi l’articolo →](https://veronicapasqualin.com/diario/audit-google-ads-agenti-ai)[19 dicembre 2026
+
+### SEO per l'AI: come ho preparato il mio sito per la ricerca agentica (GEO, AEO e llms.txt)
+
+Come ho preparato il mio sito per la ricerca con l'AI e gli agenti: testo leggibile senza JavaScript, robots.txt, llms.txt, versioni Markdown, dati strutturati, WebMCP e un server MCP. Da 79 a 86 su 100 nel test di agent readiness.
+
+Leggi l’articolo →](https://veronicapasqualin.com/diario/seo-per-ai-ricerca-agentica)[17 dicembre 2026
+
+### Seguire un click su un annuncio dalla ricerca alla vendita: gclid, Clarity e HubSpot
+
+Con una dozzina di click a pagamento a settimana le medie dicono poco, così ho seguito i click uno per uno, collegando Google Ads, Microsoft Clarity e HubSpot con il gclid.
+
+Leggi l’articolo →](https://veronicapasqualin.com/diario/seguire-un-click-su-un-annuncio-dalla-ricerca-alla-vendita)[6 dicembre 2026
 
 ### Cosa ci fa un HR manager in un team di agenti AI?
 

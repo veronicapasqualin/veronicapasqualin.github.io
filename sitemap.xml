@@ -229,4 +229,32 @@
 		<xhtml:link rel="alternate" hreflang="en" href="https://veronicapasqualin.com/en/cookie-policy" />
 		<xhtml:link rel="alternate" hreflang="x-default" href="https://veronicapasqualin.com/cookie-policy" />
 	</url>
+	<url>
+		<loc>https://veronicapasqualin.com/diario/seo-per-ai-ricerca-agentica</loc>
+		<xhtml:link rel="alternate" hreflang="it" href="https://veronicapasqualin.com/diario/seo-per-ai-ricerca-agentica" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://veronicapasqualin.com/en/diary/geo-aeo-llms-txt-agentic-search" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://veronicapasqualin.com/diario/seo-per-ai-ricerca-agentica" />
+		<lastmod>2026-12-19</lastmod>
+	</url>
+	<url>
+		<loc>https://veronicapasqualin.com/en/diary/geo-aeo-llms-txt-agentic-search</loc>
+		<xhtml:link rel="alternate" hreflang="it" href="https://veronicapasqualin.com/diario/seo-per-ai-ricerca-agentica" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://veronicapasqualin.com/en/diary/geo-aeo-llms-txt-agentic-search" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://veronicapasqualin.com/diario/seo-per-ai-ricerca-agentica" />
+		<lastmod>2026-12-19</lastmod>
+	</url>
+	<url>
+		<loc>https://veronicapasqualin.com/diario/seguire-un-click-su-un-annuncio-dalla-ricerca-alla-vendita</loc>
+		<xhtml:link rel="alternate" hreflang="it" href="https://veronicapasqualin.com/diario/seguire-un-click-su-un-annuncio-dalla-ricerca-alla-vendita" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://veronicapasqualin.com/en/diary/following-one-ad-click-from-search-to-sale" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://veronicapasqualin.com/diario/seguire-un-click-su-un-annuncio-dalla-ricerca-alla-vendita" />
+		<lastmod>2026-12-19</lastmod>
+	</url>
+	<url>
+		<loc>https://veronicapasqualin.com/en/diary/following-one-ad-click-from-search-to-sale</loc>
+		<xhtml:link rel="alternate" hreflang="it" href="https://veronicapasqualin.com/diario/seguire-un-click-su-un-annuncio-dalla-ricerca-alla-vendita" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://veronicapasqualin.com/en/diary/following-one-ad-click-from-search-to-sale" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://veronicapasqualin.com/diario/seguire-un-click-su-un-annuncio-dalla-ricerca-alla-vendita" />
+		<lastmod>2026-12-19</lastmod>
+	</url>
 </urlset>

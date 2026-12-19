@@ -39,7 +39,19 @@ Most of what I write about here comes from one place: a team of eleven AI agents
 
 How AI agents connected to Google Ads, Analytics and the CRM found where the budget was really going, and what I changed.
 
-Read the article →](https://veronicapasqualin.com/en/diary/google-ads-audit-ai-agents)[6 December 2026
+Read the article →](https://veronicapasqualin.com/en/diary/google-ads-audit-ai-agents)[19 December 2026
+
+### GEO, AEO and llms.txt: how I made my website ready for agentic search
+
+How I got my website ready for AI search and agents: text readable without JavaScript, robots.txt, llms.txt, Markdown versions, schema markup, WebMCP and an MCP server. From 79 to 86 out of 100 in an agent readiness test.
+
+Read the article →](https://veronicapasqualin.com/en/diary/geo-aeo-llms-txt-agentic-search)[17 December 2026
+
+### Following one ad click from search to sale: gclid, Clarity and HubSpot
+
+With only a dozen paid clicks a week, averages say little, so I followed single clicks instead, joining Google Ads, Microsoft Clarity and HubSpot with the gclid.
+
+Read the article →](https://veronicapasqualin.com/en/diary/following-one-ad-click-from-search-to-sale)[6 December 2026
 
 ### What is an HR manager doing in a team of AI agents?
 

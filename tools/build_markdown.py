@@ -1,13 +1,17 @@
 #!/usr/bin/env python3
-"""Build Markdown copies of every page, plus llms-full.txt.
+"""Build the files AI agents use, from the static export.
 
 Run from the repository root after each new static export:
     python3 tools/build_markdown.py
 
-For every page folder/index.html it writes folder.md (the home page becomes
-index.md, the English home en.md). It also writes llms-full.txt with every
-page in one file. Needs: pip install beautifulsoup4 markdownify
+- folder/index.html -> folder.md (the home page becomes index.md, the English home en.md)
+- llms-full.txt: every page in one file
+- search-index.json: used by the WebMCP tools (webmcp.js) and the MCP server (mcp.php)
+- adds <script src="/webmcp.js"> to every page, once
+
+Needs: pip install beautifulsoup4 markdownify
 """
+import json
 import re
 from pathlib import Path
 
@@ -68,20 +72,51 @@ def convert(html_path: Path) -> str:
     return "\n".join(front + [h for h in head if h] + ["", body, ""]).replace("\n\n\n", "\n\n")
 
 
+WEBMCP_TAG = '<script src="/webmcp.js" defer></script>'
+
+
+def add_webmcp(html_path: Path):
+    """Load the WebMCP tools (webmcp.js) on every page, once."""
+    html = html_path.read_text(encoding="utf-8")
+    if WEBMCP_TAG in html or "</head>" not in html:
+        return
+    html_path.write_text(html.replace("</head>", WEBMCP_TAG + "</head>", 1), encoding="utf-8")
+
+
+def index_entry(html_path: Path, text: str) -> dict:
+    front, _, body = text.partition("\n---\n")
+    fields = dict(line.split(": ", 1) for line in front.splitlines()[1:] if ": " in line)
+    url = fields.get("url", page_url(html_path))
+    return {
+        "url": url,
+        "path": url[len(SITE):] or "/",
+        "markdown": url[len(SITE):] + ".md" if url != SITE + "/" else "/index.md",
+        "language": fields.get("language", ""),
+        "title": fields.get("title", ""),
+        "description": fields.get("description", ""),
+        "text": body.strip(),
+    }
+
+
 def main():
     pages = sorted(p for p in ROOT.rglob("index.html")
                    if ".git" not in p.parts and "tools" not in p.parts)
     full = ["# Veronica Pasqualin: full site content", "",
             f"> Every page of {SITE} as Markdown, Italian and English versions. "
             "Index of pages: /llms.txt", ""]
+    index = []
     for p in pages:
         if p.name in SKIP:
             continue
         text = convert(p)
         md_path(p).write_text(text, encoding="utf-8")
         full += ["", "---", "", text]
+        index.append(index_entry(p, text))
+        add_webmcp(p)
     (ROOT / "llms-full.txt").write_text("\n".join(full).strip() + "\n", encoding="utf-8")
-    print(f"{len(pages)} pages converted")
+    (ROOT / "search-index.json").write_text(
+        json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"{len(index)} pages converted")
 
 
 if __name__ == "__main__":

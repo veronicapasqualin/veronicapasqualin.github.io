@@ -60,6 +60,11 @@ Veronica works at the intersection of international search, performance marketin
 - Every page is also available as Markdown: add `.md` to its URL, for example https://veronicapasqualin.com/diario.md or https://veronicapasqualin.com/en/diary.md. The home pages are https://veronicapasqualin.com/index.md and https://veronicapasqualin.com/en.md
 - Requests with the header `Accept: text/markdown` receive the Markdown version at the normal URL
 
+## For AI agents
+
+- MCP server (Streamable HTTP, read only, no sign-in): https://veronicapasqualin.com/mcp, with the tools search_site, get_page_markdown and get_contact_info. Server card: https://veronicapasqualin.com/.well-known/mcp/server-card.json
+- WebMCP: every page registers the same three tools in the browser through navigator.modelContext
+
 ## Contact
 
 - LinkedIn: https://www.linkedin.com/in/veronica-pasqualin/

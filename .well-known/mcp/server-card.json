@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "veronicapasqualin-site",
+    "title": "Veronica Pasqualin: website",
+    "version": "1.0.0"
+  },
+  "description": "Read-only MCP server for veronicapasqualin.com: search the diary, the GEO and PPC engineering guides and the case studies, read any page as Markdown, get contact details. Italian and English.",
+  "websiteUrl": "https://veronicapasqualin.com/",
+  "documentationUrl": "https://veronicapasqualin.com/llms.txt",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://veronicapasqualin.com/mcp"
+  },
+  "remotes": [
+    { "type": "streamable-http", "url": "https://veronicapasqualin.com/mcp" }
+  ],
+  "authentication": { "required": false },
+  "capabilities": {
+    "tools": { "listChanged": false }
+  },
+  "tools": [
+    { "name": "search_site", "description": "Search the website and return matching pages with URL and summary." },
+    { "name": "get_page_markdown", "description": "Read a page of the website as Markdown." },
+    { "name": "get_contact_info", "description": "Email, LinkedIn, GitHub and the link to book a call." }
+  ]
+}

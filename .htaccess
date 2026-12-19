@@ -5,6 +5,7 @@ ErrorDocument 404 /404.html
 AddType "text/x-script; charset=utf-8" .data
 AddDefaultCharset utf-8
 AddType "text/markdown; charset=utf-8" .md
+AddType "application/json; charset=utf-8" .json
 
 RewriteEngine On
 
@@ -30,6 +31,9 @@ RewriteRule ^(.+)/$ /$1 [R=301,L]
 
 # Build tools stay private
 RewriteRule ^tools(/.*)?$ - [R=404,L]
+
+# MCP server for AI agents: https://veronicapasqualin.com/mcp
+RewriteRule ^mcp$ /mcp.php [L]
 
 # Markdown for AI agents: same URL with "Accept: text/markdown"
 RewriteCond %{HTTP_ACCEPT} text/markdown [NC]

@@ -5,3 +5,6 @@
 .article-body .panel p:last-child,
 .article-body .panel ul:last-child,
 .article-body .panel ol:last-child { margin-bottom: 0; }
+
+/* Photo at the top of the diary intro */
+img[src="/images/diario/veronica-robot.jpg"] { margin-bottom: 2rem; }

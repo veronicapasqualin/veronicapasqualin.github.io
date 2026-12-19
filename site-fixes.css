@@ -2,6 +2,7 @@
 
 /* Cards inside article text: no empty space under the last paragraph */
 .article-body .panel { white-space: normal; }
+.article-body .panel p { line-height: 1.6; }
 .article-body .panel p:last-child,
 .article-body .panel ul:last-child,
 .article-body .panel ol:last-child { margin-bottom: 0; }

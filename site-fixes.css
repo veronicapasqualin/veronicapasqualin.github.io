@@ -1,0 +1,7 @@
+/* Small fixes on top of the exported stylesheet. Loaded on every page by tools/build_markdown.py */
+
+/* Cards inside article text: no empty space under the last paragraph */
+.article-body .panel { white-space: normal; }
+.article-body .panel p:last-child,
+.article-body .panel ul:last-child,
+.article-body .panel ol:last-child { margin-bottom: 0; }

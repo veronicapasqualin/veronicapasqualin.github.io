@@ -7,7 +7,7 @@ Run from the repository root after each new static export:
 - folder/index.html -> folder.md (the home page becomes index.md, the English home en.md)
 - llms-full.txt: every page in one file
 - search-index.json: used by the WebMCP tools (webmcp.js) and the MCP server (mcp.php)
-- adds <script src="/webmcp.js"> to every page, once
+- adds <script src="/webmcp.js"> and site-fixes.css to every page, once
 
 Needs: pip install beautifulsoup4 markdownify
 """
@@ -73,14 +73,18 @@ def convert(html_path: Path) -> str:
 
 
 WEBMCP_TAG = '<script src="/webmcp.js" defer></script>'
+FIXES_TAG = '<link rel="stylesheet" href="/site-fixes.css"/>'
 
 
 def add_webmcp(html_path: Path):
-    """Load the WebMCP tools (webmcp.js) on every page, once."""
+    """Load the WebMCP tools (webmcp.js) and the CSS fixes (site-fixes.css) on every page, once."""
     html = html_path.read_text(encoding="utf-8")
-    if WEBMCP_TAG in html or "</head>" not in html:
+    if "</head>" not in html:
         return
-    html_path.write_text(html.replace("</head>", WEBMCP_TAG + "</head>", 1), encoding="utf-8")
+    for tag in (FIXES_TAG, WEBMCP_TAG):
+        if tag not in html:
+            html = html.replace("</head>", tag + "</head>", 1)
+    html_path.write_text(html, encoding="utf-8")
 
 
 def index_entry(html_path: Path, text: str) -> dict:

@@ -121,47 +121,7 @@ Gli stessi undici agenti, lo stesso report e la stessa approvazione. Cambiano so
 
 ## Cosa sa fare il team di marketing AI?
 
-Risponde a domande di marketing dai dati live, lavora su più canali in parallelo, legge file, email e cartelle condivise e fa modifiche reali sulle piattaforme una volta che le approvo.
-
-### Risposte dai dati live
-
-Ogni agente controlla i dati live prima di dare un numero e dice quando una fonte ha fallito invece di tirare a indovinare.
-
-### Lavoro in parallelo
-
-Posso chattare con più manager contemporaneamente mentre altri stanno ancora lavorando.
-
-### Lettura dei file
-
-Allego Excel, CSV, PDF, testo o immagini a qualsiasi chat, oppure incollo uno screenshot.
-
-### Email e cartelle condivise
-
-Cerca e legge la mia email e le cartelle condivise, solo in lettura: non invia, risponde, sposta, modifica o elimina mai nulla.
-
-### Modifiche reali
-
-Aggiunge keyword e negative, modifica campagne, annunci e budget Google Ads e aggiorna i record HubSpot. Ogni modifica mostra prima una card di approvazione.
-
-### Lavoro sul sito web
-
-Gli agenti modificano pagine, controllano il sito live e cercano su Google. Ogni clic o battitura richiede la mia approvazione.
-
-### Leggere le risposte ad alta voce
-
-Ogni risposta e ogni report del mattino ha un pulsante Ascolta. Ogni manager mantiene la stessa voce, così posso seguire un report mentre faccio altro.
-
-### Una lingua alla volta
-
-La voce segue la lingua della risposta, inglese o italiano, e posso forzarne una delle due così non le mescola mai.
-
-### Dettare invece di scrivere
-
-Posso parlare una domanda invece di scriverla, ed è così che la uso sul telefono.
-
-### Tracker PR ed eventi
-
-Eventi, recensioni, comunicati e coverage con date, responsabili, budget e risultati.
+Risponde alle domande di marketing partendo dai dati reali e dice quando una fonte non è disponibile, invece di indovinare. Lavora su più canali insieme, legge file, email e documenti condivisi senza mai modificarli, e interviene sulle piattaforme di marketing, sul CRM e sul sito solo dopo la mia approvazione. Le risposte si possono ascoltare o dettare a voce, in inglese o in italiano, e anche PR ed eventi hanno il loro posto, con date, responsabili e risultati.
 
 ## Cosa c’è nell’app?
 

@@ -121,47 +121,7 @@ The same eleven agents, morning report and approval card. Only the characters ar
 
 ## What can the AI marketing team do?
 
-It answers marketing questions from live data, works on several channels in parallel, reads files, email and shared folders, and makes real changes on the platforms once I approve them.
-
-### Answer from live data
-
-Every agent checks live data before giving a number, and says when a source failed instead of guessing.
-
-### Work in parallel
-
-I can chat with several managers at once while others are still working.
-
-### Read my files
-
-Attach Excel, CSV, PDF, text or images to any chat, or paste a screenshot.
-
-### Read email and shared folders
-
-Search and read my email and shared folders, read only: never send, reply, move, edit or delete.
-
-### Make real changes
-
-Add keywords and negatives, edit Google Ads campaigns, ads and budgets, and update HubSpot records. Each change shows an approval card first.
-
-### Work on the website
-
-Agents edit pages, check the live site and search Google. Every click or keystroke needs my approval.
-
-### Read their answers aloud
-
-Every answer and every morning report has a Listen button. Each manager keeps the same voice, so I can follow a report while doing something else.
-
-### One language at a time
-
-The voice follows the language of the answer, English or Italian, and I can force one of the two so it never mixes them.
-
-### Dictate instead of typing
-
-I can speak a question instead of writing it, which is how I use it on a phone.
-
-### Keep a PR and events tracker
-
-Events, reviews, statements and coverage with dates, owners, budget and results.
+It answers marketing questions from real data and says when a source isn't available, instead of guessing. It works across several channels at once, reads files, email and shared documents without ever changing them, and makes changes on marketing platforms, in the CRM and on the website only after I approve them. Answers can be listened to or dictated, in English or Italian, and PR and events have their place too, with dates, owners and results.
 
 ## What is in the app itself?
 

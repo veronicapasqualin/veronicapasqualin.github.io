@@ -31,7 +31,7 @@
       "headline": "How to get cited in AI answers",
       "description": "How retrieval actually works in AI search, and what you can state outright instead of leaving it to be inferred: query rewriting, chunking, context limits, schema and markdown twins.",
       "datePublished": "2026-12-06",
-      "dateModified": "2026-12-06",
+      "dateModified": "2026-12-20",
       "image": "https://veronicapasqualin.github.io/video/ai-marketing-team-poster.jpg",
       "inLanguage": "en",
       "author": {
@@ -203,7 +203,7 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
  <span class="copy-wrap"><button type="button" class="sh sh-cp copy-link" data-url="https://veronicapasqualin.github.io/blog/how-to-get-cited-in-ai-answers.html" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" ><g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></g></svg></button><span class="tip" role="status" aria-live="polite"></span></span>
 </div>
 <nav class="toc" aria-label="On this page"><b>On this page</b><ol>
-<li><a href="#pipeline">What happens between a question and an AI answer?</a></li><li><a href="#rewrite">Why doesn't the AI search for what the user typed?</a></li><li><a href="#reads">What does the model actually read from my page?</a></li><li><a href="#write">What does this change about how I write?</a></li><li><a href="#declare">What can you state outright instead of leaving it to be inferred?</a></li><li><a href="#schema">Which schema types actually matter?</a></li><li><a href="#faqschema">Why is FAQ schema the one that gets retrieved most easily?</a></li><li><a href="#twin">What is a markdown twin and is it worth adding?</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
+<li><a href="#pipeline">What happens between a question and an AI answer?</a></li><li><a href="#rewrite">Why doesn't the AI search for what the user typed?</a></li><li><a href="#reads">What does the model actually read from my page?</a></li><li><a href="#write">What does this change about how I write?</a></li><li><a href="#declare">What can you state outright instead of leaving it to be inferred?</a></li><li><a href="#schema">Which schema types actually matter?</a></li><li><a href="#faqschema">Why is FAQ schema the one that gets retrieved most easily?</a></li><li><a href="#twin">What is a markdown twin and is it worth adding?</a></li><li><a href="#examples">What do these files look like on a real site?</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
 
 <div class="amt-sec">
  <h2 id="pipeline">What happens between a question and an AI answer?</h2>
@@ -270,6 +270,15 @@ nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px
  <p>The argument for it is token economy. The same content expressed as markdown costs a fraction of what it costs as nested HTML, and an engine working inside a context limit gets more of your meaning for the same budget.</p>
  <p>It is not a standard and nobody is required to read it. It is cheap to produce from content you already have, and it costs you nothing if it is ignored. Use the file-extension pattern, which is the simplest of the ways to do it and works on a static site.</p>
 
+</div>
+
+<div class="amt-sec">
+ <h2 id="examples">What do these files look like on a real site?</h2>
+ <p>Three small files do most of the work: the markdown twin, the llms.txt at the site root, and the JSON-LD in the page head. Here are real excerpts from this site, so you can see how little there is to them.</p>
+ <figure><img src="../images/blog/cited-md.png" loading="lazy" alt="Top of the markdown twin of this article: YAML frontmatter with title, author, dates, url, language, aiContext, semanticTags and citationInfo" width="820"><figcaption>The top of this article's markdown twin. The frontmatter says what the page is, who it is for and how to cite it, before any content starts.</figcaption></figure>
+ <figure><img src="../images/blog/cited-llms.png" loading="lazy" alt="Excerpt of the llms.txt file: site name, a short description, and a list of pages with one line each and a link to the markdown version" width="820"><figcaption>The start of the llms.txt at the site root: who the site is about, then one plain line per page, with a link to its markdown version.</figcaption></figure>
+ <figure><img src="../images/blog/cited-jsonld.png" loading="lazy" alt="Excerpt of the FAQPage JSON-LD of this article showing one question and its answer" width="820"><figcaption>One question from this article's FAQPage markup. The text matches the visible FAQ word for word.</figcaption></figure>
+ <p>None of them is visible to a reader, and none takes long to produce once the content exists. They are three ways of saying the same thing plainly: what this page is and where the answers are.</p>
 </div>
 
 <div class="amt-sec">

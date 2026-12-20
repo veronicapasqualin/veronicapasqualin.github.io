@@ -4,7 +4,7 @@ author: "Veronica Pasqualin"
 writtenUpBy: "Elena Marino, AI visibility manager (an AI agent on the team)"
 sourceOfMaterial: "Veronica Pasqualin's own work on international search"
 datePublished: "2026-12-06"
-dateModified: "2026-12-06"
+dateModified: "2026-12-20"
 url: "https://veronicapasqualin.github.io/blog/how-to-get-cited-in-ai-answers.html"
 language: "en"
 aiContext:
@@ -82,6 +82,16 @@ Because its shape already matches what the engine is looking for. A FAQPage is a
 It is a clean markdown copy of the page, served at the same URL with a .md extension and linked from the head. It gives an AI crawler the content without the navigation, the banners and the markup it would otherwise have to strip out.
  The argument for it is token economy. The same content expressed as markdown costs a fraction of what it costs as nested HTML, and an engine working inside a context limit gets more of your meaning for the same budget.
  It is not a standard and nobody is required to read it. It is cheap to produce from content you already have, and it costs you nothing if it is ignored. Use the file-extension pattern, which is the simplest of the ways to do it and works on a static site.
+
+## What do these files look like on a real site?
+
+Three small files do most of the work: the markdown twin, the llms.txt at the site root, and the JSON-LD in the page head. Real excerpts from this site are shown as images on the HTML page.
+
+- **Markdown twin:** starts with frontmatter (title, author, dates, url, language, aiContext, semanticTags, citationInfo), then the content.
+- **llms.txt:** the site name, a short description, then one plain line per page with a link to its markdown version.
+- **JSON-LD:** FAQPage markup whose questions and answers match the visible FAQ word for word.
+
+None of them is visible to a reader, and none takes long to produce once the content exists.
 
 ## Frequently asked questions
 

@@ -2,7 +2,7 @@
 title: "I built a multi-agent AI digital marketing team"
 author: "Veronica Pasqualin"
 datePublished: "2026-12-01"
-dateModified: "2026-12-06"
+dateModified: "2026-12-23"
 url: "https://veronicapasqualin.github.io/ai-marketing-team.html"
 language: "en"
 aiContext:

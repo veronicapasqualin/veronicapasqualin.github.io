@@ -4,7 +4,7 @@ author: "Veronica Pasqualin"
 writtenUpBy: "Elena Marino, AI visibility manager (an AI agent on the team)"
 sourceOfMaterial: "Veronica Pasqualin's own work on international search"
 datePublished: "2026-12-06"
-dateModified: "2026-12-20"
+dateModified: "2026-12-23"
 url: "https://veronicapasqualin.github.io/blog/how-to-get-cited-in-ai-answers.html"
 language: "en"
 aiContext:
@@ -21,6 +21,7 @@ semanticTags:
     - "Structured data"
     - "FAQ schema"
     - "Markdown twins"
+    - "AEO vs GEO vs SEO"
 citationInfo:
   preferredCitation: "Pasqualin, V. (2026). How to get cited in AI answers. veronicapasqualin.github.io"
 ---
@@ -112,6 +113,9 @@ Yes, word for word. If the markup and the visible text disagree, you are telling
 
 **Does structured data on its own get me cited?**
 No. It makes you easier to understand and harder to misread. Being retrieved still depends on covering the subject and on each passage making sense on its own.
+
+**What is the difference between SEO, GEO and AEO?**
+SEO is about ranking pages in a list of links. AEO is about having your passage chosen as the direct answer to a question. GEO is about being used and cited inside generated answers, such as AI Overviews. All three rest on the same base: clear content, structured data and pages a crawler can read.
 
 **Should I still do classic SEO?**
 Yes. Crawlability, sitemaps and authority still decide whether you are in the pool at all. This work is added to that, not instead of it.
